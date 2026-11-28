@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-11-27T10:07:49.408Z",
+  "generatedAt": "2026-11-28T10:06:19.159Z",
   "provider": "mixed",
   "model": "gemini-2.5-flash-lite + gpt-6-luna",
   "promptVersion": "recall-classifier-v2",
   "taxonomyVersion": "recall-taxonomy-v2",
-  "totalRecords": 4633,
-  "success": 4633,
+  "totalRecords": 4662,
+  "success": 4662,
   "failed": 0,
   "sourceCounts": {
-    "CA_RECALLS": 840,
-    "EU_SAFETY_GATE": 469,
-    "FR_RAPPELCONSO": 1495,
+    "CA_RECALLS": 848,
+    "EU_SAFETY_GATE": 481,
+    "FR_RAPPELCONSO": 1504,
     "UK_FSA": 148,
     "FSANZ_FOOD_RECALLS": 129,
     "NZ_PRODUCT_SAFETY": 154,
@@ -131302,16 +131302,12 @@
       "recordId": "ca-recalls-82870",
       "source": "CA_RECALLS",
       "title": "Transport Canada Recall - 2026509 - FORD",
-      "recallDate": "2026-10-26",
+      "recallDate": "2026-11-25",
       "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2026509-ford",
       "success": true,
       "failed": false,
       "qualityFlags": [],
       "classification": {
-        "taxonomyVersion": "recall-taxonomy-v2",
-        "method": "llm",
-        "model": "gpt-6-luna",
-        "promptVersion": "recall-classifier-v2",
         "productFamily": "vehicles-mobility",
         "productType": "passenger-vehicle",
         "hazardType": "injury",
@@ -131324,15 +131320,19 @@
         ],
         "confidence": 0.9,
         "needsReview": false,
-        "reason": "The notice identifies a Ford SUV recall involving the vehicle powertrain.",
+        "reason": "The notice identifies a Ford SUV with a powertrain issue.",
         "evidenceFields": [
           "title",
           "productNames",
+          "brandNames",
           "category",
           "hazard",
-          "source",
-          "sourceUrl"
-        ]
+          "source"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
       }
     },
     {
@@ -172513,7 +172513,7 @@
       "recordId": "ca-recalls-83007",
       "source": "CA_RECALLS",
       "title": "Transport Canada Recall - 2026537 - FORD",
-      "recallDate": "2026-11-23",
+      "recallDate": "2026-11-26",
       "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2026537-ford",
       "success": true,
       "failed": false,
@@ -172529,15 +172529,16 @@
         "audience": [
           "vehicle-users"
         ],
-        "confidence": 0.91,
+        "confidence": 0.9,
         "needsReview": false,
-        "reason": "The notice identifies a Ford light truck or van and a lights and instruments issue.",
+        "reason": "The notice identifies a Ford light truck or van with a lights and instruments issue.",
         "evidenceFields": [
           "title",
           "productNames",
           "brandNames",
           "category",
-          "hazard"
+          "hazard",
+          "source"
         ],
         "taxonomyVersion": "recall-taxonomy-v2",
         "method": "llm",
@@ -175246,6 +175247,1129 @@
           "hazard",
           "remedy",
           "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-11-0216",
+      "source": "FR_RAPPELCONSO",
+      "title": "hakubaku - soba nouilles sechees au sarrasin bio 270 g",
+      "recallDate": "2026-11-27",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24211/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "packaged-food",
+        "hazardType": "allergen",
+        "hazardTags": [
+          "undeclared-mustard"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "allergy-sensitive-consumers"
+        ],
+        "confidence": 0.96,
+        "needsReview": false,
+        "reason": "The soba noodles contain mustard that is not declared on the label.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "category",
+          "hazard",
+          "description",
+          "remedy",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-11-0215",
+      "source": "FR_RAPPELCONSO",
+      "title": "sans marque - soupe poisson traditionnelle pf 750ml",
+      "recallDate": "2026-11-27",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24210/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "food-other",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "clostridium-botulinum",
+          "botulism-risk",
+          "sterilization-defect"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.96,
+        "needsReview": false,
+        "reason": "The fish soup has a possible sterilization defect associated with Clostridium botulinum.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "category",
+          "hazard",
+          "description",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-11-0198",
+      "source": "FR_RAPPELCONSO",
+      "title": "hakubaku - soba nouilles sechees au sarrasin bio 270 g",
+      "recallDate": "2026-11-27",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24192/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "packaged-food",
+        "hazardType": "allergen",
+        "hazardTags": [
+          "undeclared-mustard"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "allergy-sensitive-consumers"
+        ],
+        "confidence": 0.96,
+        "needsReview": false,
+        "reason": "The soba noodles contain mustard that is not declared on the label.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "category",
+          "hazard",
+          "description",
+          "remedy",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-11-0214",
+      "source": "FR_RAPPELCONSO",
+      "title": "intermarché pierre de bresse - merguez véritable",
+      "recallDate": "2026-11-27",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24209/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "meat-seafood",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "salmonella"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.98,
+        "needsReview": false,
+        "reason": "The merguez sausages are recalled for Salmonella contamination.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "category",
+          "hazard",
+          "description",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-11-0210",
+      "source": "FR_RAPPELCONSO",
+      "title": "bellarom - dosettes de café",
+      "recallDate": "2026-11-27",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24205/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "packaged-food",
+        "hazardType": "contamination-chemical",
+        "hazardTags": [
+          "ochratoxin-a"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.96,
+        "needsReview": false,
+        "reason": "The coffee pods contain ochratoxin A above the regulatory threshold.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "category",
+          "hazard",
+          "description",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-11-0207",
+      "source": "FR_RAPPELCONSO",
+      "title": "4 pieds - chaise pivotante elise",
+      "recallDate": "2026-11-27",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24202/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "furniture-household",
+        "productType": "furniture",
+        "hazardType": "injury",
+        "hazardTags": [
+          "chair",
+          "displaced-metal-rod",
+          "puncture-risk"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.96,
+        "needsReview": false,
+        "reason": "A metal rod in the chair seat can shift and pierce through after repeated use, causing injury.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "category",
+          "hazard",
+          "description",
+          "remedy",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-11-0208",
+      "source": "FR_RAPPELCONSO",
+      "title": "marque u - moka cafe x 2 decongele",
+      "recallDate": "2026-11-27",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24203/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "snacks-bakery",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "listeria-monocytogenes"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.88,
+        "needsReview": false,
+        "reason": "The moka desserts have a stated microbiological non-compliance involving Listeria monocytogenes.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "category",
+          "hazard",
+          "description",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-11-0202",
+      "source": "FR_RAPPELCONSO",
+      "title": "e. leclerc - filet de hareng (conditionné sous-vide)",
+      "recallDate": "2026-11-27",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24197/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "meat-seafood",
+        "hazardType": "contamination-chemical",
+        "hazardTags": [
+          "histamine"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.97,
+        "needsReview": false,
+        "reason": "The vacuum-packed herring fillets have histamine levels above the target value.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "category",
+          "hazard",
+          "description",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-11-0204",
+      "source": "FR_RAPPELCONSO",
+      "title": "fuze tea pêche - bouteille 1l25 boisson rafraîchissante à l'extrait de thé noir, saveur pêche, avec sucre et édulcorant.",
+      "recallDate": "2026-11-27",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24199/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "beverage",
+        "hazardType": "contamination-chemical",
+        "hazardTags": [
+          "chlorate",
+          "quality-standard-noncompliance"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "The peach tea beverage has a non-compliant chlorate level.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "category",
+          "hazard",
+          "description",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "ca-recalls-83022",
+      "source": "CA_RECALLS",
+      "title": "Cold Grind brand Organic Turmeric Powder recalled due to non-permitted colour",
+      "recallDate": "2026-11-27",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/cold-grind-brand-organic-turmeric-powder-recalled-due-non-permitted-colour",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "food-other",
+        "hazardType": "contamination-chemical",
+        "hazardTags": [
+          "non-permitted-colour"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "Organic turmeric powder was recalled for a non-permitted colour identified as a food chemical hazard.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "brandNames",
+          "category",
+          "hazard",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "ca-recalls-82935",
+      "source": "CA_RECALLS",
+      "title": "Benzocaine Crystalline Powder USP, Hydroquinone Crystalline Powder USP and Coal Tar Topical Solution USP: Deficiencies in Good Manufacturing Practices (GMP).",
+      "recallDate": "2026-11-27",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/benzocaine-crystalline-powder-usp-hydroquinone-crystalline-powder-usp-and-coal-tar",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "health-personal-care",
+        "productType": "health-personal-care-other",
+        "hazardType": "quality-defect",
+        "hazardTags": [
+          "good-manufacturing-practices",
+          "product-quality"
+        ],
+        "recallDomain": "medical-health",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.91,
+        "needsReview": false,
+        "reason": "The listed USP drug ingredients are recalled for product quality deficiencies in good manufacturing practices.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "category",
+          "hazard",
+          "remedy",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "ca-recalls-83015",
+      "source": "CA_RECALLS",
+      "title": "Winter Proof, Kleen-Flo, Moto Master and Prestone Lock De-Icers recalled due to potential leakage and fire hazard",
+      "recallDate": "2026-11-26",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/winter-proof-kleen-flo-motomaster-and-prestone-lock-icers-recalled-due-potential",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "chemicals-cleaning",
+        "productType": "chemical-product",
+        "hazardType": "fire",
+        "hazardTags": [
+          "lock-de-icer",
+          "leakage",
+          "fire-hazard"
+        ],
+        "recallDomain": "chemical",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.93,
+        "needsReview": false,
+        "reason": "The lock de-icer chemical products are recalled because of potential leakage and fire hazard.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "brandNames",
+          "category",
+          "hazard",
+          "remedy",
+          "description",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "ca-recalls-83020",
+      "source": "CA_RECALLS",
+      "title": "Transport Canada Recall - 2026548 - INDIAN MOTORCYCLE COMPANY",
+      "recallDate": "2026-11-25",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2026548-indian-motorcycle-company",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "vehicles-mobility",
+        "productType": "vehicles-other",
+        "hazardType": "injury",
+        "hazardTags": [
+          "lights and instruments"
+        ],
+        "recallDomain": "vehicle",
+        "audience": [
+          "vehicle-users"
+        ],
+        "confidence": 0.9,
+        "needsReview": false,
+        "reason": "The notice identifies an Indian Motorcycle with a lights and instruments issue.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "brandNames",
+          "category",
+          "hazard",
+          "source"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "ca-recalls-83019",
+      "source": "CA_RECALLS",
+      "title": "Transport Canada Recall - 2026547 - ROSENBAUER",
+      "recallDate": "2026-11-25",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2026547-rosenbauer",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "vehicles-mobility",
+        "productType": "vehicles-other",
+        "hazardType": "electric-shock",
+        "hazardTags": [
+          "vehicle electrical system"
+        ],
+        "recallDomain": "vehicle",
+        "audience": [
+          "vehicle-users"
+        ],
+        "confidence": 0.9,
+        "needsReview": false,
+        "reason": "The notice identifies a medium or heavy truck with an electrical issue.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "brandNames",
+          "category",
+          "hazard",
+          "source"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "ca-recalls-83018",
+      "source": "CA_RECALLS",
+      "title": "Transport Canada Recall - 2026545 - DAIMLER TRUCK NORTH AMERICA",
+      "recallDate": "2026-11-25",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2026545-daimler-truck-north-america",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "vehicles-mobility",
+        "productType": "vehicles-other",
+        "hazardType": "injury",
+        "hazardTags": [
+          "powertrain"
+        ],
+        "recallDomain": "vehicle",
+        "audience": [
+          "vehicle-users"
+        ],
+        "confidence": 0.9,
+        "needsReview": false,
+        "reason": "The notice identifies a medium or heavy truck with a powertrain issue.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "brandNames",
+          "category",
+          "hazard",
+          "source"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "ca-recalls-83017",
+      "source": "CA_RECALLS",
+      "title": "Transport Canada Recall - 2026543 - HARLEY-DAVIDSON",
+      "recallDate": "2026-11-25",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2026543-harley-davidson",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "vehicles-mobility",
+        "productType": "vehicles-other",
+        "hazardType": "injury",
+        "hazardTags": [
+          "powertrain"
+        ],
+        "recallDomain": "vehicle",
+        "audience": [
+          "vehicle-users"
+        ],
+        "confidence": 0.9,
+        "needsReview": false,
+        "reason": "The notice identifies a Harley-Davidson motorcycle with a powertrain issue.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "brandNames",
+          "category",
+          "hazard",
+          "source"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "ca-recalls-83016",
+      "source": "CA_RECALLS",
+      "title": "Transport Canada Recall - 2026542 - HONDA",
+      "recallDate": "2026-11-25",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2026542-honda",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "vehicles-mobility",
+        "productType": "passenger-vehicle",
+        "hazardType": "injury",
+        "hazardTags": [
+          "brakes"
+        ],
+        "recallDomain": "vehicle",
+        "audience": [
+          "vehicle-users"
+        ],
+        "confidence": 0.9,
+        "needsReview": false,
+        "reason": "The notice identifies an Acura/Honda SUV with a brake-related issue.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "brandNames",
+          "category",
+          "hazard",
+          "source"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119825",
+      "source": "EU_SAFETY_GATE",
+      "title": "Soft toy - Safety Gate alert",
+      "recallDate": "2026-11-27",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119825",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "baby-kids",
+        "productType": "toy",
+        "hazardType": "choking",
+        "hazardTags": [
+          "detachable-small-part"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "children"
+        ],
+        "confidence": 0.97,
+        "needsReview": false,
+        "reason": "The soft toy has a detachable zipper slider that a small child could choke on.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "category",
+          "hazard",
+          "remedy",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119918",
+      "source": "EU_SAFETY_GATE",
+      "title": "Shein - Decorative pastry - Safety Gate alert",
+      "recallDate": "2026-11-27",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119918",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "furniture-household",
+        "productType": "household-product",
+        "hazardType": "choking",
+        "hazardTags": [
+          "food-imitating-product",
+          "magnet-ingestion",
+          "intestinal-injury"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "children"
+        ],
+        "confidence": 0.97,
+        "needsReview": false,
+        "reason": "The decorative cake magnet may be mistaken for food and poses choking and intestinal injury risks if swallowed.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "category",
+          "hazard",
+          "remedy"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119830",
+      "source": "EU_SAFETY_GATE",
+      "title": "Em Milano ® - Gel nail polish - Safety Gate alert",
+      "recallDate": "2026-11-27",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119830",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "health-personal-care",
+        "productType": "cosmetic",
+        "hazardType": "chemical-exposure",
+        "hazardTags": [
+          "prohibited-ingredient",
+          "reproductive-harm",
+          "unborn-child-risk",
+          "allergic-skin-reaction"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general",
+          "pregnant-people",
+          "allergy-sensitive-consumers"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The gel nail polish contains prohibited TPO, associated with reproductive and skin allergy risks.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "brandNames",
+          "category",
+          "hazard",
+          "remedy",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119835",
+      "source": "EU_SAFETY_GATE",
+      "title": "Em Milano ® - Gel nail polish - Safety Gate alert",
+      "recallDate": "2026-11-27",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119835",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "health-personal-care",
+        "productType": "cosmetic",
+        "hazardType": "chemical-exposure",
+        "hazardTags": [
+          "prohibited-ingredient",
+          "reproductive-harm",
+          "unborn-child-risk",
+          "allergic-skin-reaction"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general",
+          "pregnant-people",
+          "allergy-sensitive-consumers"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The gel nail polish contains prohibited TPO, associated with reproductive and skin allergy risks.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "brandNames",
+          "category",
+          "hazard",
+          "remedy",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119952",
+      "source": "EU_SAFETY_GATE",
+      "title": "Lamp - Safety Gate alert",
+      "recallDate": "2026-11-27",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119952",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "electronics-batteries",
+        "productType": "lighting",
+        "hazardType": "electric-shock",
+        "hazardTags": [
+          "insufficient-insulation",
+          "live-metal-parts"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.98,
+        "needsReview": false,
+        "reason": "The lamp lacks adequate mains insulation, allowing metallic parts to become live and cause electric shock.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "category",
+          "hazard",
+          "remedy",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119843",
+      "source": "EU_SAFETY_GATE",
+      "title": "Smoke detector - Safety Gate alert",
+      "recallDate": "2026-11-27",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119843",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "electronics-batteries",
+        "productType": "electronics-other",
+        "hazardType": "regulatory-noncompliance",
+        "hazardTags": [
+          "smoke-detection-failure",
+          "asphyxiation-risk",
+          "burn-risk",
+          "fire-risk"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The smoke detector is insufficiently sensitive to detect smoke and may fail to warn occupants of fire or smoke.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "category",
+          "hazard",
+          "remedy",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119873",
+      "source": "EU_SAFETY_GATE",
+      "title": "Earrings - Safety Gate alert",
+      "recallDate": "2026-11-27",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119873",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "clothing-accessories",
+        "productType": "jewelry-accessory",
+        "hazardType": "chemical-exposure",
+        "hazardTags": [
+          "lead",
+          "cadmium"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general",
+          "children",
+          "pregnant-people"
+        ],
+        "confidence": 0.96,
+        "needsReview": false,
+        "reason": "The earrings contain excessive lead and cadmium, which can harm health and affect children or unborn children.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "category",
+          "hazard",
+          "remedy",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119858",
+      "source": "EU_SAFETY_GATE",
+      "title": "vhbw - Charger - Safety Gate alert",
+      "recallDate": "2026-11-27",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119858",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "electronics-batteries",
+        "productType": "charger",
+        "hazardType": "electric-shock",
+        "hazardTags": [
+          "mains-wiring",
+          "insufficient-insulation-distance"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.98,
+        "needsReview": false,
+        "reason": "The charger has improperly fixed mains wires and insufficient insulation that may expose users to electric shock.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "brandNames",
+          "category",
+          "hazard",
+          "remedy",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119904",
+      "source": "EU_SAFETY_GATE",
+      "title": "Shein - Wooden toy - Safety Gate alert",
+      "recallDate": "2026-11-27",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119904",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "baby-kids",
+        "productType": "toy",
+        "hazardType": "choking",
+        "hazardTags": [
+          "detachable-small-parts"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "children"
+        ],
+        "confidence": 0.97,
+        "needsReview": false,
+        "reason": "The wooden toy contains detachable small eggs that a small child could choke on.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "brandNames",
+          "category",
+          "hazard",
+          "remedy",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119810",
+      "source": "EU_SAFETY_GATE",
+      "title": "Betty Make Up - Gel nail polish - Safety Gate alert",
+      "recallDate": "2026-11-27",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119810",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "health-personal-care",
+        "productType": "cosmetic",
+        "hazardType": "chemical-exposure",
+        "hazardTags": [
+          "prohibited-ingredient",
+          "reproductive-harm",
+          "unborn-child-risk",
+          "allergic-skin-reaction"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general",
+          "pregnant-people",
+          "allergy-sensitive-consumers"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The gel nail polish contains prohibited TPO, associated with reproductive and skin allergy risks.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "brandNames",
+          "category",
+          "hazard",
+          "remedy",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119934",
+      "source": "EU_SAFETY_GATE",
+      "title": "Elzle - Laser pointer - Safety Gate alert",
+      "recallDate": "2026-11-27",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119934",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "electronics-batteries",
+        "productType": "electronics-other",
+        "hazardType": "injury",
+        "hazardTags": [
+          "laser",
+          "eye-injury"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.96,
+        "needsReview": false,
+        "reason": "The laser pointer emits an overly powerful beam that could damage eyesight.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "brandNames",
+          "category",
+          "hazard",
+          "remedy",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119811",
+      "source": "EU_SAFETY_GATE",
+      "title": "Bella Italia Cosmetics - Gel nail polish - Safety Gate alert",
+      "recallDate": "2026-11-27",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119811",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "health-personal-care",
+        "productType": "cosmetic",
+        "hazardType": "chemical-exposure",
+        "hazardTags": [
+          "prohibited-ingredient",
+          "reproductive-harm",
+          "unborn-child-risk",
+          "allergic-skin-reaction"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general",
+          "pregnant-people",
+          "allergy-sensitive-consumers"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The gel nail polish contains prohibited TPO, associated with reproductive and skin allergy risks.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "brandNames",
+          "category",
+          "hazard",
+          "remedy",
+          "identifiers"
         ],
         "taxonomyVersion": "recall-taxonomy-v2",
         "method": "llm",
