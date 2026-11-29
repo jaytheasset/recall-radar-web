@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-11-28T10:06:19.159Z",
+  "generatedAt": "2026-11-29T10:05:35.861Z",
   "provider": "mixed",
   "model": "gemini-2.5-flash-lite + gpt-6-luna",
   "promptVersion": "recall-classifier-v2",
   "taxonomyVersion": "recall-taxonomy-v2",
-  "totalRecords": 4662,
-  "success": 4662,
+  "totalRecords": 4664,
+  "success": 4664,
   "failed": 0,
   "sourceCounts": {
     "CA_RECALLS": 848,
     "EU_SAFETY_GATE": 481,
-    "FR_RAPPELCONSO": 1504,
+    "FR_RAPPELCONSO": 1506,
     "UK_FSA": 148,
     "FSANZ_FOOD_RECALLS": 129,
     "NZ_PRODUCT_SAFETY": 154,
@@ -77890,16 +77890,12 @@
       "recordId": "fr-rappelconso-sr/03272/26",
       "source": "FR_RAPPELCONSO",
       "title": "ford - bronco voiture particulière",
-      "recallDate": "2026-11-20",
+      "recallDate": "2026-11-23",
       "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/50110/rapex",
       "success": true,
       "failed": false,
       "qualityFlags": [],
       "classification": {
-        "taxonomyVersion": "recall-taxonomy-v2",
-        "method": "llm",
-        "model": "gpt-6-luna",
-        "promptVersion": "recall-classifier-v2",
         "productFamily": "vehicles-mobility",
         "productType": "passenger-vehicle",
         "hazardType": "fire",
@@ -77911,53 +77907,58 @@
         "audience": [
           "vehicle-users"
         ],
-        "confidence": 0.95,
+        "confidence": 0.97,
         "needsReview": false,
-        "reason": "Ford Bronco passenger vehicles may develop an engine-compartment wiring short circuit and fire.",
+        "reason": "A Ford Bronco passenger vehicle may develop an engine-compartment wiring short circuit and fire due to inadequate abrasion protection.",
         "evidenceFields": [
           "title",
           "productNames",
+          "brandNames",
           "hazard",
           "description",
           "identifiers"
-        ]
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
       }
     },
     {
       "recordId": "fr-rappelconso-sr/03273/26",
       "source": "FR_RAPPELCONSO",
       "title": "porsche - 911, gt4, spyder voiture particulière.",
-      "recallDate": "2026-11-20",
+      "recallDate": "2026-11-26",
       "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/50109/rapex",
       "success": true,
       "failed": false,
       "qualityFlags": [],
       "classification": {
-        "taxonomyVersion": "recall-taxonomy-v2",
-        "method": "llm",
-        "model": "gpt-6-luna",
-        "promptVersion": "recall-classifier-v2",
         "productFamily": "vehicles-mobility",
         "productType": "passenger-vehicle",
-        "hazardType": "crash",
+        "hazardType": "injury",
         "hazardTags": [
-          "wheel detachment",
-          "defective wheel bolts"
+          "wheel bolt defect",
+          "wheel detachment"
         ],
         "recallDomain": "vehicle",
         "audience": [
           "vehicle-users"
         ],
-        "confidence": 0.94,
+        "confidence": 0.95,
         "needsReview": false,
-        "reason": "Defective wheel bolts may allow a wheel to detach and increase crash and injury risk.",
+        "reason": "Defective wheel bolts may cause the Porsche wheel locking nut to break and the wheel to detach.",
         "evidenceFields": [
           "title",
           "productNames",
+          "brandNames",
           "hazard",
-          "description",
-          "identifiers"
-        ]
+          "description"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
       }
     },
     {
@@ -78234,78 +78235,74 @@
       "recordId": "fr-rappelconso-sr/03066/26",
       "source": "FR_RAPPELCONSO",
       "title": "citroen - jumper ng véhicule utilitaire léger",
-      "recallDate": "2026-11-19",
+      "recallDate": "2026-11-27",
       "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/50095/rapex",
       "success": true,
       "failed": false,
       "qualityFlags": [],
       "classification": {
-        "taxonomyVersion": "recall-taxonomy-v2",
-        "method": "llm",
-        "model": "gpt-6-luna",
-        "promptVersion": "recall-classifier-v2",
         "productFamily": "vehicles-mobility",
         "productType": "vehicles-other",
         "hazardType": "fire",
         "hazardTags": [
-          "fuel leak",
-          "ignition risk"
+          "diesel leak",
+          "fuel system"
         ],
         "recallDomain": "vehicle",
         "audience": [
           "vehicle-users"
         ],
-        "confidence": 0.96,
+        "confidence": 0.94,
         "needsReview": false,
-        "reason": "The utility vehicle may leak diesel that can ignite and cause a fire.",
+        "reason": "Insufficient tightening in the Citroën Jumper fuel system may cause diesel to leak and ignite if it contacts an ignition source.",
         "evidenceFields": [
           "title",
           "productNames",
           "brandNames",
           "hazard",
-          "description",
-          "identifiers",
-          "rawSourceCategory"
-        ]
+          "description"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
       }
     },
     {
       "recordId": "fr-rappelconso-sr/03067/26",
       "source": "FR_RAPPELCONSO",
       "title": "opel/vauxhall - movano ng véhicule utilitaire léger",
-      "recallDate": "2026-11-19",
+      "recallDate": "2026-11-27",
       "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/50100/rapex",
       "success": true,
       "failed": false,
       "qualityFlags": [],
       "classification": {
-        "taxonomyVersion": "recall-taxonomy-v2",
-        "method": "llm",
-        "model": "gpt-6-luna",
-        "promptVersion": "recall-classifier-v2",
         "productFamily": "vehicles-mobility",
         "productType": "vehicles-other",
         "hazardType": "fire",
         "hazardTags": [
-          "fuel leak",
-          "ignition risk"
+          "diesel leak",
+          "fuel system"
         ],
         "recallDomain": "vehicle",
         "audience": [
           "vehicle-users"
         ],
-        "confidence": 0.96,
+        "confidence": 0.94,
         "needsReview": false,
-        "reason": "The utility vehicle may leak diesel that can ignite and cause a fire.",
+        "reason": "Insufficient tightening in the Opel/Vauxhall Movano fuel system may cause diesel to leak and ignite if it contacts an ignition source.",
         "evidenceFields": [
           "title",
           "productNames",
           "brandNames",
           "hazard",
-          "description",
-          "identifiers",
-          "rawSourceCategory"
-        ]
+          "description"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
       }
     },
     {
@@ -78425,37 +78422,37 @@
       "recordId": "fr-rappelconso-sr/03126/26",
       "source": "FR_RAPPELCONSO",
       "title": "volkswagen - id.buzz people, id.buzz people cargo, id.3, id.4, id.7 voiture particulière / véhicule de tourisme",
-      "recallDate": "2026-11-19",
+      "recallDate": "2026-11-27",
       "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/50111/rapex",
       "success": true,
       "failed": false,
       "qualityFlags": [],
       "classification": {
-        "taxonomyVersion": "recall-taxonomy-v2",
-        "method": "llm",
-        "model": "gpt-6-luna",
-        "promptVersion": "recall-classifier-v2",
         "productFamily": "vehicles-mobility",
         "productType": "passenger-vehicle",
         "hazardType": "fire",
         "hazardTags": [
-          "high-voltage battery overheating"
+          "high-voltage battery",
+          "overheating"
         ],
         "recallDomain": "vehicle",
         "audience": [
           "vehicle-users"
         ],
-        "confidence": 0.96,
+        "confidence": 0.95,
         "needsReview": false,
-        "reason": "The vehicle's high-voltage battery may overheat at a high charge level, increasing fire risk.",
+        "reason": "The listed Volkswagen vehicles' high-voltage batteries may overheat at a high state of charge and increase fire risk.",
         "evidenceFields": [
           "title",
           "productNames",
+          "brandNames",
           "hazard",
-          "description",
-          "identifiers",
-          "rawSourceCategory"
-        ]
+          "description"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
       }
     },
     {
@@ -78657,22 +78654,18 @@
       "recordId": "fr-rappelconso-sr/03090/26",
       "source": "FR_RAPPELCONSO",
       "title": "volkswagen - atlas, tiguan allspace voiture particulière",
-      "recallDate": "2026-11-17",
+      "recallDate": "2026-11-27",
       "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/50105/rapex",
       "success": true,
       "failed": false,
       "qualityFlags": [],
       "classification": {
-        "taxonomyVersion": "recall-taxonomy-v2",
-        "method": "llm",
-        "model": "gpt-6-luna",
-        "promptVersion": "recall-classifier-v2",
         "productFamily": "vehicles-mobility",
         "productType": "passenger-vehicle",
         "hazardType": "crash",
         "hazardTags": [
-          "steering rack bolt corrosion",
-          "loss of steering control"
+          "steering bolt corrosion",
+          "loss of steering"
         ],
         "recallDomain": "vehicle",
         "audience": [
@@ -78680,37 +78673,36 @@
         ],
         "confidence": 0.95,
         "needsReview": false,
-        "reason": "Corrosion may fracture the steering rack bolt and cause loss of steering capability, increasing accident risk.",
+        "reason": "Moisture may corrode and fracture a steering rack bolt in the Volkswagen vehicles, causing loss of steering capability.",
         "evidenceFields": [
           "title",
           "productNames",
           "brandNames",
-          "category",
           "hazard",
           "description"
-        ]
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
       }
     },
     {
       "recordId": "fr-rappelconso-sr/03068/26",
       "source": "FR_RAPPELCONSO",
       "title": "cupra - raval, terramar voiture particulière",
-      "recallDate": "2026-11-17",
+      "recallDate": "2026-11-27",
       "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/50098/rapex",
       "success": true,
       "failed": false,
       "qualityFlags": [],
       "classification": {
-        "taxonomyVersion": "recall-taxonomy-v2",
-        "method": "llm",
-        "model": "gpt-6-luna",
-        "promptVersion": "recall-classifier-v2",
         "productFamily": "vehicles-mobility",
         "productType": "passenger-vehicle",
         "hazardType": "injury",
         "hazardTags": [
-          "seat belt anchorage defect",
-          "collision injury risk"
+          "seat belt anchorage",
+          "restraint"
         ],
         "recallDomain": "vehicle",
         "audience": [
@@ -78718,37 +78710,36 @@
         ],
         "confidence": 0.95,
         "needsReview": false,
-        "reason": "Cupra Raval and Terramar seat belts may be improperly secured at lower anchor points, increasing injury risk in a collision.",
+        "reason": "The Cupra front seat belts may be incorrectly secured at their lower anchor points, impairing restraint in a collision.",
         "evidenceFields": [
           "title",
           "productNames",
           "brandNames",
-          "category",
           "hazard",
           "description"
-        ]
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
       }
     },
     {
       "recordId": "fr-rappelconso-sr/03079/26",
       "source": "FR_RAPPELCONSO",
       "title": "audi - q3, q3 sportback voiture particulière",
-      "recallDate": "2026-11-17",
+      "recallDate": "2026-11-27",
       "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/50099/rapex",
       "success": true,
       "failed": false,
       "qualityFlags": [],
       "classification": {
-        "taxonomyVersion": "recall-taxonomy-v2",
-        "method": "llm",
-        "model": "gpt-6-luna",
-        "promptVersion": "recall-classifier-v2",
         "productFamily": "vehicles-mobility",
         "productType": "passenger-vehicle",
         "hazardType": "crash",
         "hazardTags": [
-          "steering rack bolt corrosion",
-          "loss of steering control"
+          "steering bolt corrosion",
+          "loss of steering"
         ],
         "recallDomain": "vehicle",
         "audience": [
@@ -78756,37 +78747,36 @@
         ],
         "confidence": 0.95,
         "needsReview": false,
-        "reason": "Corrosion may fracture the steering rack bolt and cause loss of steering capability, increasing accident risk.",
+        "reason": "Moisture may corrode and fracture a steering rack bolt in the Audi vehicles, causing loss of steering capability.",
         "evidenceFields": [
           "title",
           "productNames",
           "brandNames",
-          "category",
           "hazard",
           "description"
-        ]
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
       }
     },
     {
       "recordId": "fr-rappelconso-sr/03001/26",
       "source": "FR_RAPPELCONSO",
       "title": "volkswagen (vw) - id.polo voiture particulière",
-      "recallDate": "2026-11-17",
+      "recallDate": "2026-11-27",
       "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/50089/rapex",
       "success": true,
       "failed": false,
       "qualityFlags": [],
       "classification": {
-        "taxonomyVersion": "recall-taxonomy-v2",
-        "method": "llm",
-        "model": "gpt-6-luna",
-        "promptVersion": "recall-classifier-v2",
         "productFamily": "vehicles-mobility",
         "productType": "passenger-vehicle",
         "hazardType": "injury",
         "hazardTags": [
-          "seat belt anchorage defect",
-          "injury risk"
+          "seat belt anchorage",
+          "restraint"
         ],
         "recallDomain": "vehicle",
         "audience": [
@@ -78794,15 +78784,18 @@
         ],
         "confidence": 0.95,
         "needsReview": false,
-        "reason": "Volkswagen ID.Polo seat belts may not be properly secured at the anchorage point, increasing injury risk.",
+        "reason": "The Volkswagen ID.Polo seat belts may not be correctly secured at their anchorage, reducing restraint protection in a crash.",
         "evidenceFields": [
           "title",
           "productNames",
           "brandNames",
-          "category",
           "hazard",
           "description"
-        ]
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
       }
     },
     {
@@ -79156,40 +79149,37 @@
       "recordId": "fr-rappelconso-sr/03092/26",
       "source": "FR_RAPPELCONSO",
       "title": "ktm - 1290 super duke rr, brabus 1300 r motocyclette",
-      "recallDate": "2026-11-16",
+      "recallDate": "2026-11-27",
       "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/50114/rapex",
       "success": true,
       "failed": false,
       "qualityFlags": [],
       "classification": {
-        "taxonomyVersion": "recall-taxonomy-v2",
-        "method": "llm",
-        "model": "gpt-6-luna",
-        "promptVersion": "recall-classifier-v2",
         "productFamily": "vehicles-mobility",
-        "productType": "vehicles-other",
+        "productType": "other",
         "hazardType": "crash",
         "hazardTags": [
-          "steering damper",
-          "steering lock",
+          "motorcycle steering damper",
           "loss of control"
         ],
         "recallDomain": "vehicle",
         "audience": [
           "vehicle-users"
         ],
-        "confidence": 0.95,
+        "confidence": 0.94,
         "needsReview": false,
-        "reason": "A loose steering-damper connection may cause the damper to lock the motorcycle's steering and increase crash risk.",
+        "reason": "The KTM steering damper connection may loosen and cause the damper to lock the steering.",
         "evidenceFields": [
           "title",
           "productNames",
           "brandNames",
           "hazard",
-          "description",
-          "rawSourceCategory",
-          "identifiers"
-        ]
+          "description"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
       }
     },
     {
@@ -79842,74 +79832,74 @@
       "recordId": "fr-rappelconso-sr/03168/26",
       "source": "FR_RAPPELCONSO",
       "title": "skoda - octavia iii, superb iii, karoq, kodiaq i voiture particulière",
-      "recallDate": "2026-11-13",
+      "recallDate": "2026-11-24",
       "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/50108/rapex",
       "success": true,
       "failed": false,
       "qualityFlags": [],
       "classification": {
-        "taxonomyVersion": "recall-taxonomy-v2",
-        "method": "llm",
-        "model": "gpt-6-luna",
-        "promptVersion": "recall-classifier-v2",
         "productFamily": "vehicles-mobility",
         "productType": "passenger-vehicle",
         "hazardType": "crash",
         "hazardTags": [
-          "steering-bolt-corrosion",
-          "loss-of-steering"
+          "steering bolt corrosion",
+          "loss of steering"
         ],
         "recallDomain": "vehicle",
         "audience": [
           "vehicle-users"
         ],
-        "confidence": 0.96,
+        "confidence": 0.95,
         "needsReview": false,
-        "reason": "A corroded steering rack bolt may fracture and cause loss of steering control.",
+        "reason": "Moisture may corrode and fracture a steering rack bolt in the Škoda vehicles, causing loss of steering capability.",
         "evidenceFields": [
           "title",
           "productNames",
+          "brandNames",
           "hazard",
-          "description",
-          "rawSourceCategory"
-        ]
+          "description"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
       }
     },
     {
       "recordId": "fr-rappelconso-sr/03179/26",
       "source": "FR_RAPPELCONSO",
       "title": "mercedes-benz - s-class voiture particulière",
-      "recallDate": "2026-11-13",
+      "recallDate": "2026-11-24",
       "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/50107/rapex",
       "success": true,
       "failed": false,
       "qualityFlags": [],
       "classification": {
-        "taxonomyVersion": "recall-taxonomy-v2",
-        "method": "llm",
-        "model": "gpt-6-luna",
-        "promptVersion": "recall-classifier-v2",
         "productFamily": "vehicles-mobility",
         "productType": "passenger-vehicle",
         "hazardType": "crash",
         "hazardTags": [
-          "brake-fluid-leak",
-          "reduced-braking-performance"
+          "brake fluid leak",
+          "reduced braking"
         ],
         "recallDomain": "vehicle",
         "audience": [
           "vehicle-users"
         ],
-        "confidence": 0.96,
+        "confidence": 0.95,
         "needsReview": false,
-        "reason": "Leaking front brake hoses may reduce braking performance and increase accident risk.",
+        "reason": "Leaking front axle brake hoses may reduce braking performance and traction for following vehicles.",
         "evidenceFields": [
           "title",
           "productNames",
+          "brandNames",
           "hazard",
-          "description",
-          "rawSourceCategory"
-        ]
+          "description"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
       }
     },
     {
@@ -81644,35 +81634,37 @@
       "recordId": "fr-rappelconso-sr/02467/26",
       "source": "FR_RAPPELCONSO",
       "title": "hyundai - santa fe (mx5 hev) voiture particulière",
-      "recallDate": "2026-11-06",
+      "recallDate": "2026-11-23",
       "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/49918/rapex",
       "success": true,
       "failed": false,
       "qualityFlags": [],
       "classification": {
-        "taxonomyVersion": "recall-taxonomy-v2",
-        "method": "llm",
-        "model": "gpt-6-luna",
-        "promptVersion": "recall-classifier-v2",
         "productFamily": "vehicles-mobility",
         "productType": "passenger-vehicle",
-        "hazardType": "crash",
+        "hazardType": "injury",
         "hazardTags": [
-          "seat belt anchor"
+          "seat belt anchorage",
+          "restraint"
         ],
         "recallDomain": "vehicle",
         "audience": [
           "vehicle-users"
         ],
-        "confidence": 0.94,
+        "confidence": 0.95,
         "needsReview": false,
-        "reason": "A front seat belt anchor may misalign or detach, reducing restraint function in a collision.",
+        "reason": "The Hyundai Santa Fe front seat belt anchor may become misaligned or detached, increasing injury risk in a crash.",
         "evidenceFields": [
           "title",
           "productNames",
+          "brandNames",
           "hazard",
           "description"
-        ]
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
       }
     },
     {
@@ -81749,21 +81741,18 @@
       "recordId": "fr-rappelconso-sr/03129/26",
       "source": "FR_RAPPELCONSO",
       "title": "cupra - born voiture particulière",
-      "recallDate": "2026-11-06",
+      "recallDate": "2026-11-27",
       "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/50112/rapex",
       "success": true,
       "failed": false,
       "qualityFlags": [],
       "classification": {
-        "taxonomyVersion": "recall-taxonomy-v2",
-        "method": "llm",
-        "model": "gpt-6-luna",
-        "promptVersion": "recall-classifier-v2",
         "productFamily": "vehicles-mobility",
         "productType": "passenger-vehicle",
         "hazardType": "fire",
         "hazardTags": [
-          "high-voltage battery overheating"
+          "high-voltage battery",
+          "overheating"
         ],
         "recallDomain": "vehicle",
         "audience": [
@@ -81771,34 +81760,36 @@
         ],
         "confidence": 0.95,
         "needsReview": false,
-        "reason": "The high-voltage battery may overheat at a high state of charge and increase fire risk.",
+        "reason": "The Cupra Born high-voltage battery may overheat at a high state of charge and increase fire risk.",
         "evidenceFields": [
           "title",
           "productNames",
+          "brandNames",
           "hazard",
           "description"
-        ]
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
       }
     },
     {
       "recordId": "fr-rappelconso-sr/03125/26",
       "source": "FR_RAPPELCONSO",
       "title": "volkswagen - id.4, id.7 voiture particulière",
-      "recallDate": "2026-11-06",
+      "recallDate": "2026-11-27",
       "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/50113/rapex",
       "success": true,
       "failed": false,
       "qualityFlags": [],
       "classification": {
-        "taxonomyVersion": "recall-taxonomy-v2",
-        "method": "llm",
-        "model": "gpt-6-luna",
-        "promptVersion": "recall-classifier-v2",
         "productFamily": "vehicles-mobility",
         "productType": "passenger-vehicle",
         "hazardType": "fire",
         "hazardTags": [
-          "high-voltage battery overheating"
+          "high-voltage battery",
+          "overheating"
         ],
         "recallDomain": "vehicle",
         "audience": [
@@ -81806,34 +81797,36 @@
         ],
         "confidence": 0.95,
         "needsReview": false,
-        "reason": "The high-voltage battery may overheat at a high state of charge and increase fire risk.",
+        "reason": "The Volkswagen ID.4 and ID.7 high-voltage batteries may overheat at a high state of charge and increase fire risk.",
         "evidenceFields": [
           "title",
           "productNames",
+          "brandNames",
           "hazard",
           "description"
-        ]
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
       }
     },
     {
       "recordId": "fr-rappelconso-sr/03091/26",
       "source": "FR_RAPPELCONSO",
       "title": "lexus - nx voiture particulière",
-      "recallDate": "2026-11-06",
+      "recallDate": "2026-11-27",
       "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/50106/rapex",
       "success": true,
       "failed": false,
       "qualityFlags": [],
       "classification": {
-        "taxonomyVersion": "recall-taxonomy-v2",
-        "method": "llm",
-        "model": "gpt-6-luna",
-        "promptVersion": "recall-classifier-v2",
         "productFamily": "vehicles-mobility",
         "productType": "passenger-vehicle",
         "hazardType": "crash",
         "hazardTags": [
-          "dashboard warning indicators"
+          "dashboard display failure",
+          "warning indicators"
         ],
         "recallDomain": "vehicle",
         "audience": [
@@ -81841,13 +81834,18 @@
         ],
         "confidence": 0.94,
         "needsReview": false,
-        "reason": "A dashboard display fault may hide vehicle warning indicators and increase accident risk.",
+        "reason": "A dashboard display error may hide oil pressure, coolant temperature and charging warnings from the driver.",
         "evidenceFields": [
           "title",
           "productNames",
+          "brandNames",
           "hazard",
           "description"
-        ]
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
       }
     },
     {
@@ -84185,37 +84183,38 @@
       "recordId": "fr-rappelconso-sr/02850/26",
       "source": "FR_RAPPELCONSO",
       "title": "tesla - model 3 voiture particulière",
-      "recallDate": "2026-10-30",
+      "recallDate": "2026-11-23",
       "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/50104/rapex",
       "success": true,
       "failed": false,
       "qualityFlags": [],
       "classification": {
-        "taxonomyVersion": "recall-taxonomy-v2",
-        "method": "llm",
-        "model": "gpt-6-luna",
-        "promptVersion": "recall-classifier-v2",
         "productFamily": "vehicles-mobility",
         "productType": "passenger-vehicle",
-        "hazardType": "crash",
+        "hazardType": "injury",
         "hazardTags": [
           "side-impact collision",
-          "occupant injury"
+          "occupant injury risk"
         ],
         "recallDomain": "vehicle",
         "audience": [
           "vehicle-users"
         ],
-        "confidence": 0.95,
+        "confidence": 0.96,
         "needsReview": false,
-        "reason": "The vehicle may provide inadequate occupant protection during a side impact collision, increasing injury risk.",
+        "reason": "A Tesla Model 3 passenger car may provide insufficient protection in a side impact, increasing occupant injury risk.",
         "evidenceFields": [
           "title",
           "productNames",
+          "brandNames",
           "hazard",
           "description",
-          "rawSourceCategory"
-        ]
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
       }
     },
     {
@@ -84259,23 +84258,18 @@
       "recordId": "fr-rappelconso-sr/03073/26",
       "source": "FR_RAPPELCONSO",
       "title": "peugeot - boxer ng véhicule utilitaire léger",
-      "recallDate": "2026-10-30",
+      "recallDate": "2026-11-27",
       "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/50096/rapex",
       "success": true,
       "failed": false,
       "qualityFlags": [],
       "classification": {
-        "taxonomyVersion": "recall-taxonomy-v2",
-        "method": "llm",
-        "model": "gpt-6-luna",
-        "promptVersion": "recall-classifier-v2",
         "productFamily": "vehicles-mobility",
         "productType": "vehicles-other",
         "hazardType": "fire",
         "hazardTags": [
-          "fuel leak",
-          "diesel",
-          "fire"
+          "diesel leak",
+          "fuel system"
         ],
         "recallDomain": "vehicle",
         "audience": [
@@ -84283,37 +84277,36 @@
         ],
         "confidence": 0.94,
         "needsReview": false,
-        "reason": "Insufficient fuel pressure damper tightening can cause a diesel leak that may ignite.",
+        "reason": "Insufficient tightening in the Peugeot Boxer fuel system may cause diesel to leak and ignite if it contacts an ignition source.",
         "evidenceFields": [
           "title",
           "productNames",
+          "brandNames",
           "hazard",
-          "description",
-          "identifiers"
-        ]
+          "description"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
       }
     },
     {
       "recordId": "fr-rappelconso-sr/03074/26",
       "source": "FR_RAPPELCONSO",
       "title": "fiat - ducato ng véhicule utilitaire léger",
-      "recallDate": "2026-10-30",
+      "recallDate": "2026-11-27",
       "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/50097/rapex",
       "success": true,
       "failed": false,
       "qualityFlags": [],
       "classification": {
-        "taxonomyVersion": "recall-taxonomy-v2",
-        "method": "llm",
-        "model": "gpt-6-luna",
-        "promptVersion": "recall-classifier-v2",
         "productFamily": "vehicles-mobility",
         "productType": "vehicles-other",
         "hazardType": "fire",
         "hazardTags": [
-          "fuel leak",
-          "diesel",
-          "fire"
+          "diesel leak",
+          "fuel system"
         ],
         "recallDomain": "vehicle",
         "audience": [
@@ -84321,14 +84314,18 @@
         ],
         "confidence": 0.94,
         "needsReview": false,
-        "reason": "Insufficient fuel pressure damper tightening can cause a diesel leak that may ignite.",
+        "reason": "Insufficient tightening in the Fiat Ducato fuel system may cause diesel to leak and ignite if it contacts an ignition source.",
         "evidenceFields": [
           "title",
           "productNames",
+          "brandNames",
           "hazard",
-          "description",
-          "identifiers"
-        ]
+          "description"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
       }
     },
     {
@@ -86309,81 +86306,74 @@
       "recordId": "fr-rappelconso-sr/02935/26",
       "source": "FR_RAPPELCONSO",
       "title": "volkswagen (vw) - caddy, golf sportsvan, golf variant 7, tiguan, tiguan allspace, touran voiture particulière",
-      "recallDate": "2026-10-23",
+      "recallDate": "2026-11-27",
       "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/50103/rapex",
       "success": true,
       "failed": false,
       "qualityFlags": [],
       "classification": {
-        "taxonomyVersion": "recall-taxonomy-v2",
-        "method": "llm",
-        "model": "gpt-6-luna",
-        "promptVersion": "recall-classifier-v2",
         "productFamily": "vehicles-mobility",
         "productType": "passenger-vehicle",
         "hazardType": "crash",
         "hazardTags": [
-          "steering failure",
-          "steering rack bolt corrosion",
+          "steering bolt corrosion",
           "loss of steering"
         ],
         "recallDomain": "vehicle",
         "audience": [
           "vehicle-users"
         ],
-        "confidence": 0.94,
+        "confidence": 0.95,
         "needsReview": false,
-        "reason": "Moisture may corrode and fracture a steering rack bolt, causing loss of steering and increasing accident risk.",
+        "reason": "Moisture may corrode and fracture a steering rack bolt in the listed Volkswagen vehicles, causing loss of steering capability.",
         "evidenceFields": [
           "title",
           "productNames",
           "brandNames",
-          "category",
           "hazard",
-          "description",
-          "rawSourceCategory",
-          "identifiers"
-        ]
+          "description"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
       }
     },
     {
       "recordId": "fr-rappelconso-sr/03007/26",
       "source": "FR_RAPPELCONSO",
       "title": "triumph - tf450-e motocyclette",
-      "recallDate": "2026-10-23",
+      "recallDate": "2026-11-27",
       "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/50091/rapex",
       "success": true,
       "failed": false,
       "qualityFlags": [],
       "classification": {
-        "taxonomyVersion": "recall-taxonomy-v2",
-        "method": "llm",
-        "model": "gpt-6-luna",
-        "promptVersion": "recall-classifier-v2",
         "productFamily": "vehicles-mobility",
-        "productType": "vehicles-other",
+        "productType": "other",
         "hazardType": "crash",
         "hazardTags": [
-          "loss of propulsion",
-          "engine failure"
+          "motorcycle",
+          "loss of propulsion"
         ],
         "recallDomain": "vehicle",
         "audience": [
           "vehicle-users"
         ],
-        "confidence": 0.92,
+        "confidence": 0.93,
         "needsReview": false,
-        "reason": "A defective exhaust swingarm shaft may cause loss of engine power or propulsion and increase accident risk.",
+        "reason": "A defective Triumph TF450-E exhaust swingarm shaft may seize and cause a sudden loss of propulsion.",
         "evidenceFields": [
           "title",
           "productNames",
           "brandNames",
-          "category",
           "hazard",
-          "description",
-          "rawSourceCategory",
-          "identifiers"
-        ]
+          "description"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
       }
     },
     {
@@ -86472,23 +86462,18 @@
       "recordId": "fr-rappelconso-sr/03006/26",
       "source": "FR_RAPPELCONSO",
       "title": "peugeot - 208 v2 - ice, mhev voiture particulière",
-      "recallDate": "2026-10-23",
+      "recallDate": "2026-11-27",
       "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/50090/rapex",
       "success": true,
       "failed": false,
       "qualityFlags": [],
       "classification": {
-        "taxonomyVersion": "recall-taxonomy-v2",
-        "method": "llm",
-        "model": "gpt-6-luna",
-        "promptVersion": "recall-classifier-v2",
         "productFamily": "vehicles-mobility",
         "productType": "passenger-vehicle",
         "hazardType": "fire",
         "hazardTags": [
           "coolant incompatibility",
-          "overheating",
-          "hybrid components"
+          "overheating"
         ],
         "recallDomain": "vehicle",
         "audience": [
@@ -86496,80 +86481,36 @@
         ],
         "confidence": 0.94,
         "needsReview": false,
-        "reason": "Incompatible coolant may cause leaks and overheating that could lead to vehicle or hybrid component fire.",
+        "reason": "Incompatible coolant may cause corrosion, blockages and leaks that can overheat the engine or hybrid components and lead to fire.",
         "evidenceFields": [
           "title",
           "productNames",
           "brandNames",
-          "category",
           "hazard",
-          "description",
-          "rawSourceCategory",
-          "identifiers"
-        ]
+          "description"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
       }
     },
     {
       "recordId": "fr-rappelconso-sr/02940/26",
       "source": "FR_RAPPELCONSO",
       "title": "volvo - voiture particulière",
-      "recallDate": "2026-10-23",
+      "recallDate": "2026-11-27",
       "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/50094/rapex",
       "success": true,
       "failed": false,
       "qualityFlags": [],
       "classification": {
-        "taxonomyVersion": "recall-taxonomy-v2",
-        "method": "llm",
-        "model": "gpt-6-luna",
-        "promptVersion": "recall-classifier-v2",
         "productFamily": "vehicles-mobility",
         "productType": "passenger-vehicle",
         "hazardType": "injury",
         "hazardTags": [
-          "seat head cushions may detach",
-          "collision injury"
-        ],
-        "recallDomain": "vehicle",
-        "audience": [
-          "vehicle-users"
-        ],
-        "confidence": 0.93,
-        "needsReview": false,
-        "reason": "Front seat head cushions may detach during a collision and increase occupant injury risk.",
-        "evidenceFields": [
-          "title",
-          "productNames",
-          "brandNames",
-          "category",
-          "hazard",
-          "description",
-          "rawSourceCategory",
-          "identifiers"
-        ]
-      }
-    },
-    {
-      "recordId": "fr-rappelconso-sr/02938/26",
-      "source": "FR_RAPPELCONSO",
-      "title": "seat - ateca, tarraco voiture particulière",
-      "recallDate": "2026-10-23",
-      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/50102/rapex",
-      "success": true,
-      "failed": false,
-      "qualityFlags": [],
-      "classification": {
-        "taxonomyVersion": "recall-taxonomy-v2",
-        "method": "llm",
-        "model": "gpt-6-luna",
-        "promptVersion": "recall-classifier-v2",
-        "productFamily": "vehicles-mobility",
-        "productType": "passenger-vehicle",
-        "hazardType": "crash",
-        "hazardTags": [
-          "steering failure",
-          "steering rack bolt corrosion",
-          "loss of steering"
+          "detaching headrest cushion",
+          "collision"
         ],
         "recallDomain": "vehicle",
         "audience": [
@@ -86577,17 +86518,55 @@
         ],
         "confidence": 0.94,
         "needsReview": false,
-        "reason": "Moisture may corrode and fracture a steering rack bolt, causing loss of steering and increasing accident risk.",
+        "reason": "The Volvo EX30 front seat head cushions may detach during a collision and increase the risk of injury.",
         "evidenceFields": [
           "title",
           "productNames",
           "brandNames",
-          "category",
           "hazard",
-          "description",
-          "rawSourceCategory",
-          "identifiers"
-        ]
+          "description"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-sr/02938/26",
+      "source": "FR_RAPPELCONSO",
+      "title": "seat - ateca, tarraco voiture particulière",
+      "recallDate": "2026-11-24",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/50102/rapex",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "vehicles-mobility",
+        "productType": "passenger-vehicle",
+        "hazardType": "crash",
+        "hazardTags": [
+          "steering bolt corrosion",
+          "loss of steering"
+        ],
+        "recallDomain": "vehicle",
+        "audience": [
+          "vehicle-users"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "Moisture may corrode and fracture a steering rack bolt in the SEAT vehicles, causing loss of steering capability.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "brandNames",
+          "hazard",
+          "description"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
       }
     },
     {
@@ -176370,6 +176349,80 @@
           "hazard",
           "remedy",
           "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-sr/03448/26",
+      "source": "FR_RAPPELCONSO",
+      "title": "lexus and toyota - 4runner, avensis, corolla, sequoia, gx460, is convert, is350/250, is-f , sc430 voiture particulière",
+      "recallDate": "2026-11-27",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/50115/rapex",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "vehicles-mobility",
+        "productType": "passenger-vehicle",
+        "hazardType": "injury",
+        "hazardTags": [
+          "airbag inflator rupture",
+          "projectile fragments"
+        ],
+        "recallDomain": "vehicle",
+        "audience": [
+          "vehicle-users"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The listed Toyota and Lexus passenger cars have an airbag inflator that may deteriorate and send fragments into the vehicle when deployed.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "brandNames",
+          "hazard",
+          "description"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-sr/03450/26",
+      "source": "FR_RAPPELCONSO",
+      "title": "citroën - c3 v5 voiture particulière",
+      "recallDate": "2026-11-27",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/50116/rapex",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "vehicles-mobility",
+        "productType": "passenger-vehicle",
+        "hazardType": "injury",
+        "hazardTags": [
+          "brake pedal",
+          "brake linkage"
+        ],
+        "recallDomain": "vehicle",
+        "audience": [
+          "vehicle-users"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The Citroën C3 brake pedal retaining pins may be misaligned, preventing the pedal from returning fully after braking.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "brandNames",
+          "hazard",
+          "description"
         ],
         "taxonomyVersion": "recall-taxonomy-v2",
         "method": "llm",

@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-28T10:06:19.159Z",
+  "generatedAt": "2026-11-29T10:05:35.861Z",
   "source": "MULTI",
-  "count": 4662,
+  "count": 4664,
   "countsBySource": {
     "CA_RECALLS": 848,
     "EU_SAFETY_GATE": 481,
-    "FR_RAPPELCONSO": 1504,
+    "FR_RAPPELCONSO": 1506,
     "UK_FSA": 148,
     "FSANZ_FOOD_RECALLS": 129,
     "NZ_PRODUCT_SAFETY": 154,
@@ -211567,7 +211567,7 @@
       "category": "automobiles et moyens de déplacement",
       "hazard": "incendie",
       "remedy": "",
-      "recallDate": "2026-11-20",
+      "recallDate": "2026-11-23",
       "affectedUnits": "",
       "description": "bronco voiture particulière. Identifiers: 23.09.2020 - 28.06.2026$$$$ e1*iv18/858*de5059, e1*iv18/858*de5065 le faisceau de câblage dans le compartiment moteur peut avoir une protection insuffisante contre l'abrasion. en conséquence, le gainage du faisceau de câblage peut s'user, ce qui peut exposer les fils internes, provoquant un court-circuit et un incendie. incendie",
       "slug": "ford-bronco-voiture-particuliere-fr-rappelconso-sr-03272-26",
@@ -211577,17 +211577,8 @@
       "productQuantity": "",
       "recallNumber": "sr/03272/26",
       "status": "",
-      "images": [
-        {
-          "url": "https://rappel.conso.gouv.fr/image/c99639f6-9f05-461e-a6f7-27b3c5dcb378.jpg",
-          "caption": "RappelConso product image",
-          "alt": "RappelConso recalled product image"
-        }
-      ],
-      "primaryImageUrl": "https://rappel.conso.gouv.fr/image/c99639f6-9f05-461e-a6f7-27b3c5dcb378.jpg",
-      "primaryImageAlt": "RappelConso recalled product image",
       "raw": {
-        "date_publication": "2026-11-20T00:00:00+00:00",
+        "date_publication": "2026-11-23T10:02:54+00:00",
         "numero_fiche": "sr/03272/26",
         "numero_version": 0,
         "nature_juridique_rappel": null,
@@ -211615,7 +211606,7 @@
         "modalites_de_compensation": null,
         "date_de_fin_de_la_procedure_de_rappel": null,
         "informations_complementaires_publiques": null,
-        "liens_vers_les_images": "https://rappel.conso.gouv.fr/image/c99639f6-9f05-461e-a6f7-27b3c5dcb378.jpg",
+        "liens_vers_les_images": null,
         "lien_vers_la_liste_des_produits": null,
         "lien_vers_la_liste_des_distributeurs": null,
         "lien_vers_affichette_pdf": "https://rappel.conso.gouv.fr/affichettepdf/50110/rapex",
@@ -211641,7 +211632,7 @@
       "category": "automobiles et moyens de déplacement",
       "hazard": "blessures",
       "remedy": "",
-      "recallDate": "2026-11-20",
+      "recallDate": "2026-11-26",
       "affectedUnits": "",
       "description": "911, gt4, spyder voiture particulière. Identifiers: 07.06.2024 - 19.07.2024$$$$ e13*ks18/858*00015*03 (992m), e13*ks18/858*00016*02 (982r) des boulons défectueux sur les roues peuvent provoquer la rupture de l'écrou de roue à verrouillage central. en conséquence, la roue pourrait se détacher, augmentant le risque d'accidents et de blessures. blessures",
       "slug": "porsche-911-gt4-spyder-voiture-particuliere-fr-rappelconso-sr-03273-26",
@@ -211651,17 +211642,8 @@
       "productQuantity": "",
       "recallNumber": "sr/03273/26",
       "status": "",
-      "images": [
-        {
-          "url": "https://rappel.conso.gouv.fr/image/d956f6f9-3b64-4cb1-b016-bb05ed65fef0.jpg",
-          "caption": "RappelConso product image",
-          "alt": "RappelConso recalled product image"
-        }
-      ],
-      "primaryImageUrl": "https://rappel.conso.gouv.fr/image/d956f6f9-3b64-4cb1-b016-bb05ed65fef0.jpg",
-      "primaryImageAlt": "RappelConso recalled product image",
       "raw": {
-        "date_publication": "2026-11-20T00:00:00+00:00",
+        "date_publication": "2026-11-26T10:41:53+00:00",
         "numero_fiche": "sr/03273/26",
         "numero_version": 0,
         "nature_juridique_rappel": null,
@@ -211689,7 +211671,7 @@
         "modalites_de_compensation": null,
         "date_de_fin_de_la_procedure_de_rappel": null,
         "informations_complementaires_publiques": null,
-        "liens_vers_les_images": "https://rappel.conso.gouv.fr/image/d956f6f9-3b64-4cb1-b016-bb05ed65fef0.jpg",
+        "liens_vers_les_images": null,
         "lien_vers_la_liste_des_produits": null,
         "lien_vers_la_liste_des_distributeurs": null,
         "lien_vers_affichette_pdf": "https://rappel.conso.gouv.fr/affichettepdf/50109/rapex",
@@ -212241,7 +212223,7 @@
       "category": "automobiles et moyens de déplacement",
       "hazard": "incendie",
       "remedy": "",
-      "recallDate": "2026-11-19",
+      "recallDate": "2026-11-27",
       "affectedUnits": "",
       "description": "jumper ng véhicule utilitaire léger. niv : vf7ycf6f5tg053561 - vf7ydt6fxvmd44074. Identifiers: 02.12.2025 - 31.07.2026$$$$ e3*2007/46*0046*30 e3*2007/46*0046*33 e3*2007/46*0046*35 e3*2007/46*0046*36 e3*2007/46*0051*36 e3*2007/46*0051*37 g11*2018/858*01347*01 g11*2018/858*01348*01 sur les véhicules équipés d'un moteur diesel de 2,2 l, un serrage insuffisant de l'amortisseur de pression de carburant peut créer une lacune dans l'assemblage et provoquer une fuite de diesel du système de carburant. si le combustible qui fuit entre en contact avec une source d'allumage, il pourrait s'enflammer et provoquer un incendie. incendie",
       "slug": "citroen-jumper-ng-vehicule-utilitaire-leger-fr-rappelconso-sr-03066-26",
@@ -212252,7 +212234,7 @@
       "recallNumber": "sr/03066/26",
       "status": "",
       "raw": {
-        "date_publication": "2026-11-19T10:52:22+00:00",
+        "date_publication": "2026-11-27T11:56:10+00:00",
         "numero_fiche": "sr/03066/26",
         "numero_version": 0,
         "nature_juridique_rappel": null,
@@ -212307,7 +212289,7 @@
       "category": "automobiles et moyens de déplacement",
       "hazard": "incendie",
       "remedy": "",
-      "recallDate": "2026-11-19",
+      "recallDate": "2026-11-27",
       "affectedUnits": "",
       "description": "movano ng véhicule utilitaire léger. niv : vxeydf6f3tg052269 - vxeybf6f7tmd51578. Identifiers: 03.02.2026 - 29.07.2026$$$$ e3*2007/46*0045*31 e3*2007/46*0045*33 e3*2007/46*0045*34 e3*2007/46*0045*36 e3*2007/46*0045*37 e3*2007/46*0050*36 e3*2007/46*0050*37 g11*2018/858*01349*00 g11*2018/858*01349*01 g11*2018/858*01350*01 , g11*2018/858*01350*02 sur les véhicules équipés d'un moteur diesel de 2,2 l, un serrage insuffisant de l'amortisseur de pression de carburant peut créer une lacune dans l'assemblage et provoquer une fuite de diesel du système de carburant. si le combustible qui fuit entre en contact avec une source d'allumage, il pourrait s'enflammer et provoquer un incendie. incendie",
       "slug": "opel-vauxhall-movano-ng-vehicule-utilitaire-leger-fr-rappelconso-sr-03067-26",
@@ -212318,7 +212300,7 @@
       "recallNumber": "sr/03067/26",
       "status": "",
       "raw": {
-        "date_publication": "2026-11-19T10:52:02+00:00",
+        "date_publication": "2026-11-27T11:54:27+00:00",
         "numero_fiche": "sr/03067/26",
         "numero_version": 0,
         "nature_juridique_rappel": null,
@@ -212623,7 +212605,7 @@
       "category": "automobiles et moyens de déplacement",
       "hazard": "incendie",
       "remedy": "",
-      "recallDate": "2026-11-19",
+      "recallDate": "2026-11-27",
       "affectedUnits": "",
       "description": "id.buzz people, id.buzz people cargo, id.3, id.4, id.7 voiture particulière / fourgonnette, équipée d'une batterie haute tension. Identifiers: 13.07.2022 - 06.06.2025$$$$ e1*2007/46*2033*, e1*2018/858*00004*, e1*2018/858*00164*, e1*2018/858*00165*, e1*2018/858*00306* avec un état de charge élevé, une surchauffe peut se produire à l'intérieur de la batterie haute tension et augmenter le risque d'incendie. incendie",
       "slug": "volkswagen-id-buzz-people-id-buzz-people-cargo-id-3-id-4-id-7-voiture-particuliere-vehicule-de-tourisme-fr-rappelconso-sr-03126-26",
@@ -212633,17 +212615,8 @@
       "productQuantity": "",
       "recallNumber": "sr/03126/26",
       "status": "",
-      "images": [
-        {
-          "url": "https://rappel.conso.gouv.fr/image/2ac8da5c-0078-4aa4-91eb-0db9b8253de6.jpg",
-          "caption": "RappelConso product image",
-          "alt": "RappelConso recalled product image"
-        }
-      ],
-      "primaryImageUrl": "https://rappel.conso.gouv.fr/image/2ac8da5c-0078-4aa4-91eb-0db9b8253de6.jpg",
-      "primaryImageAlt": "RappelConso recalled product image",
       "raw": {
-        "date_publication": "2026-11-19T08:14:07+00:00",
+        "date_publication": "2026-11-27T11:54:59+00:00",
         "numero_fiche": "sr/03126/26",
         "numero_version": 0,
         "nature_juridique_rappel": null,
@@ -212671,7 +212644,7 @@
         "modalites_de_compensation": null,
         "date_de_fin_de_la_procedure_de_rappel": null,
         "informations_complementaires_publiques": null,
-        "liens_vers_les_images": "https://rappel.conso.gouv.fr/image/2ac8da5c-0078-4aa4-91eb-0db9b8253de6.jpg",
+        "liens_vers_les_images": null,
         "lien_vers_la_liste_des_produits": null,
         "lien_vers_la_liste_des_distributeurs": null,
         "lien_vers_affichette_pdf": "https://rappel.conso.gouv.fr/affichettepdf/50111/rapex",
@@ -213075,7 +213048,7 @@
       "category": "automobiles et moyens de déplacement",
       "hazard": "blessures",
       "remedy": "",
-      "recallDate": "2026-11-17",
+      "recallDate": "2026-11-27",
       "affectedUnits": "",
       "description": "atlas, tiguan allspace voiture particulière. Identifiers: 28.11.2016 - 22.09.2018$$$$ e1*2001/116*0450* (tiguan allspace, 5n) la pénétration d'humidité pourrait entraîner la corrosion d'un boulon de crémaillère de direction, ce qui pourrait entraîner une fracture du boulon et une perte de la capacité de direction, augmentant ainsi le risque d'accidents. blessures",
       "slug": "volkswagen-atlas-tiguan-allspace-voiture-particuliere-fr-rappelconso-sr-03090-26",
@@ -213086,7 +213059,7 @@
       "recallNumber": "sr/03090/26",
       "status": "",
       "raw": {
-        "date_publication": "2026-11-17T08:03:41+00:00",
+        "date_publication": "2026-11-27T11:54:36+00:00",
         "numero_fiche": "sr/03090/26",
         "numero_version": 0,
         "nature_juridique_rappel": null,
@@ -213141,7 +213114,7 @@
       "category": "automobiles et moyens de déplacement",
       "hazard": "blessures",
       "remedy": "",
-      "recallDate": "2026-11-17",
+      "recallDate": "2026-11-27",
       "affectedUnits": "",
       "description": "raval, terramar voiture particulière. Identifiers: 07.06.2025 - 03.09.2026$$$$ e9*2018/858*11812* (ks), e9*2018/858*04014* (kp) les ceintures de sécurité avant peuvent être mal fixées aux points d'ancrage inférieurs. cela pourrait altérer leur fonction de retenue en cas de collision, augmentant ainsi le risque de blessure. blessures",
       "slug": "cupra-raval-terramar-voiture-particuliere-fr-rappelconso-sr-03068-26",
@@ -213152,7 +213125,7 @@
       "recallNumber": "sr/03068/26",
       "status": "",
       "raw": {
-        "date_publication": "2026-11-17T08:03:34+00:00",
+        "date_publication": "2026-11-27T11:54:03+00:00",
         "numero_fiche": "sr/03068/26",
         "numero_version": 0,
         "nature_juridique_rappel": null,
@@ -213207,7 +213180,7 @@
       "category": "automobiles et moyens de déplacement",
       "hazard": "blessures",
       "remedy": "",
-      "recallDate": "2026-11-17",
+      "recallDate": "2026-11-27",
       "affectedUnits": "",
       "description": "q3, q3 sportback voiture particulière. Identifiers: 31.10.2017 - 23.5.2024$$$$ e1*2007/46*1900* (f3) la pénétration d'humidité dans la zone du crémaillère de direction peut provoquer la corrosion d'un boulon du crémaillère de direction. en conséquence, le boulon pourrait se fracturer et entraîner une perte de la capacité de direction, augmentant ainsi le risque d'accident. blessures",
       "slug": "audi-q3-q3-sportback-voiture-particuliere-fr-rappelconso-sr-03079-26",
@@ -213218,7 +213191,7 @@
       "recallNumber": "sr/03079/26",
       "status": "",
       "raw": {
-        "date_publication": "2026-11-17T08:03:20+00:00",
+        "date_publication": "2026-11-27T11:54:14+00:00",
         "numero_fiche": "sr/03079/26",
         "numero_version": 0,
         "nature_juridique_rappel": null,
@@ -213273,7 +213246,7 @@
       "category": "automobiles et moyens de déplacement",
       "hazard": "blessures",
       "remedy": "",
-      "recallDate": "2026-11-17",
+      "recallDate": "2026-11-27",
       "affectedUnits": "",
       "description": "id.polo voiture particulière. Identifiers: 21.07.2026 - 02.09.2026$$$$ e9*2018/858*11825* (es) les ceintures de sécurité peuvent avoir été montées sans être correctement fixées au point d'ancrage. cela peut nuire à l'effet protecteur de la ceinture de sécurité en cas d'accident, ce qui augmente le risque de blessure pour la personne assise sur le siège passager. blessures",
       "slug": "volkswagen-vw-id-polo-voiture-particuliere-fr-rappelconso-sr-03001-26",
@@ -213284,7 +213257,7 @@
       "recallNumber": "sr/03001/26",
       "status": "",
       "raw": {
-        "date_publication": "2026-11-17T08:03:12+00:00",
+        "date_publication": "2026-11-27T11:48:14+00:00",
         "numero_fiche": "sr/03001/26",
         "numero_version": 0,
         "nature_juridique_rappel": null,
@@ -214012,7 +213985,7 @@
       "category": "automobiles et moyens de déplacement",
       "hazard": "blessures",
       "remedy": "",
-      "recallDate": "2026-11-16",
+      "recallDate": "2026-11-27",
       "affectedUnits": "",
       "description": "1290 super duke rr, brabus 1300 r moto. Identifiers: 02.02.2021 - 20.10.2023$$$$ e1*168/2013*00185*02-*04 (ktm super duke) la connexion à vis de l'amortisseur de direction peut se desserrer, ce qui fait que l'amortisseur de direction glisse hors de son support et verrouille la direction. cela pourrait entraîner une perte de contrôle du véhicule et augmenter le risque d'accident. blessures",
       "slug": "ktm-1290-super-duke-rr-brabus-1300-r-motocyclette-fr-rappelconso-sr-03092-26",
@@ -214022,17 +213995,8 @@
       "productQuantity": "",
       "recallNumber": "sr/03092/26",
       "status": "",
-      "images": [
-        {
-          "url": "https://rappel.conso.gouv.fr/image/671e6206-b2d0-42dd-a298-e37fce0c604a.jpg",
-          "caption": "RappelConso product image",
-          "alt": "RappelConso recalled product image"
-        }
-      ],
-      "primaryImageUrl": "https://rappel.conso.gouv.fr/image/671e6206-b2d0-42dd-a298-e37fce0c604a.jpg",
-      "primaryImageAlt": "RappelConso recalled product image",
       "raw": {
-        "date_publication": "2026-11-16T10:18:30+00:00",
+        "date_publication": "2026-11-27T11:51:20+00:00",
         "numero_fiche": "sr/03092/26",
         "numero_version": 0,
         "nature_juridique_rappel": null,
@@ -214060,7 +214024,7 @@
         "modalites_de_compensation": null,
         "date_de_fin_de_la_procedure_de_rappel": null,
         "informations_complementaires_publiques": null,
-        "liens_vers_les_images": "https://rappel.conso.gouv.fr/image/671e6206-b2d0-42dd-a298-e37fce0c604a.jpg",
+        "liens_vers_les_images": null,
         "lien_vers_la_liste_des_produits": null,
         "lien_vers_la_liste_des_distributeurs": null,
         "lien_vers_affichette_pdf": "https://rappel.conso.gouv.fr/affichettepdf/50114/rapex",
@@ -215337,7 +215301,7 @@
       "category": "automobiles et moyens de déplacement",
       "hazard": "blessures",
       "remedy": "",
-      "recallDate": "2026-11-13",
+      "recallDate": "2026-11-24",
       "affectedUnits": "",
       "description": "octavia iii, superb iii, karoq, kodiaq i voiture particulière. Identifiers: 09.03.2015 - 04.06.2024$$$$ e8*2007/46*0249*00-*30 (ns), e8*2007/46*0272*00-*39 (nu), e8*2007/46*0317*00-*25 (3v), e8*2007/46*0318*00-*10 (5e) la pénétration d'humidité pourrait entraîner la corrosion d'un boulon de crémaillère de direction, ce qui pourrait entraîner une fracture du boulon et une perte de la capacité de direction, augmentant ainsi le risque d'accidents. blessures",
       "slug": "skoda-octavia-iii-superb-iii-karoq-kodiaq-i-voiture-particuliere-fr-rappelconso-sr-03168-26",
@@ -215348,7 +215312,7 @@
       "recallNumber": "sr/03168/26",
       "status": "",
       "raw": {
-        "date_publication": "2026-11-13T00:00:00+00:00",
+        "date_publication": "2026-11-24T07:49:35+00:00",
         "numero_fiche": "sr/03168/26",
         "numero_version": 0,
         "nature_juridique_rappel": null,
@@ -215403,7 +215367,7 @@
       "category": "automobiles et moyens de déplacement",
       "hazard": "blessures",
       "remedy": "",
-      "recallDate": "2026-11-13",
+      "recallDate": "2026-11-24",
       "affectedUnits": "",
       "description": "s-class voiture particulière. Identifiers: 05.06.2019 -28.11.2024$$$$ e1*2007/46*2115*00-*15 (r2s) les tuyaux de frein de l'essieu avant peuvent présenter une fuite, ce qui provoque l'échappement du liquide de frein. cela pourrait réduire les performances de freinage et, si le fluide se déverse sur la route, réduire l'adhérence des véhicules suivants, augmentant ainsi le risque d'accident. blessures",
       "slug": "mercedes-benz-s-class-voiture-particuliere-fr-rappelconso-sr-03179-26",
@@ -215413,17 +215377,8 @@
       "productQuantity": "",
       "recallNumber": "sr/03179/26",
       "status": "",
-      "images": [
-        {
-          "url": "https://rappel.conso.gouv.fr/image/0f7be957-a866-479b-aed3-b7a9a89121b3.jpg",
-          "caption": "RappelConso product image",
-          "alt": "RappelConso recalled product image"
-        }
-      ],
-      "primaryImageUrl": "https://rappel.conso.gouv.fr/image/0f7be957-a866-479b-aed3-b7a9a89121b3.jpg",
-      "primaryImageAlt": "RappelConso recalled product image",
       "raw": {
-        "date_publication": "2026-11-13T00:00:00+00:00",
+        "date_publication": "2026-11-24T07:48:11+00:00",
         "numero_fiche": "sr/03179/26",
         "numero_version": 0,
         "nature_juridique_rappel": null,
@@ -215451,7 +215406,7 @@
         "modalites_de_compensation": null,
         "date_de_fin_de_la_procedure_de_rappel": null,
         "informations_complementaires_publiques": null,
-        "liens_vers_les_images": "https://rappel.conso.gouv.fr/image/0f7be957-a866-479b-aed3-b7a9a89121b3.jpg",
+        "liens_vers_les_images": null,
         "lien_vers_la_liste_des_produits": null,
         "lien_vers_la_liste_des_distributeurs": null,
         "lien_vers_affichette_pdf": "https://rappel.conso.gouv.fr/affichettepdf/50107/rapex",
@@ -219373,7 +219328,7 @@
       "category": "automobiles et moyens de déplacement",
       "hazard": "blessures",
       "remedy": "",
-      "recallDate": "2026-11-06",
+      "recallDate": "2026-11-23",
       "affectedUnits": "",
       "description": "santa fe (mx5 hev) voiture de tourisme. Identifiers: 13.03.2023 - 24.03.2026$$$$ e4*2018/858*00188*00 l'ancrage de la ceinture de sécurité avant peut se désaligner ou se détacher. si un accident se produit, cela peut augmenter le risque de blessures. blessures",
       "slug": "hyundai-santa-fe-mx5-hev-voiture-particuliere-fr-rappelconso-sr-02467-26",
@@ -219384,7 +219339,7 @@
       "recallNumber": "sr/02467/26",
       "status": "",
       "raw": {
-        "date_publication": "2026-11-06T08:52:35+00:00",
+        "date_publication": "2026-11-23T00:44:45+00:00",
         "numero_fiche": "sr/02467/26",
         "numero_version": 0,
         "nature_juridique_rappel": null,
@@ -219580,7 +219535,7 @@
       "category": "automobiles et moyens de déplacement",
       "hazard": "incendie",
       "remedy": "",
-      "recallDate": "2026-11-06",
+      "recallDate": "2026-11-27",
       "affectedUnits": "",
       "description": "born voiture particulière équipée de batteries haute tension. Identifiers: 12.09.2022 - 16.05.2024$$$$ k1, e9*2018/858*04001* avec un état de charge élevé, une surchauffe peut se produire à l'intérieur de la batterie haute tension et augmenter le risque d'incendie. incendie",
       "slug": "cupra-born-voiture-particuliere-fr-rappelconso-sr-03129-26",
@@ -219590,17 +219545,8 @@
       "productQuantity": "",
       "recallNumber": "sr/03129/26",
       "status": "",
-      "images": [
-        {
-          "url": "https://rappel.conso.gouv.fr/image/b12c1f0c-1936-454c-9d6c-534067bee1b9.jpg",
-          "caption": "RappelConso product image",
-          "alt": "RappelConso recalled product image"
-        }
-      ],
-      "primaryImageUrl": "https://rappel.conso.gouv.fr/image/b12c1f0c-1936-454c-9d6c-534067bee1b9.jpg",
-      "primaryImageAlt": "RappelConso recalled product image",
       "raw": {
-        "date_publication": "2026-11-06T00:00:00+00:00",
+        "date_publication": "2026-11-27T11:55:18+00:00",
         "numero_fiche": "sr/03129/26",
         "numero_version": 0,
         "nature_juridique_rappel": null,
@@ -219628,7 +219574,7 @@
         "modalites_de_compensation": null,
         "date_de_fin_de_la_procedure_de_rappel": null,
         "informations_complementaires_publiques": null,
-        "liens_vers_les_images": "https://rappel.conso.gouv.fr/image/b12c1f0c-1936-454c-9d6c-534067bee1b9.jpg",
+        "liens_vers_les_images": null,
         "lien_vers_la_liste_des_produits": null,
         "lien_vers_la_liste_des_distributeurs": null,
         "lien_vers_affichette_pdf": "https://rappel.conso.gouv.fr/affichettepdf/50112/rapex",
@@ -219655,7 +219601,7 @@
       "category": "automobiles et moyens de déplacement",
       "hazard": "incendie",
       "remedy": "",
-      "recallDate": "2026-11-06",
+      "recallDate": "2026-11-27",
       "affectedUnits": "",
       "description": "id.4, id.7 voiture particulière équipée d'une batterie haute tension. Identifiers: 18.09.2023 - 27.06.2025$$$$ e2, ed, e1*2018/858*00004*, e1*2018/858*00306* avec un état de charge élevé, une surchauffe peut se produire à l'intérieur de la batterie haute tension et augmenter le risque d'incendie. incendie",
       "slug": "volkswagen-id-4-id-7-voiture-particuliere-fr-rappelconso-sr-03125-26",
@@ -219665,17 +219611,8 @@
       "productQuantity": "",
       "recallNumber": "sr/03125/26",
       "status": "",
-      "images": [
-        {
-          "url": "https://rappel.conso.gouv.fr/image/22d41002-2287-4ff0-a21c-3639a74907fc.jpg",
-          "caption": "RappelConso product image",
-          "alt": "RappelConso recalled product image"
-        }
-      ],
-      "primaryImageUrl": "https://rappel.conso.gouv.fr/image/22d41002-2287-4ff0-a21c-3639a74907fc.jpg",
-      "primaryImageAlt": "RappelConso recalled product image",
       "raw": {
-        "date_publication": "2026-11-06T00:00:00+00:00",
+        "date_publication": "2026-11-27T11:54:46+00:00",
         "numero_fiche": "sr/03125/26",
         "numero_version": 0,
         "nature_juridique_rappel": null,
@@ -219703,7 +219640,7 @@
         "modalites_de_compensation": null,
         "date_de_fin_de_la_procedure_de_rappel": null,
         "informations_complementaires_publiques": null,
-        "liens_vers_les_images": "https://rappel.conso.gouv.fr/image/22d41002-2287-4ff0-a21c-3639a74907fc.jpg",
+        "liens_vers_les_images": null,
         "lien_vers_la_liste_des_produits": null,
         "lien_vers_la_liste_des_distributeurs": null,
         "lien_vers_affichette_pdf": "https://rappel.conso.gouv.fr/affichettepdf/50113/rapex",
@@ -219730,7 +219667,7 @@
       "category": "automobiles et moyens de déplacement",
       "hazard": "blessures",
       "remedy": "",
-      "recallDate": "2026-11-06",
+      "recallDate": "2026-11-27",
       "affectedUnits": "",
       "description": "nx voiture particulière. Identifiers: 16.04.2021 - 21.03.2024$$$$ e6*2018/858*00081*00, e6*2018/858*00081*01 une erreur lors du démarrage du tableau de bord de 7 pouces peut faire en sorte que certaines parties de l'écran restent vides. par conséquent, les indicateurs d'avertissement pour la pression d'huile du moteur, la température du liquide de refroidissement du moteur et le système de charge peuvent ne pas être affichés, ce qui empêche le conducteur d'être alerté de ces conditions et augmente le risque d'accident. blessures",
       "slug": "lexus-nx-voiture-particuliere-fr-rappelconso-sr-03091-26",
@@ -219741,7 +219678,7 @@
       "recallNumber": "sr/03091/26",
       "status": "",
       "raw": {
-        "date_publication": "2026-11-06T00:00:00+00:00",
+        "date_publication": "2026-11-27T11:55:32+00:00",
         "numero_fiche": "sr/03091/26",
         "numero_version": 0,
         "nature_juridique_rappel": null,
@@ -224656,7 +224593,7 @@
       "category": "automobiles et moyens de déplacement",
       "hazard": "blessures",
       "remedy": "",
-      "recallDate": "2026-10-30",
+      "recallDate": "2026-11-23",
       "affectedUnits": "",
       "description": "model 3 voiture particulière. Identifiers: 30.06.2024 - 08.05.2026$$$$ e4*2007/46*1293* (003) la force latérale exercée sur l'épaule peut dépasser la limite autorisée (3 kn) lors d'une collision avec un poteau. en conséquence, le véhicule peut ne pas offrir une protection suffisante en cas de choc latéral, ce qui augmente le risque de blessures pour les occupants du véhicule. blessures",
       "slug": "tesla-model-3-voiture-particuliere-fr-rappelconso-sr-02850-26",
@@ -224666,17 +224603,8 @@
       "productQuantity": "",
       "recallNumber": "sr/02850/26",
       "status": "",
-      "images": [
-        {
-          "url": "https://rappel.conso.gouv.fr/image/6a209e05-20f6-493c-bb15-15779515e9ed.jpg",
-          "caption": "RappelConso product image",
-          "alt": "RappelConso recalled product image"
-        }
-      ],
-      "primaryImageUrl": "https://rappel.conso.gouv.fr/image/6a209e05-20f6-493c-bb15-15779515e9ed.jpg",
-      "primaryImageAlt": "RappelConso recalled product image",
       "raw": {
-        "date_publication": "2026-10-30T00:41:34+00:00",
+        "date_publication": "2026-11-23T10:03:58+00:00",
         "numero_fiche": "sr/02850/26",
         "numero_version": 0,
         "nature_juridique_rappel": null,
@@ -224704,7 +224632,7 @@
         "modalites_de_compensation": null,
         "date_de_fin_de_la_procedure_de_rappel": null,
         "informations_complementaires_publiques": null,
-        "liens_vers_les_images": "https://rappel.conso.gouv.fr/image/6a209e05-20f6-493c-bb15-15779515e9ed.jpg",
+        "liens_vers_les_images": null,
         "lien_vers_la_liste_des_produits": null,
         "lien_vers_la_liste_des_distributeurs": null,
         "lien_vers_affichette_pdf": "https://rappel.conso.gouv.fr/affichettepdf/50104/rapex",
@@ -224797,7 +224725,7 @@
       "category": "automobiles et moyens de déplacement",
       "hazard": "incendie",
       "remedy": "",
-      "recallDate": "2026-10-30",
+      "recallDate": "2026-11-27",
       "affectedUnits": "",
       "description": "boxer ng véhicule utilitaire léger. niv : vf3ydg8f9tg054052 - vf3ydt6f7vmd45765. Identifiers: 02.12.2025 - 17.08.2026$$$$ e3*2007/46*0045*31 e3*2007/46*0045*33 e3*2007/46*0045*34 e3*2007/46*0045*36 e3*2007/46*0045*37 e3*2007/46*0050*36 e3*2007/46*0050*37 g11*2018/858*01349*00 g11*2018/858*01349*01 g11*2018/858*01350*01 , g11*2018/858*01350*02 sur les véhicules équipés d'un moteur diesel de 2,2 l, un serrage insuffisant de l'amortisseur de pression de carburant peut créer une lacune dans l'assemblage et provoquer une fuite de diesel du système de carburant. si le combustible qui fuit entre en contact avec une source d'allumage, il pourrait s'enflammer et provoquer un incendie. incendie",
       "slug": "peugeot-boxer-ng-vehicule-utilitaire-leger-fr-rappelconso-sr-03073-26",
@@ -224808,7 +224736,7 @@
       "recallNumber": "sr/03073/26",
       "status": "",
       "raw": {
-        "date_publication": "2026-10-30T00:00:00+00:00",
+        "date_publication": "2026-11-27T11:56:20+00:00",
         "numero_fiche": "sr/03073/26",
         "numero_version": 0,
         "nature_juridique_rappel": null,
@@ -224863,7 +224791,7 @@
       "category": "automobiles et moyens de déplacement",
       "hazard": "incendie",
       "remedy": "",
-      "recallDate": "2026-10-30",
+      "recallDate": "2026-11-27",
       "affectedUnits": "",
       "description": "ducato ng véhicule utilitaire léger. niv : zfa250007tg054554 - zfa250000tmd51735 zfa250001tg054565 - zfa250009tmd51667. Identifiers: 14.07.2026 - 31.07.2026$$$$ e3*2007/46*0044*56*00 e3*2007/46*0044*56*01 e3*2007/46*0049*46*01 g11*2018/858*01344*01*00 g11*2018/858*01344*02*01 g11*2018/858*01344*01*01 g11*2018/858*01346*01*01 g11*2018/858*01346*02*01 sur les véhicules équipés d'un moteur diesel de 2,2 l, un serrage insuffisant de l'amortisseur de pression de carburant peut créer une lacune dans l'assemblage et provoquer une fuite de diesel du système de carburant. si le combustible qui fuit entre en contact avec une source d'allumage, il pourrait s'enflammer et provoquer un incendie. incendie",
       "slug": "fiat-ducato-ng-vehicule-utilitaire-leger-fr-rappelconso-sr-03074-26",
@@ -224874,7 +224802,7 @@
       "recallNumber": "sr/03074/26",
       "status": "",
       "raw": {
-        "date_publication": "2026-10-30T00:00:00+00:00",
+        "date_publication": "2026-11-27T11:53:37+00:00",
         "numero_fiche": "sr/03074/26",
         "numero_version": 0,
         "nature_juridique_rappel": null,
@@ -228906,7 +228834,7 @@
       "category": "automobiles et moyens de déplacement",
       "hazard": "blessures",
       "remedy": "",
-      "recallDate": "2026-10-23",
+      "recallDate": "2026-11-27",
       "affectedUnits": "",
       "description": "caddy, golf sportsvan, golf variant 7, tiguan, tiguan allspace, touran voiture particulière. Identifiers: 04.09.2013 - 01.07.2024$$$$ 1t, 5n, auv, 2k, e1*2001/116*0211*, e1*2001/116*0450*, e1*2007/46*0627*, e1*2001/116*0252* la pénétration d'humidité pourrait entraîner la corrosion d'un boulon de crémaillère de direction, ce qui pourrait entraîner une fracture du boulon et une perte de la capacité de direction, augmentant ainsi le risque d'accidents. blessures",
       "slug": "volkswagen-vw-caddy-golf-sportsvan-golf-variant-7-tiguan-tiguan-allspace-touran-voiture-particuliere-fr-rappelconso-sr-02935-26",
@@ -228917,7 +228845,7 @@
       "recallNumber": "sr/02935/26",
       "status": "",
       "raw": {
-        "date_publication": "2026-10-23T00:00:00+00:00",
+        "date_publication": "2026-11-27T11:49:56+00:00",
         "numero_fiche": "sr/02935/26",
         "numero_version": 0,
         "nature_juridique_rappel": null,
@@ -228972,7 +228900,7 @@
       "category": "automobiles et moyens de déplacement",
       "hazard": "blessures",
       "remedy": "",
-      "recallDate": "2026-10-23",
+      "recallDate": "2026-11-27",
       "affectedUnits": "",
       "description": "tf450-e moto. Identifiers: 13.02.2025 - 01.11.2025$$$$ e9*168/2013*16495* (z010) un arbre de bras de bascule d'échappement défectueux peut se saisir, entraînant une perte de puissance du moteur ou une panne du moteur. cela pourrait entraîner une perte soudaine de propulsion et augmenter le risque d'accident. blessures",
       "slug": "triumph-tf450-e-motocyclette-fr-rappelconso-sr-03007-26",
@@ -228983,7 +228911,7 @@
       "recallNumber": "sr/03007/26",
       "status": "",
       "raw": {
-        "date_publication": "2026-10-23T00:00:00+00:00",
+        "date_publication": "2026-11-27T11:51:48+00:00",
         "numero_fiche": "sr/03007/26",
         "numero_version": 0,
         "nature_juridique_rappel": null,
@@ -229170,7 +229098,7 @@
       "category": "automobiles et moyens de déplacement",
       "hazard": "incendie",
       "remedy": "",
-      "recallDate": "2026-10-23",
+      "recallDate": "2026-11-27",
       "affectedUnits": "",
       "description": "208 v2 - ice, mhev voiture particulière. niv : vr3uphpy5s5133316 - vr3uphpx6t5049191. Identifiers: 17.02.2026 - 05.03.2026$$$$ e2*2007/46*0639*39, e2*2007/46*0639*40, g11*2018/858*00660*03 le liquide de refroidissement utilisé peut ne pas être compatible avec le système de refroidissement du véhicule. au fil du temps, cela pourrait causer de la corrosion, des blocages, des dommages aux tuyaux et aux joints, ainsi que des fuites de liquide de refroidissement, ce qui réduirait les performances de refroidissement et pourrait provoquer une surchauffe du moteur ou des composants hybrides et entraîner une réduction des performances du véhicule ou une perte d'assistance à la propulsion. de plus, une fuite de liquide de refroidissement pourrait également provoquer un court-circuit électrique dans le système, augmentant ainsi le risque d'incendie. incendie",
       "slug": "peugeot-208-v2-ice-mhev-voiture-particuliere-fr-rappelconso-sr-03006-26",
@@ -229181,7 +229109,7 @@
       "recallNumber": "sr/03006/26",
       "status": "",
       "raw": {
-        "date_publication": "2026-10-23T00:00:00+00:00",
+        "date_publication": "2026-11-27T11:50:14+00:00",
         "numero_fiche": "sr/03006/26",
         "numero_version": 0,
         "nature_juridique_rappel": null,
@@ -229236,7 +229164,7 @@
       "category": "automobiles et moyens de déplacement",
       "hazard": "blessures",
       "remedy": "",
-      "recallDate": "2026-10-23",
+      "recallDate": "2026-11-27",
       "affectedUnits": "",
       "description": "voiture particulière. Identifiers: 2024 - 2027 (ex30) 2025 - 2027 (ex30cc)$$$$ ex30 / ex30cc les coussins de tête du siège avant peuvent ne pas être suffisamment fixés et peuvent se détacher lors d'une collision. cela pourrait réduire la protection des occupants et augmenter le risque de blessure. blessures",
       "slug": "volvo-voiture-particuliere-fr-rappelconso-sr-02940-26",
@@ -229247,7 +229175,7 @@
       "recallNumber": "sr/02940/26",
       "status": "",
       "raw": {
-        "date_publication": "2026-10-23T00:00:00+00:00",
+        "date_publication": "2026-11-27T11:48:27+00:00",
         "numero_fiche": "sr/02940/26",
         "numero_version": 0,
         "nature_juridique_rappel": null,
@@ -229302,7 +229230,7 @@
       "category": "automobiles et moyens de déplacement",
       "hazard": "blessures",
       "remedy": "",
-      "recallDate": "2026-10-23",
+      "recallDate": "2026-11-24",
       "affectedUnits": "",
       "description": "ateca, tarraco voiture particulière. Identifiers: 23.04.2016 - 15.05.2026$$$$ e9*2007/46*6394*42 (5fp), e9*2007/46*6666*32 (kn) la pénétration d'humidité pourrait entraîner la corrosion d'un boulon de crémaillère de direction, ce qui pourrait entraîner une fracture du boulon et une perte de la capacité de direction, augmentant ainsi le risque d'accidents. blessures",
       "slug": "seat-ateca-tarraco-voiture-particuliere-fr-rappelconso-sr-02938-26",
@@ -229313,7 +229241,7 @@
       "recallNumber": "sr/02938/26",
       "status": "",
       "raw": {
-        "date_publication": "2026-10-23T00:00:00+00:00",
+        "date_publication": "2026-11-24T07:49:45+00:00",
         "numero_fiche": "sr/02938/26",
         "numero_version": 0,
         "nature_juridique_rappel": null,
@@ -543264,15 +543192,15 @@
           "productCategoryOther": null,
           "photos": [
             {
-              "id": 11240037,
-              "mainPicture": true,
-              "fileName": "Photo2026592.jpg",
-              "path": null
-            },
-            {
               "id": 11240150,
               "mainPicture": false,
               "fileName": "Emballage.jpg",
+              "path": null
+            },
+            {
+              "id": 11240037,
+              "mainPicture": true,
+              "fileName": "Photo2026592.jpg",
               "path": null
             }
           ]
@@ -564658,12 +564586,6 @@
           "alt": "Ring - Safety Gate alert product image"
         },
         {
-          "url": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11244234",
-          "thumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/11244234",
-          "caption": "Screenshot 2026-11-13 161854.png",
-          "alt": "Ring - Safety Gate alert product image"
-        },
-        {
           "url": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11244235",
           "thumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/11244235",
           "caption": "IMG_20260625_101142881.jpg",
@@ -564685,6 +564607,12 @@
           "url": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11244239",
           "thumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/11244239",
           "caption": "IMG_20260625_101230011.jpg",
+          "alt": "Ring - Safety Gate alert product image"
+        },
+        {
+          "url": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11244234",
+          "thumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/11244234",
+          "caption": "Screenshot 2026-11-13 161854.png",
           "alt": "Ring - Safety Gate alert product image"
         }
       ],
@@ -564762,18 +564690,6 @@
           "productCategoryOther": null,
           "photos": [
             {
-              "id": 11244233,
-              "mainPicture": true,
-              "fileName": "Screenshot 2026-11-13 161823.png",
-              "path": null
-            },
-            {
-              "id": 11244234,
-              "mainPicture": false,
-              "fileName": "Screenshot 2026-11-13 161854.png",
-              "path": null
-            },
-            {
               "id": 11244235,
               "mainPicture": false,
               "fileName": "IMG_20260625_101142881.jpg",
@@ -564795,6 +564711,18 @@
               "id": 11244239,
               "mainPicture": false,
               "fileName": "IMG_20260625_101230011.jpg",
+              "path": null
+            },
+            {
+              "id": 11244233,
+              "mainPicture": true,
+              "fileName": "Screenshot 2026-11-13 161823.png",
+              "path": null
+            },
+            {
+              "id": 11244234,
+              "mainPicture": false,
+              "fileName": "Screenshot 2026-11-13 161854.png",
               "path": null
             }
           ]
@@ -584428,12 +584356,6 @@
           "alt": "Lamp - Safety Gate alert product image"
         },
         {
-          "url": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11244126",
-          "thumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/11244126",
-          "caption": "2610-0093MAIN.png",
-          "alt": "Lamp - Safety Gate alert product image"
-        },
-        {
           "url": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11244121",
           "thumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/11244121",
           "caption": "2610-00933.png",
@@ -584443,6 +584365,12 @@
           "url": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11244122",
           "thumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/11244122",
           "caption": "2610-0093 - Data plate.png",
+          "alt": "Lamp - Safety Gate alert product image"
+        },
+        {
+          "url": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11244126",
+          "thumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/11244126",
+          "caption": "2610-0093MAIN.png",
           "alt": "Lamp - Safety Gate alert product image"
         }
       ],
@@ -584517,12 +584445,6 @@
           "productCategoryOther": null,
           "photos": [
             {
-              "id": 11244126,
-              "mainPicture": false,
-              "fileName": "2610-0093MAIN.png",
-              "path": null
-            },
-            {
               "id": 11244121,
               "mainPicture": false,
               "fileName": "2610-00933.png",
@@ -584538,6 +584460,12 @@
               "id": 11244123,
               "mainPicture": true,
               "fileName": "2610-0093.png",
+              "path": null
+            },
+            {
+              "id": 11244126,
+              "mainPicture": false,
+              "fileName": "2610-0093MAIN.png",
               "path": null
             }
           ]
@@ -587951,6 +587879,156 @@
         "onlineTraderProductIdentifierReference": []
       },
       "siteSlug": "bella-italia-cosmetics-gel-nail-polish-safety-gate-alert-eu-safety-gate-10119811"
+    },
+    {
+      "id": "fr-rappelconso-sr/03448/26",
+      "source": "FR_RAPPELCONSO",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/50115/rapex",
+      "title": "lexus and toyota - 4runner, avensis, corolla, sequoia, gx460, is convert, is350/250, is-f , sc430 voiture particulière",
+      "brandNames": [
+        "lexus and toyota"
+      ],
+      "productNames": [
+        "4runner, avensis, corolla, sequoia, gx460, is convert, is350/250, is-f , sc430 voiture particulière",
+        "4runner, avensis, corolla, sequoia, gx460, is convert, is350/250, is-f , sc430 voiture particulière.",
+        "23.09.2002 - 16.10.2017$$$$"
+      ],
+      "category": "automobiles et moyens de déplacement",
+      "hazard": "blessures",
+      "remedy": "",
+      "recallDate": "2026-11-27",
+      "affectedUnits": "",
+      "description": "4runner, avensis, corolla, sequoia, gx460, is convert, is350/250, is-f , sc430 voiture particulière. Identifiers: 23.09.2002 - 16.10.2017$$$$ e11*2001/116*0180*03 e11*2001/116*0196*02 e11*2001/116*0196*03 e11*2001/116*0179*05 e11*2001/116*0179*06 e11*2001/116*0179*07 e11*2001/116*0181*05 e11*2001/116*0181*06 e11*2001/116*0181*07 , e11*2001/116*0196*06 e11*2001/116*0196*07 e11*2001/116*0196*08 e11*2001/116*0196*09 e11*2001/116*0196*04 e11*2001/116*0196*05 e11*2001/116*0206*01 e11*2001/116*0206*02 e11*2001/116*0206*03, e11*2001/116*0206*00 e11*2001/116*0180*04 e11*2001/116*0260*00 e11*2001/116*0260*01 e11*2001/116*0260*02 e11*2001/116*0260*03, e11*2001/116*0206*04 e11*2001/116*0206*05 e11*2001/116*0206*06 e11*2001/116*0206*07 e11*2001/116*0206*08 e11*2001/116*0196*00 e11*2001/116*0196*01 le propulseur dans l'airbag conducteur peut se détériorer avec le temps. si les airbags se déploient, des fragments du gonfleur pourraient blesser les occupants du véhicule. blessures",
+      "slug": "lexus-and-toyota-4runner-avensis-corolla-sequoia-gx460-is-convert-is350-250-is-f-sc430-voiture-particuliere-fr-rappelconso-sr-03448-26",
+      "classification": "",
+      "reason": "le propulseur dans l'airbag conducteur peut se détériorer avec le temps. si les airbags se déploient, des fragments du gonfleur pourraient blesser les occupants du véhicule.",
+      "distributionPattern": "",
+      "productQuantity": "",
+      "recallNumber": "sr/03448/26",
+      "status": "",
+      "images": [
+        {
+          "url": "https://rappel.conso.gouv.fr/image/748d9c13-b513-4bfa-887e-7d81bdd6d4cd.jpg",
+          "caption": "RappelConso product image",
+          "alt": "RappelConso recalled product image"
+        }
+      ],
+      "primaryImageUrl": "https://rappel.conso.gouv.fr/image/748d9c13-b513-4bfa-887e-7d81bdd6d4cd.jpg",
+      "primaryImageAlt": "RappelConso recalled product image",
+      "raw": {
+        "date_publication": "2026-11-27T00:00:00+00:00",
+        "numero_fiche": "sr/03448/26",
+        "numero_version": 0,
+        "nature_juridique_rappel": null,
+        "categorie_produit": "automobiles et moyens de déplacement",
+        "sous_categorie_produit": "automobiles, motos, scooters",
+        "marque_produit": "lexus and toyota",
+        "modeles_ou_references": "4runner, avensis, corolla, sequoia, gx460, is convert, is350/250, is-f , sc430 voiture particulière.",
+        "identification_produits": [
+          "23.09.2002 - 16.10.2017$$$$"
+        ],
+        "conditionnements": null,
+        "date_debut_commercialisation": null,
+        "date_date_fin_commercialisation": null,
+        "temperature_conservation": null,
+        "marque_salubrite": null,
+        "informations_complementaires": "e11*2001/116*0180*03 e11*2001/116*0196*02 e11*2001/116*0196*03 e11*2001/116*0179*05 e11*2001/116*0179*06 e11*2001/116*0179*07 e11*2001/116*0181*05 e11*2001/116*0181*06 e11*2001/116*0181*07 , e11*2001/116*0196*06 e11*2001/116*0196*07 e11*2001/116*0196*08 e11*2001/116*0196*09 e11*2001/116*0196*04 e11*2001/116*0196*05 e11*2001/116*0206*01 e11*2001/116*0206*02 e11*2001/116*0206*03, e11*2001/116*0206*00 e11*2001/116*0180*04 e11*2001/116*0260*00 e11*2001/116*0260*01 e11*2001/116*0260*02 e11*2001/116*0260*03, e11*2001/116*0206*04 e11*2001/116*0206*05 e11*2001/116*0206*06 e11*2001/116*0206*07 e11*2001/116*0206*08 e11*2001/116*0196*00 e11*2001/116*0196*01",
+        "zone_geographique_de_vente": null,
+        "distributeurs": null,
+        "motif_rappel": "le propulseur dans l'airbag conducteur peut se détériorer avec le temps. si les airbags se déploient, des fragments du gonfleur pourraient blesser les occupants du véhicule.",
+        "risques_encourus": "blessures",
+        "preconisations_sanitaires": null,
+        "description_complementaire_risque": null,
+        "conduites_a_tenir_par_le_consommateur": null,
+        "numero_contact": null,
+        "modalites_de_compensation": null,
+        "date_de_fin_de_la_procedure_de_rappel": null,
+        "informations_complementaires_publiques": null,
+        "liens_vers_les_images": "https://rappel.conso.gouv.fr/image/748d9c13-b513-4bfa-887e-7d81bdd6d4cd.jpg",
+        "lien_vers_la_liste_des_produits": null,
+        "lien_vers_la_liste_des_distributeurs": null,
+        "lien_vers_affichette_pdf": "https://rappel.conso.gouv.fr/affichettepdf/50115/rapex",
+        "lien_vers_la_fiche_rappel": "https://rappel.conso.gouv.fr/fiche-rappel/50115/rapex",
+        "rappel_guid": "f2f8b905c68bed8e88b299b953aa4a91ef60c060",
+        "libelle": "4runner, avensis, corolla, sequoia, gx460, is convert, is350/250, is-f , sc430 voiture particulière",
+        "id": 50115
+      },
+      "siteSlug": "lexus-and-toyota-4runner-avensis-corolla-sequoia-gx460-is-convert-is350-fr-rappelconso-sr-03448-26"
+    },
+    {
+      "id": "fr-rappelconso-sr/03450/26",
+      "source": "FR_RAPPELCONSO",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/50116/rapex",
+      "title": "citroën - c3 v5 voiture particulière",
+      "brandNames": [
+        "citroën"
+      ],
+      "productNames": [
+        "c3 v5 voiture particulière",
+        "c3 v5 voiture particulière.",
+        "06.09.2025 - 08.01.2026$$$$"
+      ],
+      "category": "automobiles et moyens de déplacement",
+      "hazard": "blessures",
+      "remedy": "",
+      "recallDate": "2026-11-27",
+      "affectedUnits": "",
+      "description": "c3 v5 voiture particulière. Identifiers: 06.09.2025 - 08.01.2026$$$$ e2*2018/858*00035*10, e2*2018/858*00035*1100035*, e2*2018/858*09 les deux goupilles de retenue situées sur la pédale de frein des véhicules transformés en véhicules d'école de conduite peuvent ne pas être installées correctement. si l'une de ces broches n'est pas correctement alignée, la liaison de frein peut devenir mal alignée et empêcher la pédale de revenir complètement à sa position initiale après le freinage, ce qui augmente le risque de blessures. blessures",
+      "slug": "citroen-c3-v5-voiture-particuliere-fr-rappelconso-sr-03450-26",
+      "classification": "",
+      "reason": "les deux goupilles de retenue situées sur la pédale de frein des véhicules transformés en véhicules d'école de conduite peuvent ne pas être installées correctement. si l'une de ces broches n'est pas correctement alignée, la liaison de frein peut devenir mal alignée et empêcher la pédale de revenir complètement à sa position initiale après le freinage, ce qui augmente le risque de blessures.",
+      "distributionPattern": "",
+      "productQuantity": "",
+      "recallNumber": "sr/03450/26",
+      "status": "",
+      "images": [
+        {
+          "url": "https://rappel.conso.gouv.fr/image/9c67f34a-7376-4e6e-bd74-cccfd2a9223d.jpg",
+          "caption": "RappelConso product image",
+          "alt": "RappelConso recalled product image"
+        }
+      ],
+      "primaryImageUrl": "https://rappel.conso.gouv.fr/image/9c67f34a-7376-4e6e-bd74-cccfd2a9223d.jpg",
+      "primaryImageAlt": "RappelConso recalled product image",
+      "raw": {
+        "date_publication": "2026-11-27T00:00:00+00:00",
+        "numero_fiche": "sr/03450/26",
+        "numero_version": 0,
+        "nature_juridique_rappel": null,
+        "categorie_produit": "automobiles et moyens de déplacement",
+        "sous_categorie_produit": "automobiles, motos, scooters",
+        "marque_produit": "citroën",
+        "modeles_ou_references": "c3 v5 voiture particulière.",
+        "identification_produits": [
+          "06.09.2025 - 08.01.2026$$$$"
+        ],
+        "conditionnements": null,
+        "date_debut_commercialisation": null,
+        "date_date_fin_commercialisation": null,
+        "temperature_conservation": null,
+        "marque_salubrite": null,
+        "informations_complementaires": "e2*2018/858*00035*10,  e2*2018/858*00035*1100035*, e2*2018/858*09",
+        "zone_geographique_de_vente": null,
+        "distributeurs": null,
+        "motif_rappel": "les deux goupilles de retenue situées sur la pédale de frein des véhicules transformés en véhicules d'école de conduite peuvent ne pas être installées correctement. si l'une de ces broches n'est pas correctement alignée, la liaison de frein peut devenir mal alignée et empêcher la pédale de revenir complètement à sa position initiale après le freinage, ce qui augmente le risque de blessures.",
+        "risques_encourus": "blessures",
+        "preconisations_sanitaires": null,
+        "description_complementaire_risque": null,
+        "conduites_a_tenir_par_le_consommateur": null,
+        "numero_contact": null,
+        "modalites_de_compensation": null,
+        "date_de_fin_de_la_procedure_de_rappel": null,
+        "informations_complementaires_publiques": null,
+        "liens_vers_les_images": "https://rappel.conso.gouv.fr/image/9c67f34a-7376-4e6e-bd74-cccfd2a9223d.jpg",
+        "lien_vers_la_liste_des_produits": null,
+        "lien_vers_la_liste_des_distributeurs": null,
+        "lien_vers_affichette_pdf": "https://rappel.conso.gouv.fr/affichettepdf/50116/rapex",
+        "lien_vers_la_fiche_rappel": "https://rappel.conso.gouv.fr/fiche-rappel/50116/rapex",
+        "rappel_guid": "83ec46954bedff9b757e25ea36cfb8a95a2951d0",
+        "libelle": "c3 v5 voiture particulière",
+        "id": 50116
+      },
+      "siteSlug": "citroen-c3-v5-voiture-particuliere-fr-rappelconso-sr-03450-26"
     },
     {
       "id": "au-product-safety-12-lcd-writing-tablet",
