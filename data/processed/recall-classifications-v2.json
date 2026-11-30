@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-11-29T10:05:35.861Z",
+  "generatedAt": "2026-11-30T10:07:49.393Z",
   "provider": "mixed",
   "model": "gemini-2.5-flash-lite + gpt-6-luna",
   "promptVersion": "recall-classifier-v2",
   "taxonomyVersion": "recall-taxonomy-v2",
-  "totalRecords": 4664,
-  "success": 4664,
+  "totalRecords": 4669,
+  "success": 4669,
   "failed": 0,
   "sourceCounts": {
     "CA_RECALLS": 848,
-    "EU_SAFETY_GATE": 481,
+    "EU_SAFETY_GATE": 485,
     "FR_RAPPELCONSO": 1506,
     "UK_FSA": 148,
     "FSANZ_FOOD_RECALLS": 129,
-    "NZ_PRODUCT_SAFETY": 154,
+    "NZ_PRODUCT_SAFETY": 155,
     "HK_CFS": 118,
     "CPSC": 530,
     "FDA": 555,
     "AU_PRODUCT_SAFETY": 195
   },
   "qualityFlagCounts": {
-    "baby-kids-evidence-food-family": 1,
     "needs-review": 95,
-    "unknown-hazard-type": 106,
     "medical-evidence-non-medical-domain": 5,
+    "unknown-hazard-type": 106,
+    "baby-kids-evidence-food-family": 1,
     "low-confidence": 2
   },
   "records": [
@@ -173731,22 +173731,23 @@
         "productType": "passenger-vehicle",
         "hazardType": "fire",
         "hazardTags": [
-          "fuel leakage",
-          "loose fuel rail union nuts"
+          "fuel leakage"
         ],
         "recallDomain": "vehicle",
         "audience": [
           "vehicle-users"
         ],
-        "confidence": 0.96,
+        "confidence": 0.95,
         "needsReview": false,
-        "reason": "Insufficiently tightened fuel rail union nuts may cause fuel leakage and increase fire risk in the passenger cars.",
+        "reason": "Insufficiently tightened fuel-rail union nuts may cause fuel leakage and increase fire risk in the passenger cars.",
         "evidenceFields": [
           "title",
           "productNames",
           "brandNames",
+          "category",
           "hazard",
-          "rawSourceCategory"
+          "remedy",
+          "identifiers"
         ],
         "taxonomyVersion": "recall-taxonomy-v2",
         "method": "llm",
@@ -174171,22 +174172,26 @@
         "productType": "toy",
         "hazardType": "chemical-exposure",
         "hazardTags": [
-          "excessive boron migration"
+          "excessive boron migration",
+          "ingestion",
+          "skin contact"
         ],
         "recallDomain": "chemical",
         "audience": [
           "children"
         ],
-        "confidence": 0.96,
+        "confidence": 0.95,
         "needsReview": false,
-        "reason": "The toy clay releases excessive boron that may harm children through ingestion or contact.",
+        "reason": "The toy clay releases excessive boron, and ingestion or contact with excessive amounts may harm children's health.",
         "evidenceFields": [
           "title",
           "productNames",
           "brandNames",
+          "category",
           "hazard",
+          "remedy",
           "description",
-          "rawSourceCategory"
+          "identifiers"
         ],
         "taxonomyVersion": "recall-taxonomy-v2",
         "method": "llm",
@@ -174838,9 +174843,8 @@
         "productType": "nursery-gear",
         "hazardType": "suffocation",
         "hazardTags": [
-          "infant sleep space",
           "airway obstruction",
-          "suffocation"
+          "infant sleep space"
         ],
         "recallDomain": "consumer-product",
         "audience": [
@@ -174852,8 +174856,10 @@
         "evidenceFields": [
           "title",
           "productNames",
-          "rawSourceCategory",
-          "hazard"
+          "category",
+          "hazard",
+          "remedy",
+          "identifiers"
         ],
         "taxonomyVersion": "recall-taxonomy-v2",
         "method": "llm",
@@ -184991,6 +184997,204 @@
           "hazard",
           "description",
           "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119787",
+      "source": "EU_SAFETY_GATE",
+      "title": "KUMTEL - Standing fan - Safety Gate alert",
+      "recallDate": "2026-11-30",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119787",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "electronics-batteries",
+        "productType": "air-conditioner-fan",
+        "hazardType": "electric-shock",
+        "hazardTags": [
+          "inadequate insulation",
+          "live parts"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "The standing electric fan is inadequately insulated, exposing users to live parts and electric shock.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "brandNames",
+          "category",
+          "hazard",
+          "remedy",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119941",
+      "source": "EU_SAFETY_GATE",
+      "title": "Keychain - Safety Gate alert",
+      "recallDate": "2026-11-30",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119941",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "other",
+        "productType": "clothing-accessory-other",
+        "hazardType": "choking",
+        "hazardTags": [
+          "food-like appearance",
+          "small child"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "children"
+        ],
+        "confidence": 0.9,
+        "needsReview": false,
+        "reason": "The keychain charm can be mistaken for food and may be mouthed and choked on by a small child.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "description",
+          "hazard",
+          "remedy",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119531",
+      "source": "EU_SAFETY_GATE",
+      "title": "Respirator mask - Safety Gate alert",
+      "recallDate": "2026-11-18",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119531",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "industrial-workplace",
+        "productType": "helmet-protective-gear",
+        "hazardType": "regulatory-noncompliance",
+        "hazardTags": [
+          "missing conformity testing",
+          "inadequate protection",
+          "hazardous substances",
+          "biological agents"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "workers"
+        ],
+        "confidence": 0.9,
+        "needsReview": false,
+        "reason": "The respirator mask lacks required category III conformity testing, and its stated intended use exposes wearers to hazardous substances or biological agents.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "category",
+          "hazard",
+          "remedy",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119532",
+      "source": "EU_SAFETY_GATE",
+      "title": "Respirator mask - Safety Gate alert",
+      "recallDate": "2026-11-17",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119532",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "industrial-workplace",
+        "productType": "helmet-protective-gear",
+        "hazardType": "regulatory-noncompliance",
+        "hazardTags": [
+          "missing conformity testing",
+          "inadequate protection",
+          "hazardous substances",
+          "biological agents"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "workers"
+        ],
+        "confidence": 0.9,
+        "needsReview": false,
+        "reason": "The full-face respirator mask lacks required category III conformity testing, and its stated intended use exposes wearers to hazardous substances or biological agents.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "category",
+          "hazard",
+          "remedy",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "nz-product-safety-cambridge-audio-yoyo-m-portable-bluetooth-speaker-sold-at-various-retailers",
+      "source": "NZ_PRODUCT_SAFETY",
+      "title": "Cambridge Audio Yoyo (M) portable Bluetooth speaker sold at various retailers",
+      "recallDate": "2026-11-30",
+      "sourceUrl": "https://www.productsafety.govt.nz/recalls/cambridge-audio-yoyo-m-portable-bluetooth-speaker-sold-at-various-retailers",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "electronics-batteries",
+        "productType": "electronics-other",
+        "hazardType": "battery-overheat",
+        "hazardTags": [
+          "lithium-ion battery",
+          "thermal runaway",
+          "fire",
+          "burns"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "The speaker's lithium-ion battery can overheat and enter thermal runaway, creating fire and burn hazards.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "brandNames",
+          "description",
+          "hazard",
+          "remedy",
+          "identifiers"
         ],
         "taxonomyVersion": "recall-taxonomy-v2",
         "method": "llm",

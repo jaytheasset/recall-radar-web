@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-11-29T10:05:35.861Z",
+  "generatedAt": "2026-11-30T10:07:49.393Z",
   "source": "MULTI",
-  "count": 4664,
+  "count": 4669,
   "countsBySource": {
     "CA_RECALLS": 848,
-    "EU_SAFETY_GATE": 481,
+    "EU_SAFETY_GATE": 485,
     "FR_RAPPELCONSO": 1506,
     "UK_FSA": 148,
     "FSANZ_FOOD_RECALLS": 129,
-    "NZ_PRODUCT_SAFETY": 154,
+    "NZ_PRODUCT_SAFETY": 155,
     "HK_CFS": 118,
     "CPSC": 530,
     "FDA": 555,
@@ -15961,6 +15961,14 @@
           {
             "id": 10099462,
             "language": {
+              "key": "AR",
+              "name": "العربية"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10099462,
+            "language": {
               "key": "BG",
               "name": "български"
             },
@@ -16041,6 +16049,14 @@
           {
             "id": 10099462,
             "language": {
+              "key": "GA",
+              "name": "gaeilge"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10099462,
+            "language": {
               "key": "HR",
               "name": "hrvatski"
             },
@@ -16053,6 +16069,14 @@
               "name": "magyar"
             },
             "corrigendum": "A hatóság kérésére az ügyet az érintett járművek számára vonatkozó további információkkal frissítették."
+          },
+          {
+            "id": 10099462,
+            "language": {
+              "key": "IS",
+              "name": "Íslenska "
+            },
+            "corrigendum": null
           },
           {
             "id": 10099462,
@@ -16093,6 +16117,14 @@
               "name": "nederlands"
             },
             "corrigendum": "Op verzoek van de autoriteit is de zaak bijgewerkt met aanvullende informatie over het aantal betrokken voertuigen."
+          },
+          {
+            "id": 10099462,
+            "language": {
+              "key": "NO",
+              "name": "norsk"
+            },
+            "corrigendum": null
           },
           {
             "id": 10099462,
@@ -16145,40 +16177,8 @@
           {
             "id": 10099462,
             "language": {
-              "key": "NO",
-              "name": "norsk"
-            },
-            "corrigendum": null
-          },
-          {
-            "id": 10099462,
-            "language": {
-              "key": "IS",
-              "name": "Íslenska "
-            },
-            "corrigendum": null
-          },
-          {
-            "id": 10099462,
-            "language": {
               "key": "UK",
               "name": "українська"
-            },
-            "corrigendum": null
-          },
-          {
-            "id": 10099462,
-            "language": {
-              "key": "AR",
-              "name": "العربية"
-            },
-            "corrigendum": null
-          },
-          {
-            "id": 10099462,
-            "language": {
-              "key": "GA",
-              "name": "gaeilge"
             },
             "corrigendum": null
           }
@@ -381447,6 +381447,12 @@
           "alt": "BERG Toys BV - Children's balance bike - Safety Gate alert product image"
         },
         {
+          "url": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/10123313",
+          "thumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/10123313",
+          "caption": "draisienne BERG Biky Cross Handbreak notice 01.jpg",
+          "alt": "BERG Toys BV - Children's balance bike - Safety Gate alert product image"
+        },
+        {
           "url": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/10123310",
           "thumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/10123310",
           "caption": "BERG BIKY Cross emb 01-1.jpg",
@@ -381462,12 +381468,6 @@
           "url": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/10123312",
           "thumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/10123312",
           "caption": "draisienne BERG Biky Cross Handbreak marquage.jpg",
-          "alt": "BERG Toys BV - Children's balance bike - Safety Gate alert product image"
-        },
-        {
-          "url": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/10123313",
-          "thumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/10123313",
-          "caption": "draisienne BERG Biky Cross Handbreak notice 01.jpg",
           "alt": "BERG Toys BV - Children's balance bike - Safety Gate alert product image"
         }
       ],
@@ -381554,6 +381554,18 @@
           "productCategoryOther": null,
           "photos": [
             {
+              "id": 10123313,
+              "mainPicture": false,
+              "fileName": "draisienne BERG Biky Cross Handbreak notice 01.jpg",
+              "path": null
+            },
+            {
+              "id": 10123314,
+              "mainPicture": true,
+              "fileName": "Photo principale.PNG",
+              "path": null
+            },
+            {
               "id": 10123310,
               "mainPicture": false,
               "fileName": "BERG BIKY Cross emb 01-1.jpg",
@@ -381569,18 +381581,6 @@
               "id": 10123312,
               "mainPicture": false,
               "fileName": "draisienne BERG Biky Cross Handbreak marquage.jpg",
-              "path": null
-            },
-            {
-              "id": 10123313,
-              "mainPicture": false,
-              "fileName": "draisienne BERG Biky Cross Handbreak notice 01.jpg",
-              "path": null
-            },
-            {
-              "id": 10123314,
-              "mainPicture": true,
-              "fileName": "Photo principale.PNG",
               "path": null
             }
           ]
@@ -381759,6 +381759,14 @@
           {
             "id": 10013038,
             "language": {
+              "key": "AR",
+              "name": "العربية"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10013038,
+            "language": {
               "key": "BG",
               "name": "български"
             },
@@ -381839,6 +381847,14 @@
           {
             "id": 10013038,
             "language": {
+              "key": "GA",
+              "name": "gaeilge"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10013038,
+            "language": {
               "key": "HR",
               "name": "hrvatski"
             },
@@ -381851,6 +381867,14 @@
               "name": "magyar"
             },
             "corrigendum": "A hatóság kérésére ezt az értesítést további információkkal (intézkedésekkel) frissítették."
+          },
+          {
+            "id": 10013038,
+            "language": {
+              "key": "IS",
+              "name": "Íslenska "
+            },
+            "corrigendum": null
           },
           {
             "id": 10013038,
@@ -381891,6 +381915,14 @@
               "name": "nederlands"
             },
             "corrigendum": "Op verzoek van de autoriteit is deze kennisgeving bijgewerkt met aanvullende informatie (maatregelen)."
+          },
+          {
+            "id": 10013038,
+            "language": {
+              "key": "NO",
+              "name": "norsk"
+            },
+            "corrigendum": null
           },
           {
             "id": 10013038,
@@ -381943,40 +381975,8 @@
           {
             "id": 10013038,
             "language": {
-              "key": "NO",
-              "name": "norsk"
-            },
-            "corrigendum": null
-          },
-          {
-            "id": 10013038,
-            "language": {
-              "key": "IS",
-              "name": "Íslenska "
-            },
-            "corrigendum": null
-          },
-          {
-            "id": 10013038,
-            "language": {
               "key": "UK",
               "name": "українська"
-            },
-            "corrigendum": null
-          },
-          {
-            "id": 10013038,
-            "language": {
-              "key": "AR",
-              "name": "العربية"
-            },
-            "corrigendum": null
-          },
-          {
-            "id": 10013038,
-            "language": {
-              "key": "GA",
-              "name": "gaeilge"
             },
             "corrigendum": null
           }
@@ -398773,6 +398773,14 @@
           {
             "id": 10097452,
             "language": {
+              "key": "AR",
+              "name": "العربية"
+            },
+            "corrigendum": "الإخطار SR/00164/26: وبناء على طلب سلطة الإخطار، تم تحديث الإخطار بمعلومات إضافية عن التدابير. "
+          },
+          {
+            "id": 10097452,
+            "language": {
               "key": "BG",
               "name": "български"
             },
@@ -398853,6 +398861,14 @@
           {
             "id": 10097452,
             "language": {
+              "key": "GA",
+              "name": "gaeilge"
+            },
+            "corrigendum": "Fógra SR/00164/26: arna iarraidh sin don údarás a thugann fógra, tugadh an fógra cothrom le dáta le faisnéis bhreise maidir leis na bearta. "
+          },
+          {
+            "id": 10097452,
+            "language": {
               "key": "HR",
               "name": "hrvatski"
             },
@@ -398865,6 +398881,14 @@
               "name": "magyar"
             },
             "corrigendum": "SR/00164/26. sz. értesítés: a bejelentő hatóság kérésére a bejelentést az intézkedésekre vonatkozó további információkkal frissítették. "
+          },
+          {
+            "id": 10097452,
+            "language": {
+              "key": "IS",
+              "name": "Íslenska "
+            },
+            "corrigendum": "Tilkynning SR/00164/26: að beiðni tilkynningaryfirvaldsins hafi tilkynningin verið uppfærð með viðbótarupplýsingum um ráðstafanirnar. "
           },
           {
             "id": 10097452,
@@ -398905,6 +398929,14 @@
               "name": "nederlands"
             },
             "corrigendum": "Kennisgeving SR/00164/26: op verzoek van de aanmeldende autoriteit is de kennisgeving bijgewerkt met aanvullende informatie over de maatregelen. "
+          },
+          {
+            "id": 10097452,
+            "language": {
+              "key": "NO",
+              "name": "norsk"
+            },
+            "corrigendum": "Melding SR/00164/26: Meldingen er på anmodning fra meldermyndigheten blitt ajourført med ytterligere opplysninger om tiltakene. "
           },
           {
             "id": 10097452,
@@ -398957,42 +398989,10 @@
           {
             "id": 10097452,
             "language": {
-              "key": "NO",
-              "name": "norsk"
-            },
-            "corrigendum": "Melding SR/00164/26: Meldingen er på anmodning fra meldermyndigheten blitt ajourført med ytterligere opplysninger om tiltakene. "
-          },
-          {
-            "id": 10097452,
-            "language": {
-              "key": "IS",
-              "name": "Íslenska "
-            },
-            "corrigendum": "Tilkynning SR/00164/26: að beiðni tilkynningaryfirvaldsins hafi tilkynningin verið uppfærð með viðbótarupplýsingum um ráðstafanirnar. "
-          },
-          {
-            "id": 10097452,
-            "language": {
               "key": "UK",
               "name": "українська"
             },
             "corrigendum": "Повідомлення SR/00164/26: на вимогу нотифікуючого органу повідомлення оновлено додатковою інформацією про заходи. "
-          },
-          {
-            "id": 10097452,
-            "language": {
-              "key": "AR",
-              "name": "العربية"
-            },
-            "corrigendum": "الإخطار SR/00164/26: وبناء على طلب سلطة الإخطار، تم تحديث الإخطار بمعلومات إضافية عن التدابير. "
-          },
-          {
-            "id": 10097452,
-            "language": {
-              "key": "GA",
-              "name": "gaeilge"
-            },
-            "corrigendum": "Fógra SR/00164/26: arna iarraidh sin don údarás a thugann fógra, tugadh an fógra cothrom le dáta le faisnéis bhreise maidir leis na bearta. "
           }
         ],
         "onlineTraderProductIdentifierReference": []
@@ -494147,7 +494147,7 @@
           "canonicalUrl": "https://www.productsafety.govt.nz/recalls/westinghouse-chest-freezer-product-models-wcm5000we-and-wcm7000we-sold-at-various-retailers",
           "productIdentifiers": "Westinghouse Chest Freezers – 500L and 702L models (WCM5000WE and WCM7000WE) Serial number ranges 62580532 to 63890596. The model and serial number is visible on the upper portion of the right-hand side panel of the appliance. Sold at the retailers listed below from 15th July 2026 to 2nd November 2026. Noel Leeming Heathcote Bay Home Living Harvey Norman",
           "supplierName": "Electrolux (NZ) Limited - Westinghouse",
-          "supplierContact": "Electrolux (NZ) Limited - Westinghouse www.westinghouse.co.nz 0800 277 542 productrecall@electrolux.com",
+          "supplierContact": "Electrolux (NZ) Limited - Westinghouse www.westinghouse.co.nz/support/product-recall 0800 277 542 productrecall@electrolux.com",
           "responsibleAgency": "MBIE",
           "hazard": "Electrolux (NZ) Limited, is recalling Westinghouse Chest Freezers 500L and 702L models (WCM5000WE and WCM7000WE). The affected products are those with serial number ranges 62580532 to 63890596 only. The model and serial number is visible on the upper portion of the right-hand side panel of the appliance (as shown in the side view image). The product does not comply with the relevant standard (Clause 22.112 of AS/NZS 60335.2.24) and may pose a potential safety risk as the force required to open the door of the product may exceed the requirement of the standard. A child may not be able to open the door from the inside of the freezer if they enter the unit and become entrapped. This could result in serious injury or death from suffocation.",
           "action": "Consumers should check the model number and serial number of the freezer to see if it is affected. If their freezer is an affected model consumers should call Electrolux customer care on 0800 277 542 to arrange for a free service appointment to have the product repaired. In the meantime, children should be kept away from the freezer and not allowed to access it.",
@@ -543192,15 +543192,15 @@
           "productCategoryOther": null,
           "photos": [
             {
-              "id": 11240150,
-              "mainPicture": false,
-              "fileName": "Emballage.jpg",
-              "path": null
-            },
-            {
               "id": 11240037,
               "mainPicture": true,
               "fileName": "Photo2026592.jpg",
+              "path": null
+            },
+            {
+              "id": 11240150,
+              "mainPicture": false,
+              "fileName": "Emballage.jpg",
               "path": null
             }
           ]
@@ -546965,6 +546965,14 @@
           {
             "id": 10119318,
             "language": {
+              "key": "AR",
+              "name": "العربية"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119318,
+            "language": {
               "key": "BG",
               "name": "български"
             },
@@ -547045,6 +547053,14 @@
           {
             "id": 10119318,
             "language": {
+              "key": "GA",
+              "name": "gaeilge"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119318,
+            "language": {
               "key": "HR",
               "name": "hrvatski"
             },
@@ -547057,6 +547073,14 @@
               "name": "magyar"
             },
             "corrigendum": "SR/02924/26. sz. értesítés: a bejelentő hatóság kérésére a bejelentést a termék azonosítására és az intézkedésekre vonatkozó további információkkal frissítették. "
+          },
+          {
+            "id": 10119318,
+            "language": {
+              "key": "IS",
+              "name": "Íslenska "
+            },
+            "corrigendum": null
           },
           {
             "id": 10119318,
@@ -547097,6 +547121,14 @@
               "name": "nederlands"
             },
             "corrigendum": "Kennisgeving SR/02924/26: op verzoek van de aanmeldende autoriteit is de kennisgeving bijgewerkt met aanvullende informatie over de productidentificatie en maatregelen. "
+          },
+          {
+            "id": 10119318,
+            "language": {
+              "key": "NO",
+              "name": "norsk"
+            },
+            "corrigendum": null
           },
           {
             "id": 10119318,
@@ -547149,40 +547181,8 @@
           {
             "id": 10119318,
             "language": {
-              "key": "NO",
-              "name": "norsk"
-            },
-            "corrigendum": null
-          },
-          {
-            "id": 10119318,
-            "language": {
-              "key": "IS",
-              "name": "Íslenska "
-            },
-            "corrigendum": null
-          },
-          {
-            "id": 10119318,
-            "language": {
               "key": "UK",
               "name": "українська"
-            },
-            "corrigendum": null
-          },
-          {
-            "id": 10119318,
-            "language": {
-              "key": "AR",
-              "name": "العربية"
-            },
-            "corrigendum": null
-          },
-          {
-            "id": 10119318,
-            "language": {
-              "key": "GA",
-              "name": "gaeilge"
             },
             "corrigendum": null
           }
@@ -556448,6 +556448,12 @@
           "productCategoryOther": null,
           "photos": [
             {
+              "id": 11242198,
+              "mainPicture": true,
+              "fileName": "photo.png",
+              "path": null
+            },
+            {
               "id": 11242193,
               "mainPicture": false,
               "fileName": "6_IMG_3693.jpg",
@@ -556469,12 +556475,6 @@
               "id": 11242197,
               "mainPicture": false,
               "fileName": "lot costume pirate fid20260693.jpg",
-              "path": null
-            },
-            {
-              "id": 11242198,
-              "mainPicture": true,
-              "fileName": "photo.png",
               "path": null
             }
           ]
@@ -560346,6 +560346,12 @@
           "alt": "Fancy-dress costume - Safety Gate alert product image"
         },
         {
+          "url": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243762",
+          "thumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/11243762",
+          "caption": "L131 märkning 3.jpg",
+          "alt": "Fancy-dress costume - Safety Gate alert product image"
+        },
+        {
           "url": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243760",
           "thumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/11243760",
           "caption": "L131 märkning 1.jpg",
@@ -560355,12 +560361,6 @@
           "url": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243761",
           "thumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/11243761",
           "caption": "L131 märkning 2.jpg",
-          "alt": "Fancy-dress costume - Safety Gate alert product image"
-        },
-        {
-          "url": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243762",
-          "thumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/11243762",
-          "caption": "L131 märkning 3.jpg",
           "alt": "Fancy-dress costume - Safety Gate alert product image"
         }
       ],
@@ -560443,6 +560443,12 @@
           "productCategoryOther": null,
           "photos": [
             {
+              "id": 11243762,
+              "mainPicture": false,
+              "fileName": "L131 märkning 3.jpg",
+              "path": null
+            },
+            {
               "id": 11243759,
               "mainPicture": true,
               "fileName": "L131.jpg",
@@ -560458,12 +560464,6 @@
               "id": 11243761,
               "mainPicture": false,
               "fileName": "L131 märkning 2.jpg",
-              "path": null
-            },
-            {
-              "id": 11243762,
-              "mainPicture": false,
-              "fileName": "L131 märkning 3.jpg",
               "path": null
             }
           ]
@@ -562196,15 +562196,15 @@
           "productCategoryOther": null,
           "photos": [
             {
-              "id": 11244068,
-              "mainPicture": true,
-              "fileName": "20260608_152047.jpg",
-              "path": null
-            },
-            {
               "id": 11244069,
               "mainPicture": false,
               "fileName": "20260608_152006.jpg",
+              "path": null
+            },
+            {
+              "id": 11244068,
+              "mainPicture": true,
+              "fileName": "20260608_152047.jpg",
               "path": null
             }
           ]
@@ -563359,11 +563359,11 @@
       "remedy": "Voluntary: Product Recall From Consumers",
       "recallDate": "2026-11-26",
       "affectedUnits": "",
-      "description": "Passenger car. Identifiers: 61D110, e5*2007/46*0098* (JX1), e5*2007/46*0106* (RG3), e5*2018/858*00188* (RS4), 10.03.2020 - 11.08.2025 Barcodes: 61D110 Model/type: e5*2007/46*0098* (JX1), e5*2007/46*0106* (RG3), e5*2018/858*00188* (RS4) Batch/serial: 10.03.2020 - 11.08.2025 Risk type: Fire, Risktype.Fire The union nuts on the fuel rail were not sufficiently tightened to the specified torque, which could result in fuel leakage, increasing the risk of fire. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles. Voluntary: Product Recall From Consumers Notifying country: Germany Country of origin: Republic of Korea Sold online: Unknown",
+      "description": "Passenger car. Identifiers: 61D110, e5*2007/46*0098* (JX1), e5*2007/46*0106* (RG3), e5*2018/858*00188* (RS4), 10.03.2020 - 11.08.2025 Barcodes: 61D110 Model/type: e5*2007/46*0098* (JX1), e5*2007/46*0106* (RG3), e5*2018/858*00188* (RS4) Batch/serial: 10.03.2020 - 11.08.2025 Risk type: Fire, Risktype.Fire The union nuts on the fuel rail were not sufficiently tightened to the specified torque, which could result in fuel leakage, increasing the risk of fire. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles. Voluntary: Product Recall From Consumers Notifying country: Germany Country of origin: Republic of Korea Countries concerned: France Sold online: Unknown",
       "slug": "genesis-passenger-car-safety-gate-alert-eu-safety-gate-10119851",
       "classification": "A12 / Article 12",
       "reason": "The union nuts on the fuel rail were not sufficiently tightened to the specified torque, which could result in fuel leakage, increasing the risk of fire.",
-      "distributionPattern": "Germany / Republic of Korea",
+      "distributionPattern": "Germany / Republic of Korea / Countries concerned: France",
       "productQuantity": "",
       "recallNumber": "SR/03464/26",
       "status": "",
@@ -563397,7 +563397,7 @@
         },
         "creationDate": "2026-11-24T16:53:46.019Z",
         "publicationDate": "2026-11-26T10:00:16.709Z",
-        "modificationDate": "2026-11-26T10:00:16.711Z",
+        "modificationDate": "2026-11-30T08:14:11.405Z",
         "isImmediatePublication": true,
         "singlePublication": true,
         "forInfo": false,
@@ -563550,7 +563550,19 @@
           },
           "onlineTrader": null
         },
-        "reactingCountries": [],
+        "reactingCountries": [
+          {
+            "id": 10119851,
+            "country": {
+              "key": "FR",
+              "propertyKey": "country.FR",
+              "name": "France",
+              "orderIndex": 78,
+              "euCountry": true,
+              "eeaCountry": true
+            }
+          }
+        ],
         "webReport": null,
         "versions": [
           {
@@ -567732,6 +567744,12 @@
           "productCategoryOther": null,
           "photos": [
             {
+              "id": 11243058,
+              "mainPicture": true,
+              "fileName": "2026-657.jpg",
+              "path": null
+            },
+            {
               "id": 11243052,
               "mainPicture": false,
               "fileName": "3_IMG_20261006_150941.jpg",
@@ -567759,12 +567777,6 @@
               "id": 11243056,
               "mainPicture": false,
               "fileName": "Fraise2026-657.jpg",
-              "path": null
-            },
-            {
-              "id": 11243058,
-              "mainPicture": true,
-              "fileName": "2026-657.jpg",
               "path": null
             }
           ]
@@ -568524,11 +568536,11 @@
       "remedy": "Voluntary: Product Withdrawal From Market",
       "recallDate": "2026-11-18",
       "affectedUnits": "",
-      "description": "Set of light clay foam in different colours. Cardboard box. Identifiers: 7394311921349, 2471666, 12416 Barcodes: 7394311921349 Model/type: 2471666 Batch/serial: 12416 Risk type: Chemical, Risktype.Chemical The migration of boron from the clay is too high (measured value: 1395 mg/kg). Ingestion or contact with an excessive quantity of boron may harm the health of children by damaging their reproductive system. The product does not comply with the requirements of the Toy Safety Directive nor with the European standard EN 71-3. Voluntary: Product Withdrawal From Market Notifying country: Sweden Country of origin: Unknown Sold online: No",
+      "description": "Set of light clay foam in different colours. Cardboard box. Identifiers: 7394311921349, 2471666, 12416 Barcodes: 7394311921349 Model/type: 2471666 Batch/serial: 12416 Risk type: Chemical, Risktype.Chemical The migration of boron from the clay is too high (measured value: 1395 mg/kg). Ingestion or contact with an excessive quantity of boron may harm the health of children by damaging their reproductive system. The product does not comply with the requirements of the Toy Safety Directive nor with the European standard EN 71-3. Voluntary: Product Withdrawal From Market Notifying country: Sweden Country of origin: Unknown Countries concerned: Ireland Sold online: No",
       "slug": "playbox-light-clay-foam-safety-gate-alert-eu-safety-gate-10119739",
       "classification": "A12 / Article 12",
       "reason": "The migration of boron from the clay is too high (measured value: 1395 mg/kg). Ingestion or contact with an excessive quantity of boron may harm the health of children by damaging their reproductive system.",
-      "distributionPattern": "Sweden / Unknown",
+      "distributionPattern": "Sweden / Unknown / Countries concerned: Ireland",
       "productQuantity": "",
       "recallNumber": "SR/03295/26",
       "status": "",
@@ -568586,7 +568598,7 @@
         },
         "creationDate": "2026-11-13T13:45:28.597Z",
         "publicationDate": "2026-11-18T13:50:44.406Z",
-        "modificationDate": "2026-11-26T11:39:12.252Z",
+        "modificationDate": "2026-11-30T08:25:18.755Z",
         "isImmediatePublication": true,
         "singlePublication": false,
         "forInfo": false,
@@ -568757,7 +568769,19 @@
           },
           "onlineTrader": null
         },
-        "reactingCountries": [],
+        "reactingCountries": [
+          {
+            "id": 10119739,
+            "country": {
+              "key": "IE",
+              "propertyKey": "country.IE",
+              "name": "Ireland",
+              "orderIndex": 109,
+              "euCountry": true,
+              "eeaCountry": true
+            }
+          }
+        ],
         "webReport": {
           "id": 10000332,
           "code": "Report-2026-46",
@@ -576867,11 +576891,11 @@
       "remedy": "Voluntary: Removal From Online Marketplace",
       "recallDate": "2026-11-17",
       "affectedUnits": "",
-      "description": "White baby pillow in the shape of a goose with wings, advertised as suitable for use from birth to 12 months. The product is supplied with an electronic warming device in the ‘wings’ of the pillow and a remote control. Risk type: Suffocation, Risktype.Suffocation Pillows and soft toys are advised not to be placed in the sleep space for babies under the age of one year as their presence increases the risk of overheating and airway obstruction, which have been associated with sudden infant death syndrome (SIDS). The product may lead to suffocation when used in a sleep space for babies. The product does not comply with the General Product Safety Regulation. Voluntary: Removal From Online Marketplace Notifying country: United Kingdom in respect of Northern Ireland Country of origin: People's Republic of China Sold online: Yes",
+      "description": "White baby pillow in the shape of a goose with wings, advertised as suitable for use from birth to 12 months. The product is supplied with an electronic warming device in the ‘wings’ of the pillow and a remote control. Risk type: Suffocation, Risktype.Suffocation Pillows and soft toys are advised not to be placed in the sleep space for babies under the age of one year as their presence increases the risk of overheating and airway obstruction, which have been associated with sudden infant death syndrome (SIDS). The product may lead to suffocation when used in a sleep space for babies. The product does not comply with the General Product Safety Regulation. Voluntary: Removal From Online Marketplace Notifying country: United Kingdom in respect of Northern Ireland Country of origin: People's Republic of China Countries concerned: Germany Sold online: Yes",
       "slug": "baby-pillow-safety-gate-alert-eu-safety-gate-10119749",
       "classification": "A12 / Article 12",
       "reason": "Pillows and soft toys are advised not to be placed in the sleep space for babies under the age of one year as their presence increases the risk of overheating and airway obstruction, which have been associated with sudden infant death syndrome (SIDS). The product may lead to suffocation when used in a sleep space for babies.",
-      "distributionPattern": "United Kingdom in respect of Northern Ireland / People's Republic of China",
+      "distributionPattern": "United Kingdom in respect of Northern Ireland / People's Republic of China / Countries concerned: Germany",
       "productQuantity": "",
       "recallNumber": "SR/03289/26",
       "status": "",
@@ -576905,7 +576929,7 @@
         },
         "creationDate": "2026-11-13T13:31:05.389Z",
         "publicationDate": "2026-11-17T10:26:25.238Z",
-        "modificationDate": "2026-11-26T10:46:24.631Z",
+        "modificationDate": "2026-11-30T08:13:31.190Z",
         "isImmediatePublication": true,
         "singlePublication": false,
         "forInfo": false,
@@ -577036,7 +577060,19 @@
           },
           "onlineTrader": null
         },
-        "reactingCountries": [],
+        "reactingCountries": [
+          {
+            "id": 10119749,
+            "country": {
+              "key": "DE",
+              "propertyKey": "country.DE",
+              "name": "Germany",
+              "orderIndex": 85,
+              "euCountry": true,
+              "eeaCountry": true
+            }
+          }
+        ],
         "webReport": {
           "id": 10000332,
           "code": "Report-2026-46",
@@ -581192,10 +581228,10 @@
       ],
       "category": "general-consumer-product",
       "hazard": "International Safety Components (ISC) Limited , is recalling the REFLEX Mechanical Hitch ISC MH285 (original) sold at various retailers. Accelerated wear on the top links can cause the device to slip unexpectedly on the rope. This could result in a fall from height which may cause serious injury or death. The wear may not be visible during a pre-use check or a periodic inspection.",
-      "remedy": "STOP using your original REFLEX immediately and remove it from service, even if it appears to be in good condition. Do not attempt to inspect, repair or modify the device so that you can continue using it. Label the device DO NOT USE and keep it out of use. Do not sell, lend, hire or give it to anyone else. If you use the device at work, tell your employer or the person responsible for your equipment immediately. ISC is working to set up logistical channels, to enable free and convenient return shipping. ISC will post a link within this page ISC Product Recall Notice , which will enable you to register your REFLEX devices for the recall program. Please check back at this page for updates on the recall program.",
+      "remedy": "STOP using your original REFLEX immediately and remove it from service, even if it appears to be in good condition. Do not attempt to inspect, repair or modify the device so that you can continue using it. Label the device DO NOT USE and keep it out of use. Do not sell, lend, hire or give it to anyone else. If you use the device at work, tell your employer or the person responsible for your equipment immediately. ISC is working to set up logistical channels, to enable free and convenient return shipping. ISC will post a link within this page ISC Product Recall Notice , which will enable you to register your REFLEX devices for the recall program. Please check back at this page for updates on the recall program. Update 30/11/2026: ISC have created a program where users can register their interest and receive updates directly when the recall program becomes live. To register your interest, please see the page ISC Product Recall Notice .",
       "recallDate": "2026-11-26",
       "affectedUnits": "",
-      "description": "Product identifiers: ISC MH285 (original) REFLEX Mechanical Hitch, used for tree climbing, rope access, work positioning and rescue The recall applies to all MH285 (original) REFLEX devices, regardless of serial number, age or condition. If the serial number or marking is missing from the MH285 original REFLEX device, or cannot be read, treat the device as recalled. Sold at the retailers listed below between 14 October 2025 and 15 September 2026: Aspiring Safety Levin Sawmakers (Timbersaws) Treehub Treetools Metrogreen Supplier: International Safety Components (ISC) Limited Category: Sports, recreation, and outdoors, Tools, equipment, and machinery Hazard: International Safety Components (ISC) Limited , is recalling the REFLEX Mechanical Hitch ISC MH285 (original) sold at various retailers. Accelerated wear on the top links can cause the device to slip unexpectedly on the rope. This could result in a fall from height which may cause serious injury or death. The wear may not be visible during a pre-use check or a periodic inspection. Identifiers: serial number STOP using your original REFLEX immediately and remove it from service, even if it appears to be in good condition. Do not attempt to inspect, repair or modify the device so that you can continue using it. Label the device DO NOT USE and keep it out of use. Do not sell, lend, hire or give it to anyone else. If you use the device at work, tell your employer or the person responsible for your equipment immediately. ISC is working to set up logistical channels, to enable free and convenient return shipping. ISC will post a link within this page ISC Product Recall Notice , which will enable you to register your REFLEX devices for the recall program. Please check back at this page for updates on the recall program.",
+      "description": "Product identifiers: ISC MH285 (original) REFLEX Mechanical Hitch, used for tree climbing, rope access, work positioning and rescue The recall applies to all MH285 (original) REFLEX devices, regardless of serial number, age or condition. If the serial number or marking is missing from the MH285 original REFLEX device, or cannot be read, treat the device as recalled. Sold at the retailers listed below between 14 October 2025 and 15 September 2026: Aspiring Safety Levin Sawmakers (Timbersaws) Treehub Treetools Metrogreen Supplier: International Safety Components (ISC) Limited Category: Sports, recreation, and outdoors, Tools, equipment, and machinery Hazard: International Safety Components (ISC) Limited , is recalling the REFLEX Mechanical Hitch ISC MH285 (original) sold at various retailers. Accelerated wear on the top links can cause the device to slip unexpectedly on the rope. This could result in a fall from height which may cause serious injury or death. The wear may not be visible during a pre-use check or a periodic inspection. Identifiers: serial number STOP using your original REFLEX immediately and remove it from service, even if it appears to be in good condition. Do not attempt to inspect, repair or modify the device so that you can continue using it. Label the device DO NOT USE and keep it out of use. Do not sell, lend, hire or give it to anyone else. If you use the device at work, tell your employer or the person responsible for your equipment immediately. ISC is working to set up logistical channels, to enable free and convenient return shipping. ISC will post a link within this page ISC Product Recall Notice , which will enable you to register your REFLEX devices for the recall program. Please check back at this page for updates on the recall program. Update 30/11/2026: ISC have created a program where users can register their interest and receive updates directly when the recall program becomes live. To register your interest, please see the page ISC Product Recall Notice .",
       "slug": "isc-mh285-original-reflex-mechanical-hitch-sold-at-various-retailers-nz-product-safety-isc-reflex-mechanical-hitch-sold-at-various-retailers",
       "classification": "Product Safety New Zealand recall",
       "reason": "International Safety Components (ISC) Limited , is recalling the REFLEX Mechanical Hitch ISC MH285 (original) sold at various retailers. Accelerated wear on the top links can cause the device to slip unexpectedly on the rope. This could result in a fall from height which may cause serious injury or death. The wear may not be visible during a pre-use check or a periodic inspection.",
@@ -581266,14 +581302,14 @@
         "detail": {
           "title": "ISC MH285 (original) REFLEX Mechanical Hitch sold at various retailers",
           "publishedDate": "2026-11-26T00:00:00+13:00",
-          "metaDescription": "International Safety Components (ISC) Limited , is recalling the REFLEX Mechanical Hitch ISC MH285 (original) sold at various retailers. Accelerated wear on the top links can cause the device to slip unexpectedly on the rope. This could result in a fall from height which may cause serious injury or death. The wear may not be visible during a pre-use check or a periodic inspection. STOP using your original REFLEX immediately and remove it from service, even if it appears to be in good condition. Do not attempt to inspect, repair or modify the device so that you can continue using it. Label the device DO NOT USE and keep it out of use. Do not sell, lend, hire or give it to anyone else. If you use the device at work, tell your employer or the person responsible for your equipment immediately. ISC is working to set up logistical channels, to enable free and convenient return shipping. ISC will post a link within this page ISC Product Recall Notice, which will enable you to register your REFLEX devices for the recall program. Please check back at this page for updates on the recall program.",
+          "metaDescription": "International Safety Components (ISC) Limited , is recalling the REFLEX Mechanical Hitch ISC MH285 (original) sold at various retailers. Accelerated wear on the top links can cause the device to slip unexpectedly on the rope. This could result in a fall from height which may cause serious injury or death. The wear may not be visible during a pre-use check or a periodic inspection. STOP using your original REFLEX immediately and remove it from service, even if it appears to be in good condition. Do not attempt to inspect, repair or modify the device so that you can continue using it. Label the device DO NOT USE and keep it out of use. Do not sell, lend, hire or give it to anyone else. If you use the device at work, tell your employer or the person responsible for your equipment immediately. ISC is working to set up logistical channels, to enable free and convenient return shipping. ISC will post a link within this page ISC Product Recall Notice, which will enable you to register your REFLEX devices for the recall program. Please check back at this page for updates on the recall program. Update 30/11/2026: ISC have created a program where users can register their interest and receive updates directly when the recall program becomes live. To register your interest, please see the page ISC Product Recall Notice.",
           "canonicalUrl": "https://www.productsafety.govt.nz/recalls/isc-reflex-mechanical-hitch-sold-at-various-retailers",
           "productIdentifiers": "ISC MH285 (original) REFLEX Mechanical Hitch, used for tree climbing, rope access, work positioning and rescue The recall applies to all MH285 (original) REFLEX devices, regardless of serial number, age or condition. If the serial number or marking is missing from the MH285 original REFLEX device, or cannot be read, treat the device as recalled. Sold at the retailers listed below between 14 October 2025 and 15 September 2026: Aspiring Safety Levin Sawmakers (Timbersaws) Treehub Treetools Metrogreen",
           "supplierName": "International Safety Components (ISC) Limited",
           "supplierContact": "International Safety Components (ISC) Limited www.iscwales.com/News/Product-Notices +44 (0) 1248 363 125 sales@iscwales.com",
           "responsibleAgency": "MBIE",
           "hazard": "International Safety Components (ISC) Limited , is recalling the REFLEX Mechanical Hitch ISC MH285 (original) sold at various retailers. Accelerated wear on the top links can cause the device to slip unexpectedly on the rope. This could result in a fall from height which may cause serious injury or death. The wear may not be visible during a pre-use check or a periodic inspection.",
-          "action": "STOP using your original REFLEX immediately and remove it from service, even if it appears to be in good condition. Do not attempt to inspect, repair or modify the device so that you can continue using it. Label the device DO NOT USE and keep it out of use. Do not sell, lend, hire or give it to anyone else. If you use the device at work, tell your employer or the person responsible for your equipment immediately. ISC is working to set up logistical channels, to enable free and convenient return shipping. ISC will post a link within this page ISC Product Recall Notice , which will enable you to register your REFLEX devices for the recall program. Please check back at this page for updates on the recall program.",
+          "action": "STOP using your original REFLEX immediately and remove it from service, even if it appears to be in good condition. Do not attempt to inspect, repair or modify the device so that you can continue using it. Label the device DO NOT USE and keep it out of use. Do not sell, lend, hire or give it to anyone else. If you use the device at work, tell your employer or the person responsible for your equipment immediately. ISC is working to set up logistical channels, to enable free and convenient return shipping. ISC will post a link within this page ISC Product Recall Notice , which will enable you to register your REFLEX devices for the recall program. Please check back at this page for updates on the recall program. Update 30/11/2026: ISC have created a program where users can register their interest and receive updates directly when the recall program becomes live. To register your interest, please see the page ISC Product Recall Notice .",
           "images": [
             {
               "url": "https://www.productsafety.govt.nz/assets/uploads/MH285-REFLEX-Mechanical-Hitch_1000px_20261123122011.jpg",
@@ -583518,15 +583554,15 @@
           "alt": "Em Milano ® - Gel nail polish - Safety Gate alert product image"
         },
         {
-          "url": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11242886",
-          "thumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/11242886",
-          "caption": "EM 6.jpeg",
-          "alt": "Em Milano ® - Gel nail polish - Safety Gate alert product image"
-        },
-        {
           "url": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11242885",
           "thumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/11242885",
           "caption": "EM 5.jpeg",
+          "alt": "Em Milano ® - Gel nail polish - Safety Gate alert product image"
+        },
+        {
+          "url": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11242886",
+          "thumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/11242886",
+          "caption": "EM 6.jpeg",
           "alt": "Em Milano ® - Gel nail polish - Safety Gate alert product image"
         }
       ],
@@ -583613,12 +583649,6 @@
           "productCategoryOther": null,
           "photos": [
             {
-              "id": 11242886,
-              "mainPicture": false,
-              "fileName": "EM 6.jpeg",
-              "path": null
-            },
-            {
               "id": 11242884,
               "mainPicture": true,
               "fileName": "EM 4.jpeg",
@@ -583628,6 +583658,12 @@
               "id": 11242885,
               "mainPicture": false,
               "fileName": "EM 5.jpeg",
+              "path": null
+            },
+            {
+              "id": 11242886,
+              "mainPicture": false,
+              "fileName": "EM 6.jpeg",
               "path": null
             }
           ]
@@ -583939,15 +583975,15 @@
           "alt": "Em Milano ® - Gel nail polish - Safety Gate alert product image"
         },
         {
-          "url": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11242932",
-          "thumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/11242932",
-          "caption": "EM 3.jpeg",
-          "alt": "Em Milano ® - Gel nail polish - Safety Gate alert product image"
-        },
-        {
           "url": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11242931",
           "thumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/11242931",
           "caption": "EM 2.jpeg",
+          "alt": "Em Milano ® - Gel nail polish - Safety Gate alert product image"
+        },
+        {
+          "url": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11242932",
+          "thumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/11242932",
+          "caption": "EM 3.jpeg",
           "alt": "Em Milano ® - Gel nail polish - Safety Gate alert product image"
         }
       ],
@@ -584034,6 +584070,12 @@
           "productCategoryOther": null,
           "photos": [
             {
+              "id": 11242931,
+              "mainPicture": false,
+              "fileName": "EM 2.jpeg",
+              "path": null
+            },
+            {
               "id": 11242930,
               "mainPicture": true,
               "fileName": "EM 1.jpeg",
@@ -584043,12 +584085,6 @@
               "id": 11242932,
               "mainPicture": false,
               "fileName": "EM 3.jpeg",
-              "path": null
-            },
-            {
-              "id": 11242931,
-              "mainPicture": false,
-              "fileName": "EM 2.jpeg",
               "path": null
             }
           ]
@@ -610649,6 +610685,1971 @@
         }
       },
       "siteSlug": "personalised-led-snap-hook-torch-moonlight-au-product-safety-personalised-led-snap-hook-torch-moonlight"
+    },
+    {
+      "id": "eu-safety-gate-10119787",
+      "source": "EU_SAFETY_GATE",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119787",
+      "title": "KUMTEL - Standing fan - Safety Gate alert",
+      "brandNames": [
+        "KUMTEL"
+      ],
+      "productNames": [
+        "Standing fan",
+        "3IN1 ELECTRIC FAN 18\"",
+        "8694740429553",
+        "KTF - 310",
+        "44000080"
+      ],
+      "category": "Electrical Appliances",
+      "hazard": "The product is not adequately insulated. The user could have access to live parts and receive an electric shock.",
+      "remedy": "Compulsory: Ban Marketing Of Product",
+      "recallDate": "2026-11-30",
+      "affectedUnits": "",
+      "description": "Standing fan 220-240V, 50/60Hz, 60W, IP 20, class II. Cardboard box with picture of the product Identifiers: 8694740429553, KTF - 310, 44000080 Barcodes: 8694740429553 Model/type: KTF - 310 Batch/serial: 44000080 Risk type: Electric Shock, Risktype.Electric.Shock The product is not adequately insulated. The user could have access to live parts and receive an electric shock. The product does not comply with the requirements of the Low Voltage Directive. Compulsory: Ban Marketing Of Product Notifying country: Greece Country of origin: People's Republic of China Sold online: Yes",
+      "slug": "kumtel-standing-fan-safety-gate-alert-eu-safety-gate-10119787",
+      "classification": "A12 / Article 12",
+      "reason": "The product is not adequately insulated. The user could have access to live parts and receive an electric shock.",
+      "distributionPattern": "Greece / People's Republic of China",
+      "productQuantity": "",
+      "recallNumber": "SR/03510/26",
+      "status": "",
+      "images": [
+        {
+          "url": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11242530",
+          "thumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/11242530",
+          "caption": "PHOTO 1.jpg",
+          "alt": "KUMTEL - Standing fan - Safety Gate alert product image"
+        },
+        {
+          "url": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11242531",
+          "thumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/11242531",
+          "caption": "PHOTO 2.jpg",
+          "alt": "KUMTEL - Standing fan - Safety Gate alert product image"
+        }
+      ],
+      "primaryImageUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11242530",
+      "primaryImageThumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/11242530",
+      "primaryImageAlt": "KUMTEL - Standing fan - Safety Gate alert product image",
+      "raw": {
+        "id": 10119787,
+        "notificationType": {
+          "key": "directive.article.12.gpsd.article.22.regulation.31008.765",
+          "code": "A12",
+          "name": "ARTICLE_12"
+        },
+        "reference": "SR/03510/26",
+        "corrigendum": null,
+        "country": {
+          "key": "GR",
+          "propertyKey": "country.GR",
+          "name": "Greece",
+          "orderIndex": 88,
+          "euCountry": true,
+          "eeaCountry": true
+        },
+        "creationDate": "2026-11-30T08:42:14.202Z",
+        "publicationDate": "2026-11-30T08:55:04.185Z",
+        "modificationDate": "2026-11-30T08:55:04.188Z",
+        "isImmediatePublication": true,
+        "singlePublication": true,
+        "forInfo": false,
+        "product": {
+          "id": 10324938,
+          "productCategory": {
+            "key": "product.category.electrical.appliances.and.equipment",
+            "name": "ELECTRICAL_APPLIANCES"
+          },
+          "professionalProduct": false,
+          "isCounterfeit": {
+            "key": "option.unknown",
+            "name": "UNKNOWN"
+          },
+          "nameSpecific": "3IN1 ELECTRIC FAN 18\"",
+          "nameSpecificKnown": true,
+          "brandKnown": true,
+          "brands": [
+            {
+              "brand": "KUMTEL"
+            }
+          ],
+          "name": null,
+          "typeModelKnown": true,
+          "batchNumberKnown": true,
+          "barcodeKnown": true,
+          "packageDescriptionKnown": true,
+          "versions": [
+            {
+              "id": 10324938,
+              "language": {
+                "key": "EN",
+                "name": "english"
+              },
+              "name": "Standing fan",
+              "description": "Standing fan 220-240V, 50/60Hz, 60W, IP 20, class II.",
+              "packageDescription": "Cardboard box with picture of the product ",
+              "productCategoryOther": null
+            }
+          ],
+          "barcodes": [
+            {
+              "barcode": "8694740429553"
+            }
+          ],
+          "batchNumbers": [
+            {
+              "batchNumber": "44000080"
+            }
+          ],
+          "modelTypes": [
+            {
+              "modelType": "KTF - 310"
+            }
+          ],
+          "description": null,
+          "packageDescription": null,
+          "productCategoryOther": null,
+          "photos": [
+            {
+              "id": 11242530,
+              "mainPicture": true,
+              "fileName": "PHOTO 1.jpg",
+              "path": null
+            },
+            {
+              "id": 11242531,
+              "mainPicture": false,
+              "fileName": "PHOTO 2.jpg",
+              "path": null
+            }
+          ]
+        },
+        "risk": {
+          "id": 10023065,
+          "riskType": [
+            {
+              "key": "riskType.electric.shock",
+              "name": "ELECTRIC_SHOCK"
+            }
+          ],
+          "versions": [
+            {
+              "id": 10023065,
+              "language": {
+                "key": "EN",
+                "name": "english"
+              },
+              "riskDescription": "The product is not adequately insulated. The user could have access to live parts and receive an electric shock. ",
+              "legalProvision": "The product does not comply with the requirements of the Low Voltage Directive.",
+              "riskTypeOther": null
+            }
+          ]
+        },
+        "measureTaken": {
+          "id": 10023065,
+          "hasPublishedRecallOnline": {
+            "key": "option.unknown",
+            "name": "UNKNOWN"
+          },
+          "measures": [
+            {
+              "id": 10718544,
+              "entryIntoForceDateKnown": true,
+              "entryIntoForceDate": "2026-11-13T00:00:00.000Z",
+              "measureDuration": null,
+              "measureScope": null,
+              "measureCategory": {
+                "key": "measure.category.ban.on.marketing.of.product",
+                "name": "BAN_MARKETING_OF_PRODUCT"
+              },
+              "measureType": {
+                "key": "measure.type.compulsory",
+                "name": "COMPULSORY"
+              },
+              "measureVoluntaryEconomicOperator": null,
+              "measureVoluntaryAuthority": null,
+              "measureCompulsoryEconomicOperator": {
+                "key": "measure.operator.importer",
+                "name": "IMPORTER"
+              },
+              "measureCompulsoryAuthority": null,
+              "versions": [
+                {
+                  "id": 10718544,
+                  "language": {
+                    "key": "EN",
+                    "name": "english"
+                  },
+                  "measureCategoryOther": null
+                }
+              ]
+            }
+          ],
+          "companyRecalls": []
+        },
+        "traceability": {
+          "id": 10023065,
+          "countryOrigin": {
+            "key": "CN",
+            "propertyKey": "country.CN",
+            "name": "People's Republic of China",
+            "orderIndex": 47,
+            "euCountry": false,
+            "eeaCountry": false
+          },
+          "isSoldOnline": {
+            "key": "option.yes",
+            "name": "YES"
+          },
+          "onlineTrader": null
+        },
+        "reactingCountries": [],
+        "webReport": null,
+        "versions": [
+          {
+            "id": 10119787,
+            "language": {
+              "key": "BG",
+              "name": "български"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119787,
+            "language": {
+              "key": "CS",
+              "name": "čeština"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119787,
+            "language": {
+              "key": "DA",
+              "name": "dansk"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119787,
+            "language": {
+              "key": "DE",
+              "name": "deutsch"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119787,
+            "language": {
+              "key": "EL",
+              "name": "ελληνικά"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119787,
+            "language": {
+              "key": "EN",
+              "name": "english"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119787,
+            "language": {
+              "key": "ES",
+              "name": "español"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119787,
+            "language": {
+              "key": "ET",
+              "name": "eesti keel"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119787,
+            "language": {
+              "key": "FI",
+              "name": "suomi"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119787,
+            "language": {
+              "key": "FR",
+              "name": "français"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119787,
+            "language": {
+              "key": "HR",
+              "name": "hrvatski"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119787,
+            "language": {
+              "key": "HU",
+              "name": "magyar"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119787,
+            "language": {
+              "key": "IT",
+              "name": "italiano"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119787,
+            "language": {
+              "key": "LT",
+              "name": "lietuvių kalba"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119787,
+            "language": {
+              "key": "LV",
+              "name": "latviešu valoda"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119787,
+            "language": {
+              "key": "MT",
+              "name": "malti"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119787,
+            "language": {
+              "key": "NL",
+              "name": "nederlands"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119787,
+            "language": {
+              "key": "PL",
+              "name": "polski"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119787,
+            "language": {
+              "key": "PT",
+              "name": "português"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119787,
+            "language": {
+              "key": "RO",
+              "name": "română"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119787,
+            "language": {
+              "key": "SK",
+              "name": "slovenčina (slovenský jazyk)"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119787,
+            "language": {
+              "key": "SL",
+              "name": "slovenščina (slovenski jezik)"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119787,
+            "language": {
+              "key": "SV",
+              "name": "svenska"
+            },
+            "corrigendum": null
+          }
+        ],
+        "onlineTraderProductIdentifierReference": [
+          {
+            "onlineTrader": "Other",
+            "uniqueProductIdentifier": "skroutz.gr"
+          }
+        ]
+      },
+      "siteSlug": "kumtel-standing-fan-safety-gate-alert-eu-safety-gate-10119787"
+    },
+    {
+      "id": "eu-safety-gate-10119941",
+      "source": "EU_SAFETY_GATE",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119941",
+      "title": "Keychain - Safety Gate alert",
+      "brandNames": [],
+      "productNames": [
+        "Keychain",
+        "FASHION ZONE Paris",
+        "99425-13"
+      ],
+      "category": "Decorative Articles",
+      "hazard": "Due to its appearance, colour, form and shape, the charm can easily be mistaken for foodstuff. A small child could bite the product, put it in the mouth and choke on it.",
+      "remedy": "Compulsory: Product Withdrawal From Market",
+      "recallDate": "2026-11-30",
+      "affectedUnits": "",
+      "description": "Decorative keychain with a charm made of soft foam-like material, imitating a puff pastry with toppings. The charm is decorated with berry-like elements, a half-cut exotic fruit, a piece resembling cheese and a circular laminated paper tag bearing the inscription “Dessert & Model”. Identifiers: 99425-13 Model/type: 99425-13 Risk type: Choking, Risktype.Choking Due to its appearance, colour, form and shape, the charm can easily be mistaken for foodstuff. A small child could bite the product, put it in the mouth and choke on it. The product does not comply with the General Product Safety Regulation nor with the European standard EN 71-1. Compulsory: Product Withdrawal From Market Notifying country: Lithuania Country of origin: Unknown Sold online: No",
+      "slug": "keychain-safety-gate-alert-eu-safety-gate-10119941",
+      "classification": "A12 / Article 12",
+      "reason": "Due to its appearance, colour, form and shape, the charm can easily be mistaken for foodstuff. A small child could bite the product, put it in the mouth and choke on it.",
+      "distributionPattern": "Lithuania / Unknown",
+      "productQuantity": "",
+      "recallNumber": "SR/03509/26",
+      "status": "",
+      "images": [
+        {
+          "url": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11244037",
+          "thumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/11244037",
+          "caption": "Foto_1.jpg",
+          "alt": "Keychain - Safety Gate alert product image"
+        },
+        {
+          "url": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11244035",
+          "thumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/11244035",
+          "caption": "20260522_111548(3).jpg",
+          "alt": "Keychain - Safety Gate alert product image"
+        },
+        {
+          "url": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11244036",
+          "thumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/11244036",
+          "caption": "20260522_111803(2).jpg",
+          "alt": "Keychain - Safety Gate alert product image"
+        },
+        {
+          "url": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11244038",
+          "thumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/11244038",
+          "caption": "Foto_2.jpg",
+          "alt": "Keychain - Safety Gate alert product image"
+        }
+      ],
+      "primaryImageUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11244037",
+      "primaryImageThumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/11244037",
+      "primaryImageAlt": "Keychain - Safety Gate alert product image",
+      "raw": {
+        "id": 10119941,
+        "notificationType": {
+          "key": "directive.article.12.gpsd.article.22.regulation.31008.765",
+          "code": "A12",
+          "name": "ARTICLE_12"
+        },
+        "reference": "SR/03509/26",
+        "corrigendum": null,
+        "country": {
+          "key": "LT",
+          "propertyKey": "country.LT",
+          "name": "Lithuania",
+          "orderIndex": 131,
+          "euCountry": true,
+          "eeaCountry": true
+        },
+        "creationDate": "2026-11-24T12:54:16.823Z",
+        "publicationDate": "2026-11-30T08:19:31.015Z",
+        "modificationDate": "2026-11-30T08:19:31.017Z",
+        "isImmediatePublication": true,
+        "singlePublication": true,
+        "forInfo": false,
+        "product": {
+          "id": 10324361,
+          "productCategory": {
+            "key": "product.category.decorative.articles",
+            "name": "DECORATIVE_ARTICLES"
+          },
+          "professionalProduct": false,
+          "isCounterfeit": {
+            "key": "option.unknown",
+            "name": "UNKNOWN"
+          },
+          "nameSpecific": "FASHION ZONE Paris",
+          "nameSpecificKnown": true,
+          "brandKnown": false,
+          "brands": [],
+          "name": null,
+          "typeModelKnown": true,
+          "batchNumberKnown": false,
+          "barcodeKnown": false,
+          "packageDescriptionKnown": false,
+          "versions": [
+            {
+              "id": 10324361,
+              "language": {
+                "key": "EN",
+                "name": "english"
+              },
+              "name": "Keychain ",
+              "description": "Decorative keychain with a charm made of soft foam-like material, imitating a puff pastry with toppings. The charm is decorated with berry-like elements, a half-cut exotic fruit, a piece resembling cheese and a circular laminated paper tag bearing the inscription “Dessert & Model”.",
+              "packageDescription": null,
+              "productCategoryOther": null
+            }
+          ],
+          "barcodes": [],
+          "batchNumbers": [],
+          "modelTypes": [
+            {
+              "modelType": "99425-13"
+            }
+          ],
+          "description": null,
+          "packageDescription": null,
+          "productCategoryOther": null,
+          "photos": [
+            {
+              "id": 11244035,
+              "mainPicture": false,
+              "fileName": "20260522_111548(3).jpg",
+              "path": null
+            },
+            {
+              "id": 11244036,
+              "mainPicture": false,
+              "fileName": "20260522_111803(2).jpg",
+              "path": null
+            },
+            {
+              "id": 11244037,
+              "mainPicture": true,
+              "fileName": "Foto_1.jpg",
+              "path": null
+            },
+            {
+              "id": 11244038,
+              "mainPicture": false,
+              "fileName": "Foto_2.jpg",
+              "path": null
+            }
+          ]
+        },
+        "risk": {
+          "id": 10023020,
+          "riskType": [
+            {
+              "key": "riskType.choking",
+              "name": "CHOKING"
+            }
+          ],
+          "versions": [
+            {
+              "id": 10023020,
+              "language": {
+                "key": "EN",
+                "name": "english"
+              },
+              "riskDescription": "Due to its appearance, colour, form and shape, the charm can easily be mistaken for foodstuff. A small child could bite the product, put it in the mouth and choke on it. ",
+              "legalProvision": "The product does not comply with the General Product Safety Regulation nor with the European standard EN 71-1.",
+              "riskTypeOther": null
+            }
+          ]
+        },
+        "measureTaken": {
+          "id": 10023020,
+          "hasPublishedRecallOnline": {
+            "key": "option.no",
+            "name": "NO"
+          },
+          "measures": [
+            {
+              "id": 10717364,
+              "entryIntoForceDateKnown": false,
+              "entryIntoForceDate": null,
+              "measureDuration": null,
+              "measureScope": null,
+              "measureCategory": {
+                "key": "measure.category.withdrawal.of.product.from.market",
+                "name": "PRODUCT_WITHDRAWAL_FROM_MARKET"
+              },
+              "measureType": {
+                "key": "measure.type.compulsory",
+                "name": "COMPULSORY"
+              },
+              "measureVoluntaryEconomicOperator": null,
+              "measureVoluntaryAuthority": null,
+              "measureCompulsoryEconomicOperator": {
+                "key": "measure.operator.distributor",
+                "name": "DISTRIBUTOR"
+              },
+              "measureCompulsoryAuthority": null,
+              "versions": [
+                {
+                  "id": 10717364,
+                  "language": {
+                    "key": "EN",
+                    "name": "english"
+                  },
+                  "measureCategoryOther": null
+                }
+              ]
+            }
+          ],
+          "companyRecalls": []
+        },
+        "traceability": {
+          "id": 10023020,
+          "countryOrigin": {
+            "key": "XX",
+            "propertyKey": "country.XX",
+            "name": "Unknown",
+            "orderIndex": 1,
+            "euCountry": false,
+            "eeaCountry": false
+          },
+          "isSoldOnline": {
+            "key": "option.no",
+            "name": "NO"
+          },
+          "onlineTrader": null
+        },
+        "reactingCountries": [],
+        "webReport": null,
+        "versions": [
+          {
+            "id": 10119941,
+            "language": {
+              "key": "BG",
+              "name": "български"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119941,
+            "language": {
+              "key": "CS",
+              "name": "čeština"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119941,
+            "language": {
+              "key": "DA",
+              "name": "dansk"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119941,
+            "language": {
+              "key": "DE",
+              "name": "deutsch"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119941,
+            "language": {
+              "key": "EL",
+              "name": "ελληνικά"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119941,
+            "language": {
+              "key": "EN",
+              "name": "english"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119941,
+            "language": {
+              "key": "ES",
+              "name": "español"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119941,
+            "language": {
+              "key": "ET",
+              "name": "eesti keel"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119941,
+            "language": {
+              "key": "FI",
+              "name": "suomi"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119941,
+            "language": {
+              "key": "FR",
+              "name": "français"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119941,
+            "language": {
+              "key": "HR",
+              "name": "hrvatski"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119941,
+            "language": {
+              "key": "HU",
+              "name": "magyar"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119941,
+            "language": {
+              "key": "IT",
+              "name": "italiano"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119941,
+            "language": {
+              "key": "LT",
+              "name": "lietuvių kalba"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119941,
+            "language": {
+              "key": "LV",
+              "name": "latviešu valoda"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119941,
+            "language": {
+              "key": "MT",
+              "name": "malti"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119941,
+            "language": {
+              "key": "NL",
+              "name": "nederlands"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119941,
+            "language": {
+              "key": "PL",
+              "name": "polski"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119941,
+            "language": {
+              "key": "PT",
+              "name": "português"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119941,
+            "language": {
+              "key": "RO",
+              "name": "română"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119941,
+            "language": {
+              "key": "SK",
+              "name": "slovenčina (slovenský jazyk)"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119941,
+            "language": {
+              "key": "SL",
+              "name": "slovenščina (slovenski jezik)"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119941,
+            "language": {
+              "key": "SV",
+              "name": "svenska"
+            },
+            "corrigendum": null
+          }
+        ],
+        "onlineTraderProductIdentifierReference": []
+      },
+      "siteSlug": "keychain-safety-gate-alert-eu-safety-gate-10119941"
+    },
+    {
+      "id": "eu-safety-gate-10119531",
+      "source": "EU_SAFETY_GATE",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119531",
+      "title": "Respirator mask - Safety Gate alert",
+      "brandNames": [],
+      "productNames": [
+        "Respirator mask",
+        "Sosvulix A5, SHIXE001",
+        "A5"
+      ],
+      "category": "Protective Equipment",
+      "hazard": "The respirator mask has not undergone the required conformity tests for personal protective equipment category III. If the mask is used as intended (in a direct danger area), the wearer is at risk of coming into contact with substances and mixtures which are hazardous to health; or harmful biological agents.",
+      "remedy": "Voluntary: Removal From Online Marketplace",
+      "recallDate": "2026-11-18",
+      "affectedUnits": "",
+      "description": "Olive green full-face respirator mask White and light blue cardboard box. Identifiers: A5 Model/type: A5 Risk type: Chemical, Risktype.Chemical The respirator mask has not undergone the required conformity tests for personal protective equipment category III. If the mask is used as intended (in a direct danger area), the wearer is at risk of coming into contact with substances and mixtures which are hazardous to health; or harmful biological agents. The product does not comply with the requirements of the Personal Protective Equipment (PPE) Regulation. Voluntary: Removal From Online Marketplace Notifying country: Austria Country of origin: People's Republic of China Countries concerned: Poland Sold online: Yes",
+      "slug": "respirator-mask-safety-gate-alert-eu-safety-gate-10119531",
+      "classification": "A12 / Article 12",
+      "reason": "The respirator mask has not undergone the required conformity tests for personal protective equipment category III. If the mask is used as intended (in a direct danger area), the wearer is at risk of coming into contact with substances and mixtures which are hazardous to health; or harmful biological agents.",
+      "distributionPattern": "Austria / People's Republic of China / Countries concerned: Poland",
+      "productQuantity": "",
+      "recallNumber": "SR/03334/26",
+      "status": "",
+      "images": [
+        {
+          "url": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243216",
+          "thumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/11243216",
+          "caption": "20260421_Produkt_gesamt.jpg",
+          "alt": "Respirator mask - Safety Gate alert product image"
+        },
+        {
+          "url": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243217",
+          "thumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/11243217",
+          "caption": "20260421_Produkt_Maske_1.jpg",
+          "alt": "Respirator mask - Safety Gate alert product image"
+        },
+        {
+          "url": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243218",
+          "thumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/11243218",
+          "caption": "20260421_Produkt_Maske_2.jpg",
+          "alt": "Respirator mask - Safety Gate alert product image"
+        },
+        {
+          "url": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243219",
+          "thumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/11243219",
+          "caption": "20260421_Produkt_Maske_3.jpg",
+          "alt": "Respirator mask - Safety Gate alert product image"
+        },
+        {
+          "url": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243220",
+          "thumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/11243220",
+          "caption": "20260421_Verpackung_Karton_1.jpg",
+          "alt": "Respirator mask - Safety Gate alert product image"
+        },
+        {
+          "url": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243221",
+          "thumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/11243221",
+          "caption": "20260421_Verpackung_Karton_2.jpg",
+          "alt": "Respirator mask - Safety Gate alert product image"
+        }
+      ],
+      "primaryImageUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243216",
+      "primaryImageThumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/11243216",
+      "primaryImageAlt": "Respirator mask - Safety Gate alert product image",
+      "raw": {
+        "id": 10119531,
+        "notificationType": {
+          "key": "directive.article.12.gpsd.article.22.regulation.31008.765",
+          "code": "A12",
+          "name": "ARTICLE_12"
+        },
+        "reference": "SR/03334/26",
+        "corrigendum": null,
+        "country": {
+          "key": "AT",
+          "propertyKey": "country.AT",
+          "name": "Austria",
+          "orderIndex": 16,
+          "euCountry": true,
+          "eeaCountry": true
+        },
+        "creationDate": "2026-11-13T14:12:21.459Z",
+        "publicationDate": "2026-11-18T13:56:03.321Z",
+        "modificationDate": "2026-11-30T08:07:27.848Z",
+        "isImmediatePublication": true,
+        "singlePublication": false,
+        "forInfo": false,
+        "product": {
+          "id": 10322723,
+          "productCategory": {
+            "key": "product.category.protective.equipment",
+            "name": "PROTECTIVE_EQUIPMENT"
+          },
+          "professionalProduct": false,
+          "isCounterfeit": {
+            "key": "option.no",
+            "name": "NO"
+          },
+          "nameSpecific": "Sosvulix A5, SHIXE001",
+          "nameSpecificKnown": true,
+          "brandKnown": false,
+          "brands": [],
+          "name": null,
+          "typeModelKnown": true,
+          "batchNumberKnown": false,
+          "barcodeKnown": false,
+          "packageDescriptionKnown": true,
+          "versions": [
+            {
+              "id": 10322723,
+              "language": {
+                "key": "EN",
+                "name": "english"
+              },
+              "name": "Respirator mask",
+              "description": "Olive green full-face respirator mask",
+              "packageDescription": "White and light blue cardboard box.",
+              "productCategoryOther": null
+            }
+          ],
+          "barcodes": [],
+          "batchNumbers": [],
+          "modelTypes": [
+            {
+              "modelType": "A5"
+            }
+          ],
+          "description": null,
+          "packageDescription": null,
+          "productCategoryOther": null,
+          "photos": [
+            {
+              "id": 11243216,
+              "mainPicture": true,
+              "fileName": "20260421_Produkt_gesamt.jpg",
+              "path": null
+            },
+            {
+              "id": 11243217,
+              "mainPicture": false,
+              "fileName": "20260421_Produkt_Maske_1.jpg",
+              "path": null
+            },
+            {
+              "id": 11243218,
+              "mainPicture": false,
+              "fileName": "20260421_Produkt_Maske_2.jpg",
+              "path": null
+            },
+            {
+              "id": 11243219,
+              "mainPicture": false,
+              "fileName": "20260421_Produkt_Maske_3.jpg",
+              "path": null
+            },
+            {
+              "id": 11243220,
+              "mainPicture": false,
+              "fileName": "20260421_Verpackung_Karton_1.jpg",
+              "path": null
+            },
+            {
+              "id": 11243221,
+              "mainPicture": false,
+              "fileName": "20260421_Verpackung_Karton_2.jpg",
+              "path": null
+            }
+          ]
+        },
+        "risk": {
+          "id": 10022835,
+          "riskType": [
+            {
+              "key": "riskType.chemical",
+              "name": "CHEMICAL"
+            }
+          ],
+          "versions": [
+            {
+              "id": 10022835,
+              "language": {
+                "key": "EN",
+                "name": "english"
+              },
+              "riskDescription": "The respirator mask has not undergone the required conformity tests for personal protective equipment category III. If the mask is used as intended (in a direct danger area), the wearer is at risk of coming into contact with substances and mixtures which are hazardous to health; or harmful biological agents.",
+              "legalProvision": "The product does not comply with the requirements of the Personal Protective Equipment (PPE) Regulation.",
+              "riskTypeOther": null
+            }
+          ]
+        },
+        "measureTaken": {
+          "id": 10022835,
+          "hasPublishedRecallOnline": {
+            "key": "option.no",
+            "name": "NO"
+          },
+          "measures": [
+            {
+              "id": 10714034,
+              "entryIntoForceDateKnown": true,
+              "entryIntoForceDate": "2026-07-15T00:00:00.000Z",
+              "measureDuration": null,
+              "measureScope": null,
+              "measureCategory": {
+                "key": "measure.category.removal.from.online.marketplace",
+                "name": "REMOVAL_FROM_ONLINE_MARKETPLACE"
+              },
+              "measureType": {
+                "key": "measure.type.voluntary",
+                "name": "VOLUNTARY"
+              },
+              "measureVoluntaryEconomicOperator": {
+                "key": "measure.operator.other",
+                "name": "OTHER"
+              },
+              "measureVoluntaryAuthority": null,
+              "measureCompulsoryEconomicOperator": null,
+              "measureCompulsoryAuthority": null,
+              "versions": [
+                {
+                  "id": 10714034,
+                  "language": {
+                    "key": "EN",
+                    "name": "english"
+                  },
+                  "measureCategoryOther": null
+                }
+              ]
+            }
+          ],
+          "companyRecalls": []
+        },
+        "traceability": {
+          "id": 10022835,
+          "countryOrigin": {
+            "key": "CN",
+            "propertyKey": "country.CN",
+            "name": "People's Republic of China",
+            "orderIndex": 47,
+            "euCountry": false,
+            "eeaCountry": false
+          },
+          "isSoldOnline": {
+            "key": "option.yes",
+            "name": "YES"
+          },
+          "onlineTrader": null
+        },
+        "reactingCountries": [
+          {
+            "id": 10119531,
+            "country": {
+              "key": "PL",
+              "propertyKey": "country.PL",
+              "name": "Poland",
+              "orderIndex": 179,
+              "euCountry": true,
+              "eeaCountry": true
+            }
+          }
+        ],
+        "webReport": {
+          "id": 10000332,
+          "code": "Report-2026-46",
+          "internalComments": null,
+          "corrigendum": null,
+          "publicationDate": "2026-11-19T23:00:00.000+00:00",
+          "lastPublicationDate": null,
+          "notifications": null,
+          "highlighted": false,
+          "status": {
+            "key": "pds.status.published",
+            "name": "PUBLISHED"
+          }
+        },
+        "versions": [
+          {
+            "id": 10119531,
+            "language": {
+              "key": "BG",
+              "name": "български"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119531,
+            "language": {
+              "key": "CS",
+              "name": "čeština"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119531,
+            "language": {
+              "key": "DA",
+              "name": "dansk"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119531,
+            "language": {
+              "key": "DE",
+              "name": "deutsch"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119531,
+            "language": {
+              "key": "EL",
+              "name": "ελληνικά"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119531,
+            "language": {
+              "key": "EN",
+              "name": "english"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119531,
+            "language": {
+              "key": "ES",
+              "name": "español"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119531,
+            "language": {
+              "key": "ET",
+              "name": "eesti keel"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119531,
+            "language": {
+              "key": "FI",
+              "name": "suomi"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119531,
+            "language": {
+              "key": "FR",
+              "name": "français"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119531,
+            "language": {
+              "key": "HR",
+              "name": "hrvatski"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119531,
+            "language": {
+              "key": "HU",
+              "name": "magyar"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119531,
+            "language": {
+              "key": "IT",
+              "name": "italiano"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119531,
+            "language": {
+              "key": "LT",
+              "name": "lietuvių kalba"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119531,
+            "language": {
+              "key": "LV",
+              "name": "latviešu valoda"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119531,
+            "language": {
+              "key": "MT",
+              "name": "malti"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119531,
+            "language": {
+              "key": "NL",
+              "name": "nederlands"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119531,
+            "language": {
+              "key": "PL",
+              "name": "polski"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119531,
+            "language": {
+              "key": "PT",
+              "name": "português"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119531,
+            "language": {
+              "key": "RO",
+              "name": "română"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119531,
+            "language": {
+              "key": "SK",
+              "name": "slovenčina (slovenský jazyk)"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119531,
+            "language": {
+              "key": "SL",
+              "name": "slovenščina (slovenski jezik)"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119531,
+            "language": {
+              "key": "SV",
+              "name": "svenska"
+            },
+            "corrigendum": null
+          }
+        ],
+        "onlineTraderProductIdentifierReference": [
+          {
+            "onlineTrader": "Amazon",
+            "uniqueProductIdentifier": "\nB0G53627ZJ,B0D84KMDS1"
+          }
+        ]
+      },
+      "siteSlug": "respirator-mask-safety-gate-alert-eu-safety-gate-10119531"
+    },
+    {
+      "id": "eu-safety-gate-10119532",
+      "source": "EU_SAFETY_GATE",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119532",
+      "title": "Respirator mask - Safety Gate alert",
+      "brandNames": [],
+      "productNames": [
+        "Respirator mask",
+        "Full Face Mask",
+        "FTP-QL-Russian1"
+      ],
+      "category": "Protective Equipment",
+      "hazard": "The product has not undergone the required conformity tests for personal protective equipment category III. If the mask is used as intended (in a direct danger area), the wearer is at risk of coming into contact with substances and mixtures which are hazardous to health; or harmful biological agents.",
+      "remedy": "Voluntary: Removal From Online Marketplace",
+      "recallDate": "2026-11-17",
+      "affectedUnits": "",
+      "description": "Black latex mask with two white discs for the eyes and a filter connector to the side. Brown cardboard box. Identifiers: FTP-QL-Russian1 Model/type: FTP-QL-Russian1 Risk type: Chemical, Risktype.Chemical The product has not undergone the required conformity tests for personal protective equipment category III. If the mask is used as intended (in a direct danger area), the wearer is at risk of coming into contact with substances and mixtures which are hazardous to health; or harmful biological agents. The product does not comply with the Personal Protective Equipment (PPE) Regulation. Voluntary: Removal From Online Marketplace Notifying country: Austria Country of origin: People's Republic of China Countries concerned: Poland Sold online: Yes",
+      "slug": "respirator-mask-safety-gate-alert-eu-safety-gate-10119532",
+      "classification": "A12 / Article 12",
+      "reason": "The product has not undergone the required conformity tests for personal protective equipment category III. If the mask is used as intended (in a direct danger area), the wearer is at risk of coming into contact with substances and mixtures which are hazardous to health; or harmful biological agents.",
+      "distributionPattern": "Austria / People's Republic of China / Countries concerned: Poland",
+      "productQuantity": "",
+      "recallNumber": "SR/03316/26",
+      "status": "",
+      "images": [
+        {
+          "url": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243222",
+          "thumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/11243222",
+          "caption": "20260427_Produkt_gesamt.jpg",
+          "alt": "Respirator mask - Safety Gate alert product image"
+        },
+        {
+          "url": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243223",
+          "thumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/11243223",
+          "caption": "20260427_Produkt_Maske_1.jpg",
+          "alt": "Respirator mask - Safety Gate alert product image"
+        },
+        {
+          "url": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243224",
+          "thumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/11243224",
+          "caption": "20260427_Produkt_Maske_2.jpg",
+          "alt": "Respirator mask - Safety Gate alert product image"
+        },
+        {
+          "url": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243225",
+          "thumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/11243225",
+          "caption": "20260427_Verpackung_Karton_1.jpg",
+          "alt": "Respirator mask - Safety Gate alert product image"
+        },
+        {
+          "url": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243226",
+          "thumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/11243226",
+          "caption": "20260427_Verpackung_Karton_3.jpg",
+          "alt": "Respirator mask - Safety Gate alert product image"
+        }
+      ],
+      "primaryImageUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243222",
+      "primaryImageThumbnailUrl": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/thumbnail/11243222",
+      "primaryImageAlt": "Respirator mask - Safety Gate alert product image",
+      "raw": {
+        "id": 10119532,
+        "notificationType": {
+          "key": "directive.article.12.gpsd.article.22.regulation.31008.765",
+          "code": "A12",
+          "name": "ARTICLE_12"
+        },
+        "reference": "SR/03316/26",
+        "corrigendum": null,
+        "country": {
+          "key": "AT",
+          "propertyKey": "country.AT",
+          "name": "Austria",
+          "orderIndex": 16,
+          "euCountry": true,
+          "eeaCountry": true
+        },
+        "creationDate": "2026-11-13T14:09:14.617Z",
+        "publicationDate": "2026-11-17T13:20:25.376Z",
+        "modificationDate": "2026-11-30T08:07:38.074Z",
+        "isImmediatePublication": true,
+        "singlePublication": false,
+        "forInfo": false,
+        "product": {
+          "id": 10322720,
+          "productCategory": {
+            "key": "product.category.protective.equipment",
+            "name": "PROTECTIVE_EQUIPMENT"
+          },
+          "professionalProduct": false,
+          "isCounterfeit": {
+            "key": "option.no",
+            "name": "NO"
+          },
+          "nameSpecific": "Full Face Mask",
+          "nameSpecificKnown": true,
+          "brandKnown": false,
+          "brands": [],
+          "name": null,
+          "typeModelKnown": true,
+          "batchNumberKnown": false,
+          "barcodeKnown": false,
+          "packageDescriptionKnown": true,
+          "versions": [
+            {
+              "id": 10322720,
+              "language": {
+                "key": "EN",
+                "name": "english"
+              },
+              "name": "Respirator mask",
+              "description": "Black latex mask with two white discs for the eyes and a filter connector to the side.",
+              "packageDescription": "Brown cardboard box.",
+              "productCategoryOther": null
+            }
+          ],
+          "barcodes": [],
+          "batchNumbers": [],
+          "modelTypes": [
+            {
+              "modelType": "FTP-QL-Russian1"
+            }
+          ],
+          "description": null,
+          "packageDescription": null,
+          "productCategoryOther": null,
+          "photos": [
+            {
+              "id": 11243222,
+              "mainPicture": true,
+              "fileName": "20260427_Produkt_gesamt.jpg",
+              "path": null
+            },
+            {
+              "id": 11243223,
+              "mainPicture": false,
+              "fileName": "20260427_Produkt_Maske_1.jpg",
+              "path": null
+            },
+            {
+              "id": 11243224,
+              "mainPicture": false,
+              "fileName": "20260427_Produkt_Maske_2.jpg",
+              "path": null
+            },
+            {
+              "id": 11243225,
+              "mainPicture": false,
+              "fileName": "20260427_Verpackung_Karton_1.jpg",
+              "path": null
+            },
+            {
+              "id": 11243226,
+              "mainPicture": false,
+              "fileName": "20260427_Verpackung_Karton_3.jpg",
+              "path": null
+            }
+          ]
+        },
+        "risk": {
+          "id": 10022834,
+          "riskType": [
+            {
+              "key": "riskType.chemical",
+              "name": "CHEMICAL"
+            }
+          ],
+          "versions": [
+            {
+              "id": 10022834,
+              "language": {
+                "key": "EN",
+                "name": "english"
+              },
+              "riskDescription": "The product has not undergone the required conformity tests for personal protective equipment category III. If the mask is used as intended (in a direct danger area), the wearer is at risk of coming into contact with substances and mixtures which are hazardous to health; or harmful biological agents.",
+              "legalProvision": "The product does not comply with the Personal Protective Equipment (PPE) Regulation.",
+              "riskTypeOther": null
+            }
+          ]
+        },
+        "measureTaken": {
+          "id": 10022834,
+          "hasPublishedRecallOnline": {
+            "key": "option.no",
+            "name": "NO"
+          },
+          "measures": [
+            {
+              "id": 10714031,
+              "entryIntoForceDateKnown": true,
+              "entryIntoForceDate": "2026-07-17T00:00:00.000Z",
+              "measureDuration": null,
+              "measureScope": null,
+              "measureCategory": {
+                "key": "measure.category.removal.from.online.marketplace",
+                "name": "REMOVAL_FROM_ONLINE_MARKETPLACE"
+              },
+              "measureType": {
+                "key": "measure.type.voluntary",
+                "name": "VOLUNTARY"
+              },
+              "measureVoluntaryEconomicOperator": {
+                "key": "measure.operator.other",
+                "name": "OTHER"
+              },
+              "measureVoluntaryAuthority": null,
+              "measureCompulsoryEconomicOperator": null,
+              "measureCompulsoryAuthority": null,
+              "versions": [
+                {
+                  "id": 10714031,
+                  "language": {
+                    "key": "EN",
+                    "name": "english"
+                  },
+                  "measureCategoryOther": null
+                }
+              ]
+            }
+          ],
+          "companyRecalls": []
+        },
+        "traceability": {
+          "id": 10022834,
+          "countryOrigin": {
+            "key": "CN",
+            "propertyKey": "country.CN",
+            "name": "People's Republic of China",
+            "orderIndex": 47,
+            "euCountry": false,
+            "eeaCountry": false
+          },
+          "isSoldOnline": {
+            "key": "option.yes",
+            "name": "YES"
+          },
+          "onlineTrader": null
+        },
+        "reactingCountries": [
+          {
+            "id": 10119532,
+            "country": {
+              "key": "PL",
+              "propertyKey": "country.PL",
+              "name": "Poland",
+              "orderIndex": 179,
+              "euCountry": true,
+              "eeaCountry": true
+            }
+          }
+        ],
+        "webReport": {
+          "id": 10000332,
+          "code": "Report-2026-46",
+          "internalComments": null,
+          "corrigendum": null,
+          "publicationDate": "2026-11-19T23:00:00.000+00:00",
+          "lastPublicationDate": null,
+          "notifications": null,
+          "highlighted": false,
+          "status": {
+            "key": "pds.status.published",
+            "name": "PUBLISHED"
+          }
+        },
+        "versions": [
+          {
+            "id": 10119532,
+            "language": {
+              "key": "BG",
+              "name": "български"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119532,
+            "language": {
+              "key": "CS",
+              "name": "čeština"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119532,
+            "language": {
+              "key": "DA",
+              "name": "dansk"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119532,
+            "language": {
+              "key": "DE",
+              "name": "deutsch"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119532,
+            "language": {
+              "key": "EL",
+              "name": "ελληνικά"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119532,
+            "language": {
+              "key": "EN",
+              "name": "english"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119532,
+            "language": {
+              "key": "ES",
+              "name": "español"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119532,
+            "language": {
+              "key": "ET",
+              "name": "eesti keel"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119532,
+            "language": {
+              "key": "FI",
+              "name": "suomi"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119532,
+            "language": {
+              "key": "FR",
+              "name": "français"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119532,
+            "language": {
+              "key": "HR",
+              "name": "hrvatski"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119532,
+            "language": {
+              "key": "HU",
+              "name": "magyar"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119532,
+            "language": {
+              "key": "IT",
+              "name": "italiano"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119532,
+            "language": {
+              "key": "LT",
+              "name": "lietuvių kalba"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119532,
+            "language": {
+              "key": "LV",
+              "name": "latviešu valoda"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119532,
+            "language": {
+              "key": "MT",
+              "name": "malti"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119532,
+            "language": {
+              "key": "NL",
+              "name": "nederlands"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119532,
+            "language": {
+              "key": "PL",
+              "name": "polski"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119532,
+            "language": {
+              "key": "PT",
+              "name": "português"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119532,
+            "language": {
+              "key": "RO",
+              "name": "română"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119532,
+            "language": {
+              "key": "SK",
+              "name": "slovenčina (slovenský jazyk)"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119532,
+            "language": {
+              "key": "SL",
+              "name": "slovenščina (slovenski jezik)"
+            },
+            "corrigendum": null
+          },
+          {
+            "id": 10119532,
+            "language": {
+              "key": "SV",
+              "name": "svenska"
+            },
+            "corrigendum": null
+          }
+        ],
+        "onlineTraderProductIdentifierReference": [
+          {
+            "onlineTrader": "Amazon",
+            "uniqueProductIdentifier": "B0BRNMYW17"
+          }
+        ]
+      },
+      "siteSlug": "respirator-mask-safety-gate-alert-eu-safety-gate-10119532"
+    },
+    {
+      "id": "nz-product-safety-cambridge-audio-yoyo-m-portable-bluetooth-speaker-sold-at-various-retailers",
+      "source": "NZ_PRODUCT_SAFETY",
+      "sourceUrl": "https://www.productsafety.govt.nz/recalls/cambridge-audio-yoyo-m-portable-bluetooth-speaker-sold-at-various-retailers",
+      "title": "Cambridge Audio Yoyo (M) portable Bluetooth speaker sold at various retailers",
+      "brandNames": [
+        "Audio Partnership Plc trading as Cambridge Audio"
+      ],
+      "productNames": [
+        "Cambridge Audio Yoyo (M) portable Bluetooth speaker All three colourways are affected: Light Grey (reference C10930, EAN 5055300413055, UPC 813371022959), Dark Grey (C10931, EAN 5055300413062, UPC 813371022966) Blue (C10965, EAN 5055300413406, UPC 813371024922). Sold as a boxed pair. The serial number is printed on the underside of each speaker and begins FD C10930, FD C10931 or FD C10965. No batch number is used for this product - all Yoyo (M) units are affected by this recall. Sold between 1 April 2016 and 31 December 2023 . The former New Zealand distributor has ceased trading and the sales records are not available. Cambridge Audio has confirmed that the Yoyo (M) was sold at: AV World: Auckland Relics: Dunedin Cambridge Audio has identified that the Yoyo (M) may have been sold at: Rapallo AV: Auckland Manawatu Sound Hub: Palmerston North Custom Digital: Wānaka The Real Music Co: Wellington Corys Electrical: Locations throughout New Zealand JA Russell: Locations throughout New Zealand Sound & Picture Specialists: Hamilton",
+        "Cambridge Audio Yoyo (M) portable Bluetooth speaker sold at various retailers",
+        "serial number",
+        "batch number",
+        "UPC 813371022959",
+        "UPC 813371022966",
+        "UPC 813371024922",
+        "5055300413055",
+        "813371022959",
+        "5055300413062",
+        "813371022966",
+        "5055300413406",
+        "813371024922"
+      ],
+      "category": "battery-electronics",
+      "hazard": "Audio Partnership Plc trading as Cambridge Audio is recalling the Cambridge Audio Yoyo (M) portable Bluetooth speaker. The lithium-ion battery inside the speaker can overheat and go into thermal runaway. If it goes into thermal runaway the product can catch fire, emit smoke and eject hot battery material including while it is charging. This creates a risk of fire, of burns and other serious injury to persons, and of damage to property.",
+      "remedy": "Stop using the speakers immediately. Disconnect them from the power supply and do not charge them. Store the speakers away from anything that could catch fire. Do not try to repair them or place them in household rubbish or standard recycling. Keep the speakers until Cambridge Audio provides further instructions. Do not return them to a retailer. To start the process for a refund, register for the recall using the Yoyo (M) Assessment Form at: https://www.cambridgeaudio.com/row/en/product-safety/yoyo-m-nz",
+      "recallDate": "2026-11-30",
+      "affectedUnits": "",
+      "description": "Product identifiers: Cambridge Audio Yoyo (M) portable Bluetooth speaker All three colourways are affected: Light Grey (reference C10930, EAN 5055300413055, UPC 813371022959), Dark Grey (C10931, EAN 5055300413062, UPC 813371022966) Blue (C10965, EAN 5055300413406, UPC 813371024922). Sold as a boxed pair. The serial number is printed on the underside of each speaker and begins FD C10930, FD C10931 or FD C10965. No batch number is used for this product - all Yoyo (M) units are affected by this recall. Sold between 1 April 2016 and 31 December 2023 . The former New Zealand distributor has ceased trading and the sales records are not available. Cambridge Audio has confirmed that the Yoyo (M) was sold at: AV World: Auckland Relics: Dunedin Cambridge Audio has identified that the Yoyo (M) may have been sold at: Rapallo AV: Auckland Manawatu Sound Hub: Palmerston North Custom Digital: Wānaka The Real Music Co: Wellington Corys Electrical: Locations throughout New Zealand JA Russell: Locations throughout New Zealand Sound & Picture Specialists: Hamilton Supplier: Audio Partnership Plc trading as Cambridge Audio Category: Appliances and electronics, Electric or gas products, Home and lifestyle products Hazard: Audio Partnership Plc trading as Cambridge Audio is recalling the Cambridge Audio Yoyo (M) portable Bluetooth speaker. The lithium-ion battery inside the speaker can overheat and go into thermal runaway. If it goes into thermal runaway the product can catch fire, emit smoke and eject hot battery material including while it is charging. This creates a risk of fire, of burns and other serious injury to persons, and of damage to property. Identifiers: serial number, batch number, UPC 813371022959, UPC 813371022966, UPC 813371024922, 5055300413055, 813371022959, 5055300413062, 813371022966, 5055300413406, 813371024922 Stop using the speakers immediately. Disconnect them from the power supply and do not charge them. Store the speakers away from anything that could catch fire. Do not try to repair them or place them in household rubbish or standard recycling. Keep the speakers until Cambridge Audio provides further instructions. Do not return them to a retailer. To start the process for a refund, register for the recall using the Yoyo (M) Assessment Form at: https://www.cambridgeaudio.com/row/en/product-safety/yoyo-m-nz",
+      "slug": "cambridge-audio-yoyo-m-portable-bluetooth-speaker-sold-at-various-retailers-nz-product-safety-cambridge-audio-yoyo-m-portable-bluetooth-speaker-sold-at-various-retailers",
+      "classification": "Product Safety New Zealand recall",
+      "reason": "Audio Partnership Plc trading as Cambridge Audio is recalling the Cambridge Audio Yoyo (M) portable Bluetooth speaker. The lithium-ion battery inside the speaker can overheat and go into thermal runaway. If it goes into thermal runaway the product can catch fire, emit smoke and eject hot battery material including while it is charging. This creates a risk of fire, of burns and other serious injury to persons, and of damage to property.",
+      "distributionPattern": "Cambridge Audio Yoyo (M) portable Bluetooth speaker All three colourways are affected: Light Grey (reference C10930, EAN 5055300413055, UPC 813371022959), Dark Grey (C10931, EAN 5055300413062, UPC 813371022966) Blue (C10965, EAN 5055300413406, UPC 813371024922). Sold as a boxed pair. The serial number is printed on the underside of each speaker and begins FD C10930, FD C10931 or FD C10965. No batch number is used for this product - all Yoyo (M) units are affected by this recall. Sold between 1 April 2016 and 31 December 2023 . The former New Zealand distributor has ceased trading and the sales records are not available. Cambridge Audio has confirmed that the Yoyo (M) was sold at: AV World: Auckland Relics: Dunedin Cambridge Audio has identified that the Yoyo (M) may have been sold at: Rapallo AV: Auckland Manawatu Sound Hub: Palmerston North Custom Digital: Wānaka The Real Music Co: Wellington Corys Electrical: Locations throughout New Zealand JA Russell: Locations throughout New Zealand Sound & Picture Specialists: Hamilton",
+      "productQuantity": "",
+      "recallNumber": "cambridge-audio-yoyo-m-portable-bluetooth-speaker-sold-at-various-retailers",
+      "status": "",
+      "images": [
+        {
+          "url": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-1.png",
+          "thumbnailUrl": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-1__ScaleMaxHeightWzQ2MF0.png",
+          "alt": "Cambridge Audio Yoyo portable Bluetooth speaker sold at various retailers 1"
+        },
+        {
+          "url": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-1__ScaleMaxHeightWzQ3MV0.png",
+          "thumbnailUrl": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-1__ScaleMaxHeightWzQ3MV0.png",
+          "alt": "Cambridge Audio Yoyo portable Bluetooth speaker sold at various retailers 1"
+        },
+        {
+          "url": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-1__ScaleMaxHeightWzIxNV0.png",
+          "thumbnailUrl": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-1__ScaleMaxHeightWzIxNV0.png",
+          "alt": "Cambridge Audio Yoyo portable Bluetooth speaker sold at various retailers 1"
+        },
+        {
+          "url": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-2__ScaleMaxHeightWzQ3MV0.png",
+          "thumbnailUrl": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-2__ScaleMaxHeightWzQ3MV0.png",
+          "alt": "Cambridge Audio Yoyo portable Bluetooth speaker sold at various retailers 2"
+        },
+        {
+          "url": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-2__ScaleMaxHeightWzIxNV0.png",
+          "thumbnailUrl": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-2__ScaleMaxHeightWzIxNV0.png",
+          "alt": "Cambridge Audio Yoyo portable Bluetooth speaker sold at various retailers 2"
+        },
+        {
+          "url": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-3__ScaleMaxHeightWzQ3MV0.png",
+          "thumbnailUrl": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-3__ScaleMaxHeightWzQ3MV0.png",
+          "alt": "Cambridge Audio Yoyo portable Bluetooth speaker sold at various retailers 3"
+        },
+        {
+          "url": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-3__ScaleMaxHeightWzIxNV0.png",
+          "thumbnailUrl": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-3__ScaleMaxHeightWzIxNV0.png",
+          "alt": "Cambridge Audio Yoyo portable Bluetooth speaker sold at various retailers 3"
+        },
+        {
+          "url": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-4__ScaleMaxHeightWzQ3MV0.png",
+          "thumbnailUrl": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-4__ScaleMaxHeightWzQ3MV0.png",
+          "alt": "Cambridge Audio Yoyo portable Bluetooth speaker sold at various retailers 4"
+        },
+        {
+          "url": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-4__ScaleMaxHeightWzIxNV0.png",
+          "thumbnailUrl": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-4__ScaleMaxHeightWzIxNV0.png",
+          "alt": "Cambridge Audio Yoyo portable Bluetooth speaker sold at various retailers 4"
+        },
+        {
+          "url": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-1__FitWzkyLDcyXQ.png",
+          "thumbnailUrl": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-1__FitWzkyLDcyXQ.png",
+          "alt": "Cambridge Audio Yoyo (M) portable Bluetooth speaker sold at various retailers recall product image"
+        },
+        {
+          "url": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-2__FitWzkyLDcyXQ.png",
+          "thumbnailUrl": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-2__FitWzkyLDcyXQ.png",
+          "alt": "Cambridge Audio Yoyo (M) portable Bluetooth speaker sold at various retailers recall product image"
+        },
+        {
+          "url": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-3__FitWzkyLDcyXQ.png",
+          "thumbnailUrl": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-3__FitWzkyLDcyXQ.png",
+          "alt": "Cambridge Audio Yoyo (M) portable Bluetooth speaker sold at various retailers recall product image"
+        },
+        {
+          "url": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-4__FitWzkyLDcyXQ.png",
+          "thumbnailUrl": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-4__FitWzkyLDcyXQ.png",
+          "alt": "Cambridge Audio Yoyo (M) portable Bluetooth speaker sold at various retailers recall product image"
+        },
+        {
+          "url": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-1__ScaleMaxHeightWzQ2MF0.png",
+          "thumbnailUrl": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-1__ScaleMaxHeightWzQ2MF0.png",
+          "alt": "Cambridge Audio Yoyo portable Bluetooth speaker sold at various retailers 1"
+        }
+      ],
+      "primaryImageUrl": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-1.png",
+      "primaryImageThumbnailUrl": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-1__ScaleMaxHeightWzQ2MF0.png",
+      "primaryImageAlt": "Cambridge Audio Yoyo portable Bluetooth speaker sold at various retailers 1",
+      "raw": {
+        "id": "cambridge-audio-yoyo-m-portable-bluetooth-speaker-sold-at-various-retailers",
+        "path": "/recalls/cambridge-audio-yoyo-m-portable-bluetooth-speaker-sold-at-various-retailers",
+        "sourceUrl": "https://www.productsafety.govt.nz/recalls/cambridge-audio-yoyo-m-portable-bluetooth-speaker-sold-at-various-retailers",
+        "title": "Cambridge Audio Yoyo (M) portable Bluetooth speaker sold at various retailers",
+        "publishedDate": "2026-11-30T00:00:00+13:00",
+        "categories": [
+          "Appliances and electronics",
+          "Electric or gas products",
+          "Home and lifestyle products"
+        ],
+        "listImage": {
+          "url": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-1__ScaleMaxHeightWzQ2MF0.png",
+          "thumbnailUrl": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-1__ScaleMaxHeightWzQ2MF0.png",
+          "alt": "Cambridge Audio Yoyo portable Bluetooth speaker sold at various retailers 1"
+        },
+        "detail": {
+          "title": "Cambridge Audio Yoyo (M) portable Bluetooth speaker sold at various retailers",
+          "publishedDate": "2026-11-30T00:00:00+13:00",
+          "metaDescription": "Audio Partnership Plc trading as Cambridge Audio is recalling the Cambridge Audio Yoyo (M) portable Bluetooth speaker. The lithium-ion battery inside the speaker can overheat and go into thermal runaway. If it goes into thermal runaway the product can catch fire, emit smoke and eject hot battery material including while it is charging. This creates a risk of fire, of burns and other serious injury to persons, and of damage to property. Stop using the speakers immediately. Disconnect them from the power supply and do not charge them. Store the speakers away from anything that could catch fire. Do not try to repair them or place them in household rubbish or standard recycling. Keep the speakers until Cambridge Audio provides further instructions. Do not return them to a retailer. To start the process for a refund, register for the recall using the Yoyo (M) Assessment Form at: https://www.cambridgeaudio.com/row/en/product-safety/yoyo-m-nz",
+          "canonicalUrl": "https://www.productsafety.govt.nz/recalls/cambridge-audio-yoyo-m-portable-bluetooth-speaker-sold-at-various-retailers",
+          "productIdentifiers": "Cambridge Audio Yoyo (M) portable Bluetooth speaker All three colourways are affected: Light Grey (reference C10930, EAN 5055300413055, UPC 813371022959), Dark Grey (C10931, EAN 5055300413062, UPC 813371022966) Blue (C10965, EAN 5055300413406, UPC 813371024922). Sold as a boxed pair. The serial number is printed on the underside of each speaker and begins FD C10930, FD C10931 or FD C10965. No batch number is used for this product - all Yoyo (M) units are affected by this recall. Sold between 1 April 2016 and 31 December 2023 . The former New Zealand distributor has ceased trading and the sales records are not available. Cambridge Audio has confirmed that the Yoyo (M) was sold at: AV World: Auckland Relics: Dunedin Cambridge Audio has identified that the Yoyo (M) may have been sold at: Rapallo AV: Auckland Manawatu Sound Hub: Palmerston North Custom Digital: Wānaka The Real Music Co: Wellington Corys Electrical: Locations throughout New Zealand JA Russell: Locations throughout New Zealand Sound & Picture Specialists: Hamilton",
+          "supplierName": "Audio Partnership Plc trading as Cambridge Audio",
+          "supplierContact": "Audio Partnership Plc trading as Cambridge Audio +44 20 7940 2200 support@cambridgeaudio.com",
+          "responsibleAgency": "MBIE",
+          "hazard": "Audio Partnership Plc trading as Cambridge Audio is recalling the Cambridge Audio Yoyo (M) portable Bluetooth speaker. The lithium-ion battery inside the speaker can overheat and go into thermal runaway. If it goes into thermal runaway the product can catch fire, emit smoke and eject hot battery material including while it is charging. This creates a risk of fire, of burns and other serious injury to persons, and of damage to property.",
+          "action": "Stop using the speakers immediately. Disconnect them from the power supply and do not charge them. Store the speakers away from anything that could catch fire. Do not try to repair them or place them in household rubbish or standard recycling. Keep the speakers until Cambridge Audio provides further instructions. Do not return them to a retailer. To start the process for a refund, register for the recall using the Yoyo (M) Assessment Form at: https://www.cambridgeaudio.com/row/en/product-safety/yoyo-m-nz",
+          "images": [
+            {
+              "url": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-1.png",
+              "alt": "Cambridge Audio Yoyo portable Bluetooth speaker sold at various retailers 1"
+            },
+            {
+              "url": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-1__ScaleMaxHeightWzQ3MV0.png",
+              "thumbnailUrl": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-1__ScaleMaxHeightWzQ3MV0.png",
+              "alt": "Cambridge Audio Yoyo portable Bluetooth speaker sold at various retailers 1"
+            },
+            {
+              "url": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-1__ScaleMaxHeightWzIxNV0.png",
+              "thumbnailUrl": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-1__ScaleMaxHeightWzIxNV0.png",
+              "alt": "Cambridge Audio Yoyo portable Bluetooth speaker sold at various retailers 1"
+            },
+            {
+              "url": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-2__ScaleMaxHeightWzQ3MV0.png",
+              "thumbnailUrl": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-2__ScaleMaxHeightWzQ3MV0.png",
+              "alt": "Cambridge Audio Yoyo portable Bluetooth speaker sold at various retailers 2"
+            },
+            {
+              "url": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-2__ScaleMaxHeightWzIxNV0.png",
+              "thumbnailUrl": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-2__ScaleMaxHeightWzIxNV0.png",
+              "alt": "Cambridge Audio Yoyo portable Bluetooth speaker sold at various retailers 2"
+            },
+            {
+              "url": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-3__ScaleMaxHeightWzQ3MV0.png",
+              "thumbnailUrl": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-3__ScaleMaxHeightWzQ3MV0.png",
+              "alt": "Cambridge Audio Yoyo portable Bluetooth speaker sold at various retailers 3"
+            },
+            {
+              "url": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-3__ScaleMaxHeightWzIxNV0.png",
+              "thumbnailUrl": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-3__ScaleMaxHeightWzIxNV0.png",
+              "alt": "Cambridge Audio Yoyo portable Bluetooth speaker sold at various retailers 3"
+            },
+            {
+              "url": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-4__ScaleMaxHeightWzQ3MV0.png",
+              "thumbnailUrl": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-4__ScaleMaxHeightWzQ3MV0.png",
+              "alt": "Cambridge Audio Yoyo portable Bluetooth speaker sold at various retailers 4"
+            },
+            {
+              "url": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-4__ScaleMaxHeightWzIxNV0.png",
+              "thumbnailUrl": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-4__ScaleMaxHeightWzIxNV0.png",
+              "alt": "Cambridge Audio Yoyo portable Bluetooth speaker sold at various retailers 4"
+            },
+            {
+              "url": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-1__FitWzkyLDcyXQ.png",
+              "thumbnailUrl": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-1__FitWzkyLDcyXQ.png"
+            },
+            {
+              "url": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-2__FitWzkyLDcyXQ.png",
+              "thumbnailUrl": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-2__FitWzkyLDcyXQ.png"
+            },
+            {
+              "url": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-3__FitWzkyLDcyXQ.png",
+              "thumbnailUrl": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-3__FitWzkyLDcyXQ.png"
+            },
+            {
+              "url": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-4__FitWzkyLDcyXQ.png",
+              "thumbnailUrl": "https://www.productsafety.govt.nz/assets/uploads/Cambridge-Audio-Yoyo-portable-Bluetooth-speaker-sold-at-various-retailers-4__FitWzkyLDcyXQ.png"
+            }
+          ]
+        }
+      },
+      "siteSlug": "cambridge-audio-yoyo-m-portable-bluetooth-speaker-various-retailers-nz-product-safety-cambridge-audio-yoyo-m-portable-bluetooth-speaker-sold-at-various-retailers"
     }
   ]
 }
