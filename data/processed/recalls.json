@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-30T10:07:49.393Z",
+  "generatedAt": "2026-11-30T18:46:52.616Z",
   "source": "MULTI",
-  "count": 4669,
+  "count": 4675,
   "countsBySource": {
-    "CA_RECALLS": 848,
+    "CA_RECALLS": 854,
     "EU_SAFETY_GATE": 485,
     "FR_RAPPELCONSO": 1506,
     "UK_FSA": 148,
@@ -320922,14 +320922,15 @@
         "Nelson Life",
         "Joel’s Wholesale (Express Health Supply)",
         "Canavax",
-        "Defender Canada"
+        "Defender Canada",
+        "Redruby Trade LLC"
       ],
       "category": "Chemicals",
       "hazard": "Consumer products - Labelling and packaging",
       "remedy": "Immediately stop using the recalled product, dispose of it according to municipal hazardous waste guidelines and contact the seller for further instructions. Do not return the product to the seller.",
       "recallDate": "2026-11-24",
-      "affectedUnits": "5 affected product table entries",
-      "description": "Published by: Consumer product safety Category: Chemicals Product: Klean Strip Denatured Alcohol Fuel Summary product: Klean Strip Denatured Alcohol Fuel Issue: Labelling and packaging Summary issue: Consumer products - Labelling and packaging Affected products table entries: 5 Consumers should immediately stop using the recalled product, dispose of it according to municipal hazardous waste guidelines and contact the seller for further instructions. Do not return the product to the seller. Consumers should look at their order history to determine which seller they purchased their product from and follow the instructions below. Nelson Life seller on Amazon.ca Consumers who have purchased the product from Nelson Life on Amazon.ca can contact Nelson Life for a refund through Amazon.ca's Buyer-Seller Messaging Service (Your Order -&gt; Contact seller). Consumers who purchased between August 2026 and October 2026 have already been contacted directly and refunded. Joel’s Wholesale seller on Amazon.ca For more information, consumers can contact Joel’s Wholesale (also sold on Amazon.ca under the seller's name, Express Health Supply) by telephone at 718-233-2876, 9 a.m. to 5 p.m. ET, Monday to Thursday, or by email at Info@joelswholesale.com. Canavax seller on Amazon.ca The product has been removed from sale online from Amazon.ca. Health Canada has contacted the foreign selling company who has been unresponsive to requests to voluntary recall, therefore Health Canada is advising consumers to immediately stop using the affected product. Defender Canada on Defender.ca Consumers who have purchased the product from Defender Canada can contact Defender Canada to confirm disposal instructions and refund process. Documentation of the disposal will be required for the refund of the product. For more information, consumers can contact Defender Canada by email at CS@defender.ca or through the company’s website at https://defender.ca/en_ca/contact/. Please note that the Canada Consumer Product Safety Act prohibits recalled products from being redistributed, sold or even given away in Canada. Health Canada would like to remind consumers to report any health or safety incidents related to the use of this product or any other consumer product or cosmetic by filling out the Consumer Product Incident Report Form. This recall is also posted on the OECD Global Portal on Product Recalls website. You can visit this site for more information on other international consumer product recalls.",
+      "affectedUnits": "6 affected product table entries",
+      "description": "Published by: Consumer product safety Category: Chemicals Product: Klean Strip Denatured Alcohol Fuel Summary product: Klean Strip Denatured Alcohol Fuel Issue: Labelling and packaging Summary issue: Consumer products - Labelling and packaging Affected products table entries: 6 Consumers should immediately stop using the recalled product, dispose of it according to municipal hazardous waste guidelines and contact the seller for further instructions. Do not return the product to the seller. Consumers should look at their order history to determine which seller they purchased their product from and follow the instructions below. Nelson Life seller on Amazon.ca Consumers who have purchased the product from Nelson Life on Amazon.ca can contact Nelson Life for a refund through Amazon.ca's Buyer-Seller Messaging Service (Your Order -&gt; Contact seller). Consumers who purchased between August 2026 and October 2026 have already been contacted directly and refunded. Joel’s Wholesale seller on Amazon.ca For more information, consumers can contact Joel’s Wholesale (also sold on Amazon.ca under the seller's name, Express Health Supply) by telephone at 718-233-2876, 9 a.m. to 5 p.m. ET, Monday to Thursday, or by email at Info@joelswholesale.com. Canavax seller on Amazon.ca The product has been removed from sale online from Amazon.ca. Health Canada has contacted the foreign selling company who has been unresponsive to requests to voluntary recall, therefore Health Canada is advising consumers to immediately stop using the affected product. Defender Canada on Defender.ca Consumers who have purchased the product from Defender Canada can contact Defender Canada to confirm disposal instructions and refund process. Documentation of the disposal will be required for the refund of the product. For more information, consumers can contact Defender Canada by email at CS@defender.ca or through the company’s website at https://defender.ca/en_ca/contact/. Please note that the Canada Consumer Product Safety Act prohibits recalled products from being redistributed, sold or even given away in Canada. Health Canada would like to remind consumers to report any health or safety incidents related to the use of this product or any other consumer product or cosmetic by filling out the Consumer Product Incident Report Form. This recall is also posted on the OECD Global Portal on Product Recalls website. You can visit this site for more information on other international consumer product recalls.",
       "slug": "klean-strip-denatured-alcohol-fuel-recalled-due-to-improper-labelling-ca-recalls-82874",
       "classification": "",
       "reason": "Consumer products - Labelling and packaging",
@@ -321029,6 +321030,16 @@
                 "column2": "Defender.ca",
                 "column3": "946mL",
                 "column4": "n/a",
+                "column5": "See seller instructions below"
+              }
+            },
+            {
+              "product": "Redruby Trade LLC",
+              "fields": {
+                "column1": "Redruby Trade LLC",
+                "column2": "Amazon.ca",
+                "column3": "946mL",
+                "column4": "B002MBX2QE",
                 "column5": "See seller instructions below"
               }
             }
@@ -341756,7 +341767,7 @@
       "category": "SUV",
       "hazard": "Vehicle - Suspension",
       "remedy": "Please see corrective actions section below",
-      "recallDate": "2026-09-29",
+      "recallDate": "2026-11-27",
       "affectedUnits": "",
       "description": "Published by: TC Category: SUV Product: SUV recalled by TOYOTA Summary product: SUV recalled by TOYOTA Issue: Suspension Summary issue: Vehicle - Suspension",
       "slug": "transport-canada-recall-2026440-toyota-ca-recalls-82707",
@@ -341776,13 +341787,13 @@
         "What you should do": "",
         "Category": "SUV",
         "Recall class": "",
-        "Last updated": "2026-09-29",
+        "Last updated": "2026-11-27",
         "Archived": "0",
         "Detail": {
           "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2026440-toyota",
           "recallType": "Vehicle recall",
           "title": "Transport Canada Recall - 2026440 - TOYOTA",
-          "lastUpdated": "2026-09-29",
+          "lastUpdated": "2026-11-27",
           "brandNames": [
             "LEXUS"
           ],
@@ -550064,7 +550075,7 @@
         "What you should do": "",
         "Category": "Light Truck & Van",
         "Recall class": "",
-        "Last updated": "2026-11-23",
+        "Last updated": "2026-11-26",
         "Archived": "0",
         "Detail": {
           "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2026537-ford",
@@ -612650,6 +612661,342 @@
         }
       },
       "siteSlug": "cambridge-audio-yoyo-m-portable-bluetooth-speaker-various-retailers-nz-product-safety-cambridge-audio-yoyo-m-portable-bluetooth-speaker-sold-at-various-retailers"
+    },
+    {
+      "id": "ca-recalls-83028",
+      "source": "CA_RECALLS",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2026559-arboc-specialty-vehicles",
+      "title": "Transport Canada Recall - 2026559 - ARBOC SPECIALTY VEHICLES",
+      "brandNames": [
+        "ARBOC",
+        "ARBOC SPECIALTY VEHICLES"
+      ],
+      "productNames": [
+        "Bus recalled by ARBOC SPECIALTY VEHICLES"
+      ],
+      "category": "Bus",
+      "hazard": "Vehicle - Seats And Restraints",
+      "remedy": "Please see corrective actions section below",
+      "recallDate": "2026-11-27",
+      "affectedUnits": "",
+      "description": "Published by: TC Category: Bus Product: Bus recalled by ARBOC SPECIALTY VEHICLES Summary product: Bus recalled by ARBOC SPECIALTY VEHICLES Issue: Seats And Restraints Summary issue: Vehicle - Seats And Restraints",
+      "slug": "transport-canada-recall-2026559-arboc-specialty-vehicles-ca-recalls-83028",
+      "classification": "",
+      "reason": "Vehicle - Seats And Restraints",
+      "distributionPattern": "",
+      "productQuantity": "",
+      "recallNumber": "83028",
+      "status": "Active",
+      "raw": {
+        "NID": "83028",
+        "Title": "Transport Canada Recall - 2026559 - ARBOC SPECIALTY VEHICLES",
+        "URL": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2026559-arboc-specialty-vehicles",
+        "Organization": "TC",
+        "Product": "Bus recalled by ARBOC SPECIALTY VEHICLES",
+        "Issue": "Seats And Restraints",
+        "What you should do": "",
+        "Category": "Bus",
+        "Recall class": "",
+        "Last updated": "2026-11-27",
+        "Archived": "0",
+        "Detail": {
+          "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2026559-arboc-specialty-vehicles",
+          "recallType": "Vehicle recall",
+          "title": "Transport Canada Recall - 2026559 - ARBOC SPECIALTY VEHICLES",
+          "lastUpdated": "2026-11-27",
+          "brandNames": [
+            "ARBOC"
+          ],
+          "summary": {
+            "product": "Bus recalled by ARBOC SPECIALTY VEHICLES",
+            "issue": "Vehicle - Seats And Restraints",
+            "action": "Please see corrective actions section below"
+          },
+          "affectedProducts": [],
+          "images": []
+        }
+      },
+      "siteSlug": "transport-canada-recall-2026559-arboc-specialty-vehicles-ca-recalls-83028"
+    },
+    {
+      "id": "ca-recalls-83027",
+      "source": "CA_RECALLS",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2026556-toyota",
+      "title": "Transport Canada Recall - 2026556 - TOYOTA",
+      "brandNames": [
+        "LEXUS",
+        "TOYOTA"
+      ],
+      "productNames": [
+        "Car recalled by TOYOTA"
+      ],
+      "category": "SUV - Light Truck & Van - Car",
+      "hazard": "Vehicle - Airbag",
+      "remedy": "Please see corrective actions section below",
+      "recallDate": "2026-11-27",
+      "affectedUnits": "",
+      "description": "Published by: TC Category: SUV - Light Truck & Van - Car Product: Car recalled by TOYOTA Summary product: Car recalled by TOYOTA Issue: Airbag Summary issue: Vehicle - Airbag",
+      "slug": "transport-canada-recall-2026556-toyota-ca-recalls-83027",
+      "classification": "",
+      "reason": "Vehicle - Airbag",
+      "distributionPattern": "",
+      "productQuantity": "",
+      "recallNumber": "83027",
+      "status": "Active",
+      "raw": {
+        "NID": "83027",
+        "Title": "Transport Canada Recall - 2026556 - TOYOTA",
+        "URL": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2026556-toyota",
+        "Organization": "TC",
+        "Product": "Car recalled by TOYOTA",
+        "Issue": "Airbag",
+        "What you should do": "",
+        "Category": "SUV - Light Truck & Van - Car",
+        "Recall class": "",
+        "Last updated": "2026-11-27",
+        "Archived": "0",
+        "Detail": {
+          "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2026556-toyota",
+          "recallType": "Vehicle recall",
+          "title": "Transport Canada Recall - 2026556 - TOYOTA",
+          "lastUpdated": "2026-11-27",
+          "brandNames": [
+            "LEXUS",
+            "TOYOTA"
+          ],
+          "summary": {
+            "product": "Car recalled by TOYOTA",
+            "issue": "Vehicle - Airbag",
+            "action": "Please see corrective actions section below"
+          },
+          "affectedProducts": [],
+          "images": []
+        }
+      },
+      "siteSlug": "transport-canada-recall-2026556-toyota-ca-recalls-83027"
+    },
+    {
+      "id": "ca-recalls-83026",
+      "source": "CA_RECALLS",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2026558-toyota",
+      "title": "Transport Canada Recall - 2026558 - TOYOTA",
+      "brandNames": [
+        "TOYOTA"
+      ],
+      "productNames": [
+        "Light Truck & Van recalled by TOYOTA"
+      ],
+      "category": "Light Truck & Van",
+      "hazard": "Vehicle - Engine",
+      "remedy": "Please see corrective actions section below",
+      "recallDate": "2026-11-26",
+      "affectedUnits": "",
+      "description": "Published by: TC Category: Light Truck & Van Product: Light Truck & Van recalled by TOYOTA Summary product: Light Truck & Van recalled by TOYOTA Issue: Engine Summary issue: Vehicle - Engine",
+      "slug": "transport-canada-recall-2026558-toyota-ca-recalls-83026",
+      "classification": "",
+      "reason": "Vehicle - Engine",
+      "distributionPattern": "",
+      "productQuantity": "",
+      "recallNumber": "83026",
+      "status": "Active",
+      "raw": {
+        "NID": "83026",
+        "Title": "Transport Canada Recall - 2026558 - TOYOTA",
+        "URL": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2026558-toyota",
+        "Organization": "TC",
+        "Product": "Light Truck & Van recalled by TOYOTA",
+        "Issue": "Engine",
+        "What you should do": "",
+        "Category": "Light Truck & Van",
+        "Recall class": "",
+        "Last updated": "2026-11-26",
+        "Archived": "0",
+        "Detail": {
+          "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2026558-toyota",
+          "recallType": "Vehicle recall",
+          "title": "Transport Canada Recall - 2026558 - TOYOTA",
+          "lastUpdated": "2026-11-26",
+          "brandNames": [
+            "TOYOTA"
+          ],
+          "summary": {
+            "product": "Light Truck & Van recalled by TOYOTA",
+            "issue": "Vehicle - Engine",
+            "action": "Please see corrective actions section below"
+          },
+          "affectedProducts": [],
+          "images": []
+        }
+      },
+      "siteSlug": "transport-canada-recall-2026558-toyota-ca-recalls-83026"
+    },
+    {
+      "id": "ca-recalls-83025",
+      "source": "CA_RECALLS",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2026555-altec-industries",
+      "title": "Transport Canada Recall - 2026555 - ALTEC INDUSTRIES",
+      "brandNames": [
+        "ALTEC",
+        "ALTEC INDUSTRIES"
+      ],
+      "productNames": [
+        "Equipment recalled by ALTEC INDUSTRIES"
+      ],
+      "category": "Equipment",
+      "hazard": "Vehicle - Structure",
+      "remedy": "Please see corrective actions section below",
+      "recallDate": "2026-11-26",
+      "affectedUnits": "",
+      "description": "Published by: TC Category: Equipment Product: Equipment recalled by ALTEC INDUSTRIES Summary product: Equipment recalled by ALTEC INDUSTRIES Issue: Structure Summary issue: Vehicle - Structure",
+      "slug": "transport-canada-recall-2026555-altec-industries-ca-recalls-83025",
+      "classification": "",
+      "reason": "Vehicle - Structure",
+      "distributionPattern": "",
+      "productQuantity": "",
+      "recallNumber": "83025",
+      "status": "Active",
+      "raw": {
+        "NID": "83025",
+        "Title": "Transport Canada Recall - 2026555 - ALTEC INDUSTRIES",
+        "URL": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2026555-altec-industries",
+        "Organization": "TC",
+        "Product": "Equipment recalled by ALTEC INDUSTRIES",
+        "Issue": "Structure",
+        "What you should do": "",
+        "Category": "Equipment",
+        "Recall class": "",
+        "Last updated": "2026-11-26",
+        "Archived": "0",
+        "Detail": {
+          "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2026555-altec-industries",
+          "recallType": "Vehicle recall",
+          "title": "Transport Canada Recall - 2026555 - ALTEC INDUSTRIES",
+          "lastUpdated": "2026-11-26",
+          "brandNames": [
+            "ALTEC"
+          ],
+          "summary": {
+            "product": "Equipment recalled by ALTEC INDUSTRIES",
+            "issue": "Vehicle - Structure",
+            "action": "Please see corrective actions section below"
+          },
+          "affectedProducts": [],
+          "images": []
+        }
+      },
+      "siteSlug": "transport-canada-recall-2026555-altec-industries-ca-recalls-83025"
+    },
+    {
+      "id": "ca-recalls-83024",
+      "source": "CA_RECALLS",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2026552-hyundai",
+      "title": "Transport Canada Recall - 2026552 - HYUNDAI",
+      "brandNames": [
+        "HYUNDAI"
+      ],
+      "productNames": [
+        "SUV recalled by HYUNDAI"
+      ],
+      "category": "SUV",
+      "hazard": "Vehicle - Accessories",
+      "remedy": "Please see corrective actions section below",
+      "recallDate": "2026-11-26",
+      "affectedUnits": "",
+      "description": "Published by: TC Category: SUV Product: SUV recalled by HYUNDAI Summary product: SUV recalled by HYUNDAI Issue: Accessories Summary issue: Vehicle - Accessories",
+      "slug": "transport-canada-recall-2026552-hyundai-ca-recalls-83024",
+      "classification": "",
+      "reason": "Vehicle - Accessories",
+      "distributionPattern": "",
+      "productQuantity": "",
+      "recallNumber": "83024",
+      "status": "Active",
+      "raw": {
+        "NID": "83024",
+        "Title": "Transport Canada Recall - 2026552 - HYUNDAI",
+        "URL": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2026552-hyundai",
+        "Organization": "TC",
+        "Product": "SUV recalled by HYUNDAI",
+        "Issue": "Accessories",
+        "What you should do": "",
+        "Category": "SUV",
+        "Recall class": "",
+        "Last updated": "2026-11-26",
+        "Archived": "0",
+        "Detail": {
+          "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2026552-hyundai",
+          "recallType": "Vehicle recall",
+          "title": "Transport Canada Recall - 2026552 - HYUNDAI",
+          "lastUpdated": "2026-11-26",
+          "brandNames": [
+            "HYUNDAI"
+          ],
+          "summary": {
+            "product": "SUV recalled by HYUNDAI",
+            "issue": "Vehicle - Accessories",
+            "action": "Please see corrective actions section below"
+          },
+          "affectedProducts": [],
+          "images": []
+        }
+      },
+      "siteSlug": "transport-canada-recall-2026552-hyundai-ca-recalls-83024"
+    },
+    {
+      "id": "ca-recalls-75648",
+      "source": "CA_RECALLS",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2024304-toyota",
+      "title": "Transport Canada Recall - 2024304 - TOYOTA",
+      "brandNames": [
+        "TOYOTA",
+        "LEXUS"
+      ],
+      "productNames": [
+        "Light Truck & Van recalled by TOYOTA"
+      ],
+      "category": "Light Truck & Van - SUV",
+      "hazard": "Vehicle - Engine",
+      "remedy": "Please see corrective actions section below",
+      "recallDate": "2026-11-26",
+      "affectedUnits": "",
+      "description": "Published by: TC Category: Light Truck & Van - SUV Product: Light Truck & Van recalled by TOYOTA Summary product: Light Truck & Van recalled by TOYOTA Issue: Engine Summary issue: Vehicle - Engine",
+      "slug": "transport-canada-recall-2024304-toyota-ca-recalls-75648",
+      "classification": "",
+      "reason": "Vehicle - Engine",
+      "distributionPattern": "",
+      "productQuantity": "",
+      "recallNumber": "75648",
+      "status": "Active",
+      "raw": {
+        "NID": "75648",
+        "Title": "Transport Canada Recall - 2024304 - TOYOTA",
+        "URL": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2024304-toyota",
+        "Organization": "TC",
+        "Product": "Light Truck & Van recalled by TOYOTA",
+        "Issue": "Engine",
+        "What you should do": "",
+        "Category": "Light Truck & Van - SUV",
+        "Recall class": "",
+        "Last updated": "2026-11-26",
+        "Archived": "0",
+        "Detail": {
+          "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2024304-toyota",
+          "recallType": "Vehicle recall",
+          "title": "Transport Canada Recall - 2024304 - TOYOTA",
+          "lastUpdated": "2026-11-26",
+          "brandNames": [
+            "TOYOTA",
+            "LEXUS"
+          ],
+          "summary": {
+            "product": "Light Truck & Van recalled by TOYOTA",
+            "issue": "Vehicle - Engine",
+            "action": "Please see corrective actions section below"
+          },
+          "affectedProducts": [],
+          "images": []
+        }
+      },
+      "siteSlug": "transport-canada-recall-2024304-toyota-ca-recalls-75648"
     }
   ]
 }

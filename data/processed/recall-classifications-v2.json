@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-11-30T10:07:49.393Z",
+  "generatedAt": "2026-11-30T18:46:52.616Z",
   "provider": "mixed",
   "model": "gemini-2.5-flash-lite + gpt-6-luna",
   "promptVersion": "recall-classifier-v2",
   "taxonomyVersion": "recall-taxonomy-v2",
-  "totalRecords": 4669,
-  "success": 4669,
+  "totalRecords": 4675,
+  "success": 4675,
   "failed": 0,
   "sourceCounts": {
-    "CA_RECALLS": 848,
+    "CA_RECALLS": 854,
     "EU_SAFETY_GATE": 485,
     "FR_RAPPELCONSO": 1506,
     "UK_FSA": 148,
@@ -20,10 +20,10 @@
     "AU_PRODUCT_SAFETY": 195
   },
   "qualityFlagCounts": {
-    "needs-review": 95,
-    "medical-evidence-non-medical-domain": 5,
-    "unknown-hazard-type": 106,
     "baby-kids-evidence-food-family": 1,
+    "needs-review": 95,
+    "unknown-hazard-type": 106,
+    "medical-evidence-non-medical-domain": 5,
     "low-confidence": 2
   },
   "records": [
@@ -129162,23 +129162,23 @@
         "productType": "chemical-product",
         "hazardType": "labeling-error",
         "hazardTags": [
-          "improper-labelling",
-          "packaging"
+          "improper labelling",
+          "denatured alcohol fuel"
         ],
         "recallDomain": "chemical",
         "audience": [
           "general"
         ],
-        "confidence": 0.87,
+        "confidence": 0.94,
         "needsReview": false,
-        "reason": "The denatured alcohol fuel recall concerns improper labeling and packaging.",
+        "reason": "The notice identifies denatured alcohol fuel recalled for improper labelling.",
         "evidenceFields": [
           "title",
           "productNames",
           "brandNames",
+          "category",
           "hazard",
-          "remedy",
-          "rawSourceCategory"
+          "remedy"
         ],
         "taxonomyVersion": "recall-taxonomy-v2",
         "method": "llm",
@@ -137314,7 +137314,7 @@
       "recordId": "ca-recalls-82707",
       "source": "CA_RECALLS",
       "title": "Transport Canada Recall - 2026440 - TOYOTA",
-      "recallDate": "2026-09-29",
+      "recallDate": "2026-11-27",
       "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2026440-toyota",
       "success": true,
       "failed": false,
@@ -137324,21 +137324,22 @@
         "productType": "passenger-vehicle",
         "hazardType": "injury",
         "hazardTags": [
-          "suspension defect"
+          "suspension",
+          "vehicle"
         ],
         "recallDomain": "vehicle",
         "audience": [
           "vehicle-users"
         ],
-        "confidence": 0.8,
+        "confidence": 0.88,
         "needsReview": false,
-        "reason": "The Toyota SUV recall notice identifies a suspension issue.",
+        "reason": "The notice identifies a Toyota SUV recall involving the suspension.",
         "evidenceFields": [
           "title",
           "productNames",
           "brandNames",
-          "hazard",
-          "category"
+          "rawSourceCategory",
+          "hazard"
         ],
         "taxonomyVersion": "recall-taxonomy-v2",
         "method": "llm",
@@ -185195,6 +185196,228 @@
           "hazard",
           "remedy",
           "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "ca-recalls-83028",
+      "source": "CA_RECALLS",
+      "title": "Transport Canada Recall - 2026559 - ARBOC SPECIALTY VEHICLES",
+      "recallDate": "2026-11-27",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2026559-arboc-specialty-vehicles",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "vehicles-mobility",
+        "productType": "passenger-vehicle",
+        "hazardType": "injury",
+        "hazardTags": [
+          "seats and restraints",
+          "vehicle"
+        ],
+        "recallDomain": "vehicle",
+        "audience": [
+          "vehicle-users"
+        ],
+        "confidence": 0.88,
+        "needsReview": false,
+        "reason": "The notice identifies an ARBOC bus recall involving seats and restraints.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "brandNames",
+          "rawSourceCategory",
+          "hazard"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "ca-recalls-83027",
+      "source": "CA_RECALLS",
+      "title": "Transport Canada Recall - 2026556 - TOYOTA",
+      "recallDate": "2026-11-27",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2026556-toyota",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "vehicles-mobility",
+        "productType": "passenger-vehicle",
+        "hazardType": "injury",
+        "hazardTags": [
+          "airbag",
+          "vehicle"
+        ],
+        "recallDomain": "vehicle",
+        "audience": [
+          "vehicle-users"
+        ],
+        "confidence": 0.92,
+        "needsReview": false,
+        "reason": "The notice identifies a Toyota car recall involving the airbag system.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "brandNames",
+          "rawSourceCategory",
+          "hazard"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "ca-recalls-83026",
+      "source": "CA_RECALLS",
+      "title": "Transport Canada Recall - 2026558 - TOYOTA",
+      "recallDate": "2026-11-26",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2026558-toyota",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "vehicles-mobility",
+        "productType": "passenger-vehicle",
+        "hazardType": "injury",
+        "hazardTags": [
+          "engine",
+          "vehicle"
+        ],
+        "recallDomain": "vehicle",
+        "audience": [
+          "vehicle-users"
+        ],
+        "confidence": 0.88,
+        "needsReview": false,
+        "reason": "The notice identifies a Toyota light truck or van recall involving the engine.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "brandNames",
+          "rawSourceCategory",
+          "hazard"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "ca-recalls-83025",
+      "source": "CA_RECALLS",
+      "title": "Transport Canada Recall - 2026555 - ALTEC INDUSTRIES",
+      "recallDate": "2026-11-26",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2026555-altec-industries",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "vehicles-mobility",
+        "productType": "vehicles-other",
+        "hazardType": "injury",
+        "hazardTags": [
+          "structure",
+          "vehicle"
+        ],
+        "recallDomain": "vehicle",
+        "audience": [
+          "vehicle-users"
+        ],
+        "confidence": 0.78,
+        "needsReview": false,
+        "reason": "The Transport Canada notice identifies recalled Altec equipment and a vehicle structure issue.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "brandNames",
+          "rawSourceCategory",
+          "hazard"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "ca-recalls-83024",
+      "source": "CA_RECALLS",
+      "title": "Transport Canada Recall - 2026552 - HYUNDAI",
+      "recallDate": "2026-11-26",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2026552-hyundai",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "vehicles-mobility",
+        "productType": "passenger-vehicle",
+        "hazardType": "injury",
+        "hazardTags": [
+          "vehicle accessories",
+          "vehicle"
+        ],
+        "recallDomain": "vehicle",
+        "audience": [
+          "vehicle-users"
+        ],
+        "confidence": 0.87,
+        "needsReview": false,
+        "reason": "The notice identifies a Hyundai SUV recall involving vehicle accessories.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "brandNames",
+          "rawSourceCategory",
+          "hazard"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "ca-recalls-75648",
+      "source": "CA_RECALLS",
+      "title": "Transport Canada Recall - 2024304 - TOYOTA",
+      "recallDate": "2026-11-26",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2024304-toyota",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "vehicles-mobility",
+        "productType": "passenger-vehicle",
+        "hazardType": "injury",
+        "hazardTags": [
+          "engine",
+          "vehicle"
+        ],
+        "recallDomain": "vehicle",
+        "audience": [
+          "vehicle-users"
+        ],
+        "confidence": 0.88,
+        "needsReview": false,
+        "reason": "The notice identifies a Toyota light truck or van recall involving the engine.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "brandNames",
+          "rawSourceCategory",
+          "hazard"
         ],
         "taxonomyVersion": "recall-taxonomy-v2",
         "method": "llm",
