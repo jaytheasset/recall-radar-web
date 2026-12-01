@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-11-30T18:46:52.616Z",
+  "generatedAt": "2026-12-01T10:04:50.004Z",
   "provider": "mixed",
   "model": "gemini-2.5-flash-lite + gpt-6-luna",
   "promptVersion": "recall-classifier-v2",
   "taxonomyVersion": "recall-taxonomy-v2",
-  "totalRecords": 4675,
-  "success": 4675,
+  "totalRecords": 4722,
+  "success": 4722,
   "failed": 0,
   "sourceCounts": {
     "CA_RECALLS": 854,
     "EU_SAFETY_GATE": 485,
-    "FR_RAPPELCONSO": 1506,
+    "FR_RAPPELCONSO": 1525,
     "UK_FSA": 148,
     "FSANZ_FOOD_RECALLS": 129,
-    "NZ_PRODUCT_SAFETY": 155,
+    "NZ_PRODUCT_SAFETY": 157,
     "HK_CFS": 118,
-    "CPSC": 530,
-    "FDA": 555,
+    "CPSC": 537,
+    "FDA": 574,
     "AU_PRODUCT_SAFETY": 195
   },
   "qualityFlagCounts": {
-    "baby-kids-evidence-food-family": 1,
     "needs-review": 95,
-    "unknown-hazard-type": 106,
     "medical-evidence-non-medical-domain": 5,
+    "unknown-hazard-type": 106,
+    "baby-kids-evidence-food-family": 1,
     "low-confidence": 2
   },
   "records": [
@@ -83473,21 +83473,18 @@
       "recordId": "fr-rappelconso-2026-11-0001",
       "source": "FR_RAPPELCONSO",
       "title": "la cabane à jus - jus de pomme 1l",
-      "recallDate": "2026-11-02",
-      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/23980/interne",
+      "recallDate": "2026-12-01",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24224/interne",
       "success": true,
       "failed": false,
       "qualityFlags": [],
       "classification": {
-        "taxonomyVersion": "recall-taxonomy-v2",
-        "method": "llm",
-        "model": "gpt-6-luna",
-        "promptVersion": "recall-classifier-v2",
         "productFamily": "food-grocery",
         "productType": "beverage",
         "hazardType": "contamination-chemical",
         "hazardTags": [
-          "patulin"
+          "patulin",
+          "biological contaminant (source wording)"
         ],
         "recallDomain": "food",
         "audience": [
@@ -83495,13 +83492,20 @@
         ],
         "confidence": 0.95,
         "needsReview": false,
-        "reason": "Apple juice is recalled because patulin was detected.",
+        "reason": "The apple juice recall cites patulin presence as the reason for recall.",
         "evidenceFields": [
           "title",
           "productNames",
+          "description",
+          "rawSourceCategory",
           "hazard",
-          "rawSourceCategory"
-        ]
+          "remedy",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
       }
     },
     {
@@ -168044,21 +168048,23 @@
         "productType": "food-other",
         "hazardType": "contamination-pathogen",
         "hazardTags": [
-          "e-coli",
-          "salmonella"
+          "E. coli",
+          "Salmonella"
         ],
         "recallDomain": "food",
         "audience": [
           "general"
         ],
-        "confidence": 0.95,
+        "confidence": 0.94,
         "needsReview": false,
-        "reason": "Alfalfa sprouts may be contaminated with E. coli and Salmonella.",
+        "reason": "Hydroponically grown alfalfa sprouts are recalled for potential E. coli and Salmonella contamination.",
         "evidenceFields": [
           "title",
           "productNames",
+          "brandNames",
+          "rawSourceCategory",
           "hazard",
-          "rawSourceCategory"
+          "identifiers"
         ],
         "taxonomyVersion": "recall-taxonomy-v2",
         "method": "llm",
@@ -185418,6 +185424,1727 @@
           "brandNames",
           "rawSourceCategory",
           "hazard"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "cpsc-27104",
+      "source": "CPSC",
+      "title": "HOMEAL US Recalls Portable Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails",
+      "recallDate": "2026-11-25",
+      "sourceUrl": "https://cpsc.gov/Recalls/2027/HOMEAL-US-Recalls-Portable-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "furniture-household",
+        "productType": "bedding",
+        "hazardType": "entrapment",
+        "hazardTags": [
+          "asphyxiation"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "elderly"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "The adult portable bed rails violate the applicable standard because users can become entrapped when attached to a bed.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "description"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "cpsc-27103",
+      "source": "CPSC",
+      "title": "Justforjoyful Recalls Farm Animals Refrigerator Magnets Due to Risk of Serious Injury from Lead and Phthalate Exposure; Violate Federal Lead Content and Phthalates Bans",
+      "recallDate": "2026-11-25",
+      "sourceUrl": "https://cpsc.gov/Recalls/2027/Justforjoyful-Recalls-Farm-Animals-Refrigerator-Magnets-Due-to-Risk-of-Serious-Injury-from-Lead-and-Phthalate-Exposure-Violate-Federal-Lead-Content-and-Phthalates-Bans",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "furniture-household",
+        "productType": "household-product",
+        "hazardType": "chemical-exposure",
+        "hazardTags": [
+          "lead",
+          "phthalates"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The refrigerator magnets contain lead and phthalates above federal limits.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "description"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "cpsc-27101",
+      "source": "CPSC",
+      "title": "YALE-Direct Recalls YATORP Youth All-Terrain Vehicles (ATVs) Due to Risk of Serious Injury or Death from Crash Hazard; Violate Mandatory Standard for ATVs",
+      "recallDate": "2026-11-25",
+      "sourceUrl": "https://cpsc.gov/Recalls/2027/YALE-Direct-Recalls-YATORP-Youth-All-Terrain-Vehicles-ATVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard-Violate-Mandatory-Standard-for-ATVs",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "vehicles-mobility",
+        "productType": "atv-off-road",
+        "hazardType": "crash",
+        "hazardTags": [
+          "mandatory ATV standard violation",
+          "suspension and maximum speed defects"
+        ],
+        "recallDomain": "vehicle",
+        "audience": [
+          "children",
+          "vehicle-users"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The youth ATVs violate the mandatory standard and have defects that create a crash hazard.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "description"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "cpsc-27106",
+      "source": "CPSC",
+      "title": "YiHe-US Recalls Easymake Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails",
+      "recallDate": "2026-11-25",
+      "sourceUrl": "https://cpsc.gov/Recalls/2027/YiHe-US-Recalls-Easymake-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "furniture-household",
+        "productType": "furniture",
+        "hazardType": "entrapment",
+        "hazardTags": [
+          "entrapment",
+          "asphyxiation",
+          "standard violation"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "elderly"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "Adult portable bed rails can entrap users and cause asphyxiation.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "description",
+          "hazard",
+          "remedy",
+          "rawSourceCategory",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "cpsc-27105",
+      "source": "CPSC",
+      "title": "YY Vertical Recalls VerticalBase Hangboard Doorway Mount Holders Due to Risk of Serious Injury or Death from Fall Hazard",
+      "recallDate": "2026-11-25",
+      "sourceUrl": "https://cpsc.gov/Recalls/2027/YY-Vertical-Recalls-VerticalBase-Hangboard-Doorway-Mount-Holders-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "sports-outdoor",
+        "productType": "exercise-equipment",
+        "hazardType": "fall",
+        "hazardTags": [
+          "fall hazard",
+          "mount detachment"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "outdoor-users"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The climbing hangboard doorway mount can detach during use, creating a fall risk.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "description",
+          "hazard",
+          "remedy",
+          "rawSourceCategory",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "cpsc-27109",
+      "source": "CPSC",
+      "title": "Zenara Recalls 4-in-1 Plug in Steadfast Haven Carbon Monoxide (CO) and Natural Gas Detectors Due to Risk of Serious Injury or Death from Failure to Alert Consumers to Hazardous Levels of Gas and CO",
+      "recallDate": "2026-11-25",
+      "sourceUrl": "https://cpsc.gov/Recalls/2027/Zenara-Recalls-4-in-1-Plug-in-Steadfast-Haven-Carbon-Monoxide-CO-and-Natural-Gas-Detectors-Due-to-Risk-of-Serious-Injury-or-Death-from-Failure-to-Alert-Consumers-to-Hazardous-Levels-of-Gas-and-CO",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "electronics-batteries",
+        "productType": "electronics-other",
+        "hazardType": "quality-defect",
+        "hazardTags": [
+          "failure to alert",
+          "carbon monoxide detector",
+          "natural gas detector"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "The plug-in carbon monoxide and natural gas detectors can fail to alert users to hazardous carbon monoxide levels.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "description",
+          "hazard",
+          "remedy",
+          "rawSourceCategory",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "cpsc-27107",
+      "source": "CPSC",
+      "title": "Zero Motorcycles Recalls Zero Off-Road Motorcycles Due to Risk of Serious Injury or Death from Crash Hazard",
+      "recallDate": "2026-11-25",
+      "sourceUrl": "https://cpsc.gov/Recalls/2027/Zero-Motorcycles-Recalls-Zero-Off-Road-Motorcycles-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "vehicles-mobility",
+        "productType": "atv-off-road",
+        "hazardType": "crash",
+        "hazardTags": [
+          "cruise control malfunction",
+          "power increase"
+        ],
+        "recallDomain": "vehicle",
+        "audience": [
+          "vehicle-users",
+          "outdoor-users"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "The off-road motorcycles' cruise control can malfunction and increase power, posing a crash risk.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "description",
+          "hazard",
+          "remedy",
+          "rawSourceCategory",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fda-H-0218-2027",
+      "source": "FDA",
+      "title": "Smith Teamaker Wellness Tea Assortment. Each carton consists of 30 sachets - NET WT 2.57 OZ (73 G) (10 sachets are... recalled by Smith Teamaker, LLC",
+      "recallDate": "2026-10-07",
+      "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0218-2027%22&limit=1",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "beverage",
+        "hazardType": "regulatory-noncompliance",
+        "hazardTags": [
+          "unsafe food additive",
+          "ashwagandha"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "The tea assortment contains ashwagandha identified in the notice as an unsafe food additive.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "description",
+          "category",
+          "hazard",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fda-H-0223-2027",
+      "source": "FDA",
+      "title": "Great Value Organic Blueberries, Net Wt 10 OZ (283 g), Keep Frozen.  UPC  78742-11213.  Resealable Bag.  Distributed... recalled by Frutas y Hortalizas del Sur S.A.",
+      "recallDate": "2026-10-01",
+      "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0223-2027%22&limit=1",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "packaged-food",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "E. coli O145:H28"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "The frozen blueberries have potential E. coli O145:H28 contamination.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "description",
+          "category",
+          "hazard",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fda-H-0222-2027",
+      "source": "FDA",
+      "title": "Candy Power for Man, organic honey, 60 pieces.  Packaged in factory-sealed cardboard retail box containing 60 pieces.... recalled by Eros Apothecary",
+      "recallDate": "2026-11-03",
+      "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0222-2027%22&limit=1",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "snacks-bakery",
+        "hazardType": "contamination-chemical",
+        "hazardTags": [
+          "undeclared tadalafil"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.92,
+        "needsReview": false,
+        "reason": "The honey candies contain undeclared tadalafil.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "description",
+          "category",
+          "hazard",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fda-H-0210-2027",
+      "source": "FDA",
+      "title": "ORGANIC MUNG BEANS. 2lb (907g) - packed in a plastic bag. UPC - 000080112600 Shelf stable. Packaged by Vitamin Cottage... recalled by Vitamin Cottage Natural Foods Market, Inc",
+      "recallDate": "2026-10-19",
+      "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0210-2027%22&limit=1",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "packaged-food",
+        "hazardType": "foreign-matter",
+        "hazardTags": [
+          "glass fragments"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "The packaged mung beans may contain glass fragments.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "description",
+          "category",
+          "hazard",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fda-H-0224-2027",
+      "source": "FDA",
+      "title": "Great Value Organic Triple Berry Blend.  Strawberries, Blackberries, Blueberries.  Net Wt 10 OZ (283 g), Keep Frozen.... recalled by Frutas y Hortalizas del Sur S.A.",
+      "recallDate": "2026-10-01",
+      "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0224-2027%22&limit=1",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "packaged-food",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "E. coli O145:H28"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "The frozen berry blend has potential E. coli O145:H28 contamination.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "description",
+          "category",
+          "hazard",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fda-H-0211-2027",
+      "source": "FDA",
+      "title": "Ever Fresh Fruit Co. Salted Caramel Popcorn Base, Item FCPB1861. Product is refrigerated, packaged in 5-gallon plastic... recalled by Ever Fresh Fruit Company LLC",
+      "recallDate": "2025-01-30",
+      "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0211-2027%22&limit=1",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "food-other",
+        "hazardType": "allergen",
+        "hazardTags": [
+          "undeclared sesame"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "allergy-sensitive-consumers"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The popcorn base recall cites undeclared sesame.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "description",
+          "category",
+          "hazard",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fda-100345",
+      "source": "FDA",
+      "title": "Sanniu Salt and Pepper Soda Biscuits; Net Wt. 120g per bag (3 bags per carton) UPC: 6-926664705713 recalled by Shanghai Sanniu Food Co., Ltd",
+      "recallDate": "2026-11-07",
+      "sourceUrl": "https://api.fda.gov/food/enforcement.json",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "snacks-bakery",
+        "hazardType": "allergen",
+        "hazardTags": [
+          "undeclared milk",
+          "undeclared shellfish"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "allergy-sensitive-consumers"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "The soda biscuits contain undeclared milk and shellfish allergens.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "brandNames",
+          "category",
+          "hazard",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fda-H-0230-2027",
+      "source": "FDA",
+      "title": "OsteoDenx dietary supplement capsules; \"Bio-replenishment for healthy bone formation & improved joint mobility. Sold in... recalled by BioQuad LLC",
+      "recallDate": "2026-11-13",
+      "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0230-2027%22&limit=1",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "supplement-like-food",
+        "hazardType": "allergen",
+        "hazardTags": [
+          "undeclared milk"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "allergy-sensitive-consumers"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "The dietary supplement capsules contain undeclared milk.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "brandNames",
+          "category",
+          "hazard",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fda-H-0213-2027",
+      "source": "FDA",
+      "title": "Healthy Land; Salmon Milt; Prostar; Human Energy; Controls Prostate Enlargement, Help Easy Urinate, Improve Bladder &... recalled by TCM Product, Inc.",
+      "recallDate": "2026-11-02",
+      "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0213-2027%22&limit=1",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "supplement-like-food",
+        "hazardType": "allergen",
+        "hazardTags": [
+          "undeclared milk"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "allergy-sensitive-consumers"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "The supplement capsules contain undeclared milk.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "brandNames",
+          "category",
+          "hazard",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fda-H-0221-2027",
+      "source": "FDA",
+      "title": "Pineapple Caffeine / 2606161 recalled by Rocky Mountain Nutrition, LLC",
+      "recallDate": "2026-10-30",
+      "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0221-2027%22&limit=1",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "supplement-like-food",
+        "hazardType": "allergen",
+        "hazardTags": [
+          "undeclared milk"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "allergy-sensitive-consumers"
+        ],
+        "confidence": 0.88,
+        "needsReview": false,
+        "reason": "The caffeine product is identified by jar packaging and an undeclared milk allergen, though its product form is not specified.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "brandNames",
+          "category",
+          "hazard",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fda-H-0225-2027",
+      "source": "FDA",
+      "title": "Tader Joe's Organic Mixed Berry Blend.  Strawberries, Blackberries, Blueberries & Raspberries.  Net Wt 12 OZ (340 g),... recalled by Frutas y Hortalizas del Sur S.A.",
+      "recallDate": "2026-10-01",
+      "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0225-2027%22&limit=1",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "packaged-food",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "E. coli O145:H28"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "The frozen mixed berry blend has potential E. coli O145:H28 contamination.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "description",
+          "category",
+          "hazard",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fda-H-0219-2027",
+      "source": "FDA",
+      "title": "Duritos Ruedas (Wheels); NET WT 8 oz (226.8g);  UPC: 032327008902 recalled by La Fiesta Food Products, LLC",
+      "recallDate": "2026-11-09",
+      "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0219-2027%22&limit=1",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "snacks-bakery",
+        "hazardType": "labeling-error",
+        "hazardTags": [
+          "undeclared FD&C Yellow 6"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "allergy-sensitive-consumers"
+        ],
+        "confidence": 0.91,
+        "needsReview": false,
+        "reason": "The snack product's notice reports undeclared FD&C Yellow 6.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "brandNames",
+          "category",
+          "hazard",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fda-H-0220-2027",
+      "source": "FDA",
+      "title": "Island Punch Caffeine / 2512293 Island Punch Caffeine / 2607291 and 2607302 recalled by Rocky Mountain Nutrition, LLC",
+      "recallDate": "2026-10-30",
+      "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0220-2027%22&limit=1",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "supplement-like-food",
+        "hazardType": "allergen",
+        "hazardTags": [
+          "undeclared milk"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "allergy-sensitive-consumers"
+        ],
+        "confidence": 0.88,
+        "needsReview": false,
+        "reason": "The caffeine product is identified by jar packaging and an undeclared milk allergen, though its product form is not specified.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "brandNames",
+          "category",
+          "hazard",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fda-H-0212-2027",
+      "source": "FDA",
+      "title": "Broccoli Seeds Green Sprouting Calabrese, packed in plastic film bags. Item GS070, Net 1.0 LB.  UPC 023077-007017. Sold... recalled by BWI Companies, Inc",
+      "recallDate": "2026-10-13",
+      "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0212-2027%22&limit=1",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "packaged-food",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "Salmonella"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.89,
+        "needsReview": false,
+        "reason": "The broccoli seeds are recalled for potential Salmonella contamination.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "description",
+          "category",
+          "hazard",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fda-H-0214-2027",
+      "source": "FDA",
+      "title": "a.) niwali Tejocote Capsules   90 Count, Herbal Supplement; White plastic bottle with white screw cap, blue and green... recalled by GLOBAL MIX INC.",
+      "recallDate": "2026-09-21",
+      "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0214-2027%22&limit=1",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "supplement-like-food",
+        "hazardType": "poisoning",
+        "hazardTags": [
+          "toxic yellow oleander"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The herbal supplements appear to contain toxic yellow oleander.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "description",
+          "category",
+          "hazard",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fda-H-0216-2027",
+      "source": "FDA",
+      "title": "Smith Teamaker Blend No. 40 Lullaby Organic Wellness Tea, Net Wt. 1lb. Product is loose tea packaged in a 1-lb... recalled by Smith Teamaker, LLC",
+      "recallDate": "2026-10-07",
+      "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0216-2027%22&limit=1",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "beverage",
+        "hazardType": "regulatory-noncompliance",
+        "hazardTags": [
+          "unsafe food additive",
+          "ashwagandha"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "The tea contains ashwagandha identified in the notice as an unsafe food additive.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "description",
+          "category",
+          "hazard",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fda-H-0215-2027",
+      "source": "FDA",
+      "title": "Smith Teamaker Lullaby Blend No. 40. Net wt. 0.36lb. Single case consists of 6 cartons/case (15 sachets per carton).... recalled by Smith Teamaker, LLC",
+      "recallDate": "2026-10-07",
+      "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0215-2027%22&limit=1",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "beverage",
+        "hazardType": "regulatory-noncompliance",
+        "hazardTags": [
+          "unsafe food additive",
+          "ashwagandha"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "The tea contains ashwagandha identified in the notice as an unsafe food additive.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "description",
+          "category",
+          "hazard",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fda-H-0217-2027",
+      "source": "FDA",
+      "title": "Smith Teamaker Lullaby Blend No. 40 Organic Wellness Tea. Net wt. 0.4lb. Product is packed into 2 black resealable bags... recalled by Smith Teamaker, LLC",
+      "recallDate": "2026-10-07",
+      "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0217-2027%22&limit=1",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "beverage",
+        "hazardType": "regulatory-noncompliance",
+        "hazardTags": [
+          "unsafe food additive",
+          "ashwagandha"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "The tea products contain ashwagandha identified in the notice as an unsafe food additive.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "description",
+          "category",
+          "hazard",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fda-H-0234-2027",
+      "source": "FDA",
+      "title": "Slate Cookies & Cream High Protein Nutrition Shake, 12-pack case of 15 fl oz (443 mL) cans recalled by Slate Craft Goods, Inc.",
+      "recallDate": "2026-10-21",
+      "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0234-2027%22&limit=1",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "beverage",
+        "hazardType": "labeling-error",
+        "hazardTags": [
+          "inaccurate Nutrition Facts declaration"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "The nutrition shake has an inaccurate Nutrition Facts declaration on its outer case wrapping.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "description",
+          "category",
+          "hazard",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-11-0206",
+      "source": "FR_RAPPELCONSO",
+      "title": "auchan - steak haché de bœuf à la demande",
+      "recallDate": "2026-12-01",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24201/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "meat-seafood",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "salmonella"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.96,
+        "needsReview": false,
+        "reason": "The beef steak is recalled for the presence of Salmonella.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-10-0102",
+      "source": "FR_RAPPELCONSO",
+      "title": "cda - set 4 pièces papillon violet (tiare+tutu+aile+baguette)",
+      "recallDate": "2026-12-01",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/23773/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "baby-kids",
+        "productType": "toy",
+        "hazardType": "choking",
+        "hazardTags": [
+          "button batteries accessible",
+          "battery compartment opens easily"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "children"
+        ],
+        "confidence": 0.91,
+        "needsReview": false,
+        "reason": "The butterfly dress-up set is recalled because its battery compartment opens easily, exposing button batteries and creating an asphyxiation risk.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "description"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-11-0228",
+      "source": "FR_RAPPELCONSO",
+      "title": "efp - viande de chèvre au goût fumé (goat meat smoked)",
+      "recallDate": "2026-11-30",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24223/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "meat-seafood",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "Shiga toxin-producing Escherichia coli"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general",
+          "children"
+        ],
+        "confidence": 0.96,
+        "needsReview": false,
+        "reason": "The smoked goat meat is recalled for the presence of Shiga toxin-producing Escherichia coli.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-11-0226",
+      "source": "FR_RAPPELCONSO",
+      "title": "maison guinguet - plaque à casser noisette caramélisées lait 2.5 kg",
+      "recallDate": "2026-11-30",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24221/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "snacks-bakery",
+        "hazardType": "foreign-matter",
+        "hazardTags": [
+          "mineral foreign matter"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.91,
+        "needsReview": false,
+        "reason": "The milk chocolate hazelnut slab is recalled for foreign matter of mineral origin.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "description"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-11-0225",
+      "source": "FR_RAPPELCONSO",
+      "title": "maison guinguet - plaques à casser noisette caramélisées noir 2.5 kg",
+      "recallDate": "2026-11-30",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24220/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "snacks-bakery",
+        "hazardType": "foreign-matter",
+        "hazardTags": [
+          "mineral foreign matter"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "A small mineral foreign object was found in the dark caramelized hazelnut pieces.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "description"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-11-0224",
+      "source": "FR_RAPPELCONSO",
+      "title": "maison guinguet - tablette noisette caramélisées noir 85g",
+      "recallDate": "2026-11-30",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24219/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "snacks-bakery",
+        "hazardType": "foreign-matter",
+        "hazardTags": [
+          "mineral foreign matter"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.91,
+        "needsReview": false,
+        "reason": "The dark chocolate hazelnut bar contains foreign matter of mineral origin.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "description"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-11-0223",
+      "source": "FR_RAPPELCONSO",
+      "title": "maison guinguet - tablette noisettes caramélisées lait 85g",
+      "recallDate": "2026-11-30",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24218/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "snacks-bakery",
+        "hazardType": "foreign-matter",
+        "hazardTags": [
+          "mineral foreign matter"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.91,
+        "needsReview": false,
+        "reason": "The milk chocolate hazelnut bar contains foreign matter of mineral origin.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "description"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-11-0213",
+      "source": "FR_RAPPELCONSO",
+      "title": "filière qualité carrefour (fqc) - salers aop",
+      "recallDate": "2026-11-30",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24208/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "dairy",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "Listeria monocytogenes"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general",
+          "pregnant-people"
+        ],
+        "confidence": 0.96,
+        "needsReview": false,
+        "reason": "The Salers cheese is recalled for the presence of Listeria monocytogenes.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-11-0222",
+      "source": "FR_RAPPELCONSO",
+      "title": "coc'art créations - lampe de chevet fagot l35 toutes couleurs",
+      "recallDate": "2026-11-30",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24217/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "electronics-batteries",
+        "productType": "lighting",
+        "hazardType": "electric-shock",
+        "hazardTags": [
+          "lamp cable strain relief failure"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.96,
+        "needsReview": false,
+        "reason": "The bedside lamp's cable can pull out of its socket, creating an electric shock risk.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-11-0200",
+      "source": "FR_RAPPELCONSO",
+      "title": "idées de saison - soupe courge",
+      "recallDate": "2026-11-30",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24194/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "packaged-food",
+        "hazardType": "foreign-matter",
+        "hazardTags": [
+          "metal fragment"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.96,
+        "needsReview": false,
+        "reason": "The squash soup is recalled because a metal fragment was found in it.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "description"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-11-0221",
+      "source": "FR_RAPPELCONSO",
+      "title": "king sport - crossbow set - super real action crossbow set - (arbalète avec projectiles jaune avec ventouse et cible)",
+      "recallDate": "2026-11-30",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24216/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "sports-outdoor",
+        "productType": "toy",
+        "hazardType": "choking",
+        "hazardTags": [
+          "detachable suction cup",
+          "projectile injury"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "children"
+        ],
+        "confidence": 0.91,
+        "needsReview": false,
+        "reason": "The toy crossbow's detachable suction cup can be ingested and cause choking.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "description"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-11-0218",
+      "source": "FR_RAPPELCONSO",
+      "title": "prix mini - snacks fromage prix mini 100g",
+      "recallDate": "2026-11-30",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24213/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "snacks-bakery",
+        "hazardType": "allergen",
+        "hazardTags": [
+          "undeclared allergen",
+          "labeling error"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "allergy-sensitive-consumers"
+        ],
+        "confidence": 0.93,
+        "needsReview": false,
+        "reason": "The cheese snacks have an undeclared allergen due to a labeling error.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-11-0131",
+      "source": "FR_RAPPELCONSO",
+      "title": "bialetti - perfetto moka nocciola - multipack perfetto moka nocciola",
+      "recallDate": "2026-11-30",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24122/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "beverage",
+        "hazardType": "contamination-chemical",
+        "hazardTags": [
+          "ochratoxin A"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The Perfetto Moka hazelnut coffee product has ochratoxin A above regulatory limits.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-11-0219",
+      "source": "FR_RAPPELCONSO",
+      "title": "coupers - filet de merlan",
+      "recallDate": "2026-11-30",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24214/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "meat-seafood",
+        "hazardType": "quality-defect",
+        "hazardTags": [
+          "high total volatile basic nitrogen",
+          "freshness indicator"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.84,
+        "needsReview": false,
+        "reason": "The whiting fillets exceed the stated freshness indicator threshold for total volatile basic nitrogen.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "description"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-11-0203",
+      "source": "FR_RAPPELCONSO",
+      "title": "fillgood - gourde en verre 500 ml pour boissons",
+      "recallDate": "2026-11-30",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24198/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "furniture-household",
+        "productType": "household-product",
+        "hazardType": "quality-defect",
+        "hazardTags": [
+          "bottle-cap gasket alters liquid organoleptic properties"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.86,
+        "needsReview": false,
+        "reason": "The glass drinking bottle is recalled because its cap gasket alters the organoleptic properties of liquids inside.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-11-0217",
+      "source": "FR_RAPPELCONSO",
+      "title": "sans marque - araignée de porc marinée",
+      "recallDate": "2026-11-30",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24212/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "meat-seafood",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "salmonella"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.96,
+        "needsReview": false,
+        "reason": "The marinated pork is recalled for the presence of Salmonella.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-11-0205",
+      "source": "FR_RAPPELCONSO",
+      "title": "iswari - cacao en poudre fairtrade bio 125g",
+      "recallDate": "2026-11-30",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24200/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "packaged-food",
+        "hazardType": "contamination-chemical",
+        "hazardTags": [
+          "ochratoxin"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The cacao powder contains ochratoxin above the regulatory threshold.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-11-0209",
+      "source": "FR_RAPPELCONSO",
+      "title": "artist - plaque de decoupe",
+      "recallDate": "2026-11-30",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24204/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "furniture-household",
+        "productType": "household-product",
+        "hazardType": "chemical-exposure",
+        "hazardTags": [
+          "DEHP",
+          "reproductive toxicant"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.91,
+        "needsReview": false,
+        "reason": "The cutting mat contains DEHP above the permitted concentration, presenting a chemical exposure concern.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "description"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-11-0220",
+      "source": "FR_RAPPELCONSO",
+      "title": "itinéraires de nos régions - raviole au fromage de chèvre",
+      "recallDate": "2026-11-30",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24215/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "packaged-food",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "Listeria monocytogenes"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general",
+          "pregnant-people"
+        ],
+        "confidence": 0.96,
+        "needsReview": false,
+        "reason": "The goat cheese ravioli is recalled for the presence of Listeria monocytogenes.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "nz-product-safety-m-n-g-childrens-nightwear-various-styles-sold-at-the-iconic",
+      "source": "NZ_PRODUCT_SAFETY",
+      "title": "M. N. G Children’s Nightwear (various styles) – sold at THE ICONIC",
+      "recallDate": "2026-12-01",
+      "sourceUrl": "https://www.productsafety.govt.nz/recalls/m-n-g-childrens-nightwear-various-styles-sold-at-the-iconic",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "clothing-accessories",
+        "productType": "clothing",
+        "hazardType": "fire",
+        "hazardTags": [
+          "missing fire warning label",
+          "burn risk"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "children"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "The children's nightwear lacks a required fire warning label and may ignite near heat or flame.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "description"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "nz-product-safety-youth-kaimai-hooded-towel-sold-via-kaimai-outdoors-and-rebel-sport",
+      "source": "NZ_PRODUCT_SAFETY",
+      "title": "Youth Kaimai Hooded Towel - Sold via Kaimai Outdoors and Rebel Sport",
+      "recallDate": "2026-12-01",
+      "sourceUrl": "https://www.productsafety.govt.nz/recalls/youth-kaimai-hooded-towel-sold-via-kaimai-outdoors-and-rebel-sport",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "clothing-accessories",
+        "productType": "clothing",
+        "hazardType": "fire",
+        "hazardTags": [
+          "missing fire warning label",
+          "burn risk"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "children"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The children's hooded towels lack a required fire hazard warning and may catch fire near heat or flame.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "description"
         ],
         "taxonomyVersion": "recall-taxonomy-v2",
         "method": "llm",
