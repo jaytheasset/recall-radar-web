@@ -4,13 +4,15 @@ import SiteHeader from '../../components/SiteHeader.astro';
 import SiteFooter from '../../components/SiteFooter.astro';
 import EuImageResourceHints from '../../components/EuImageResourceHints.astro';
 import TaxonomyFamilyPage from '../../components/TaxonomyFamilyPage.astro';
+import RecallReportCard from '../../components/RecallReportCard.astro';
 import { getMessage } from '../../lib/i18n';
 import { categoryRoutes, siteRecalls } from '../../lib/recall-data';
 import {
   buildRecallActionItems,
   buildRecallContactItems,
   formatRecallAction,
-  getPhotoSubmissionNoticeUrl
+  getPhotoSubmissionNoticeUrl,
+  getRecallActionSummary
 } from '../../lib/recall-display-text';
 import { buildRecallDetailView, recallSourceBadge, type DetailFact } from '../../lib/recall-detail-view';
 import {
@@ -19,8 +21,9 @@ import {
   getDisplayImageCaption,
   getRecallImageForContext
 } from '../../lib/recall-images';
-import { getRecallSourcePlaceholder } from '../../lib/recall-sources';
+import { getRecallDefaultActionFallback, getRecallSourcePlaceholder } from '../../lib/recall-sources';
 import { isJointPowerBankRecall, jointPowerBankRecall } from '../../lib/recall-search-examples';
+import { getRecallReports, type RecallReport } from '../../lib/recall-reports';
 import {
   getTaxonomyV2CategoryPages,
   getTaxonomyV2CategoryRouteBySlug,
@@ -29,11 +32,19 @@ import {
 import { TAXONOMY_REVIEW_LABEL, TAXONOMY_REVIEW_NOTICE, needsTaxonomyReview } from '../../lib/taxonomy-review';
 import '../../styles/global.css';
 
-export function getStaticPaths() {
+export async function getStaticPaths() {
+  const reportsByRecallId = new Map<string, RecallReport[]>();
+  for (const report of await getRecallReports()) {
+    for (const id of report.data.relatedRecallIds) {
+      const linked = reportsByRecallId.get(id) ?? [];
+      linked.push(report);
+      reportsByRecallId.set(id, linked);
+    }
+  }
   return [
     ...siteRecalls.map((recall) => ({
       params: { slug: recall.slug },
-      props: { pageKind: 'detail', recall }
+      props: { pageKind: 'detail', recall, reports: reportsByRecallId.get(recall.id) ?? [] }
     })),
     ...siteRecalls.flatMap((recall) => (recall.previousSiteSlugs ?? []).map((slug) => ({
       params: { slug },
@@ -57,6 +68,7 @@ const taxonomyPageRecalls =
     ? siteRecalls.filter((siteRecall) => recallMatchesTaxonomyCategory(siteRecall, taxonomyRoute.category))
     : [];
 const recall = (Astro.props.pageKind === 'detail' ? Astro.props.recall : siteRecalls[0])!;
+const relatedReports = Astro.props.reports ?? [];
 const view = buildRecallDetailView(recall, siteRecalls);
 const taxonomyNeedsReview = needsTaxonomyReview(recall);
 const categoryRoute = categoryRoutes.find(
@@ -87,7 +99,8 @@ const displayProductName = view.productName.replace(/[.\s]+$/g, '');
 const action = formatRecallAction(view.action);
 const photoSubmissionNoticeUrl = getPhotoSubmissionNoticeUrl(recall.source, view.officialSourceUrl, action.hasPhotoSubmission);
 const displayActionItems = buildRecallActionItems([view.action, ...view.actionParagraphs]);
-const summaryActionItems = displayActionItems.slice(0, 2);
+const actionFallback = getRecallDefaultActionFallback(recall.source);
+const actionSummary = getRecallActionSummary(action.text, actionFallback);
 const displayContactItems = buildRecallContactItems([view.action, view.consumerContact]);
 const primarySummaryFacts = [
   pageFact('Product family', view.taxonomyProductFamilyLabel),
@@ -135,7 +148,7 @@ const whatToCheckFacts = identificationFacts.filter((fact) => {
 
   return (
     !duplicateIdentificationLabels.has(label) &&
-    !duplicateIdentificationValues.some((duplicateValue) => duplicateValue === value)
+    (label === 'pack size' || !duplicateIdentificationValues.includes(value))
   );
 });
 function normalizedFactValues(value: string | string[]): string[] {
@@ -335,21 +348,15 @@ const detailHeroCaption = getDisplayImageCaption(detailHeroImage?.caption);
             <strong data-i18n="detail.riskIssue">Risk / issue</strong>
             <p>{view.reason}</p>
           </div>
-          {summaryActionItems.length ? (
+          {actionSummary !== actionFallback && (
             <div class="summary-action">
               <strong data-i18n="detail.whatToDo">What to do</strong>
-              <ul class="detail-action-list compact">
-                {summaryActionItems.map((item) => <li>{item}</li>)}
-              </ul>
-              {photoSubmissionNoticeUrl ? (
-                <a class="source-link source-link-small photo-submission-link" href={photoSubmissionNoticeUrl} target="_blank" rel="noopener noreferrer" data-i18n="detail.photoSubmissionNotice">
-                  {getMessage('detail.photoSubmissionNotice')}
-                </a>
-              ) : null}
+              <p>{actionSummary}</p>
             </div>
-          ) : null}
+          )}
           <div class="link-row">
             <a class="btn btn-primary" href="#what-to-check" data-i18n="detail.whatToCheck">What to check</a>
+            <a class="btn btn-secondary" href="#what-to-do" data-i18n="detail.whatToDo">What to do</a>
             {view.officialSourceUrl ? (
               <a class="btn btn-secondary" href={view.officialSourceUrl} target="_blank" rel="noopener noreferrer" data-i18n="common.officialNotice">
                 Official notice
@@ -388,6 +395,26 @@ const detailHeroCaption = getDisplayImageCaption(detailHeroImage?.caption);
           <p class="verification-note compact-verification-note">{view.identifierVerificationHint}</p>
           <p class="verification-note compact-verification-note">{view.detailSafetyCopy}</p>
           {jointPowerBank && <p><a class="section-link" href={jointPowerBankRecall.guidePath}>Compare the US and Canadian recall notices</a></p>}
+        </article>
+      </section>
+
+      <section class="section">
+        <article id="what-to-do" class="detail-card detail-section-card" aria-labelledby="what-to-do-heading">
+          <h2 id="what-to-do-heading" data-i18n="detail.whatToDo">What to do</h2>
+          {displayActionItems.length ? (
+            <ul class="detail-action-list">
+              {displayActionItems.map((item) => <li>{item}</li>)}
+            </ul>
+          ) : <p>{actionFallback}</p>}
+          {photoSubmissionNoticeUrl ? (
+            <a class="source-link source-link-small photo-submission-link" href={photoSubmissionNoticeUrl} target="_blank" rel="noopener noreferrer" data-i18n="detail.photoSubmissionNotice">
+              {getMessage('detail.photoSubmissionNotice')}
+            </a>
+          ) : view.officialSourceUrl && (
+            <a class="source-link source-link-small" href={view.officialSourceUrl} target="_blank" rel="noopener noreferrer" data-i18n="common.officialNotice">
+              Official notice
+            </a>
+          )}
         </article>
       </section>
 
@@ -453,6 +480,17 @@ const detailHeroCaption = getDisplayImageCaption(detailHeroImage?.caption);
           </details>
         </article>
       </section>
+
+      {relatedReports.length > 0 && (
+        <section class="section" aria-labelledby="related-recall-reports">
+          <div class="section-header">
+            <h2 id="related-recall-reports">Recall Reports</h2>
+          </div>
+          <div class="recall-report-grid">
+            {relatedReports.map((report) => <RecallReportCard report={report} />)}
+          </div>
+        </section>
+      )}
 
       <section class="section">
         <div class="section-header">

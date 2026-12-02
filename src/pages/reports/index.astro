@@ -1,0 +1,46 @@
+---
+import CanonicalUrl from '../../components/CanonicalUrl.astro';
+import RecallReportCard from '../../components/RecallReportCard.astro';
+import SiteFooter from '../../components/SiteFooter.astro';
+import SiteHeader from '../../components/SiteHeader.astro';
+import { getRecallReports } from '../../lib/recall-reports';
+import '../../styles/global.css';
+
+const reports = await getRecallReports();
+const description = 'Compare official product recall notices and find out how to identify an affected product and follow the right safety instructions.';
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <CanonicalUrl />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Recall Reports | Recall Radar</title>
+    <meta name="description" content={description} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <SiteHeader />
+    <main class="page-shell directory-page">
+      <div class="directory-hero">
+        <h1>Recall Reports</h1>
+      </div>
+      <section class="section recall-report-grid" aria-label="Reports">
+        {reports.map((report) => <RecallReportCard report={report} heading="h2" />)}
+      </section>
+    </main>
+    <SiteFooter />
+  </body>
+</html>
+
+<style>
+  .directory-hero {
+    padding-top: 0.75rem;
+  }
+
+  .directory-hero h1 {
+    font-size: clamp(1.875rem, 1.3rem + 2.1vw, 2.75rem);
+    line-height: 1.15;
+  }
+</style>

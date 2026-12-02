@@ -21,8 +21,8 @@ import {
   siteRecalls
 } from '../lib/recall-data';
 import { getRecallImageForContext } from '../lib/recall-images';
-import { cleanRecallDisplayText } from '../lib/recall-display-text';
-import { getSourceOptionsForCurrentCoverage } from '../lib/recall-sources';
+import { cleanRecallDisplayText, formatRecallAction, getRecallActionSummary } from '../lib/recall-display-text';
+import { getRecallDefaultActionFallback, getSourceOptionsForCurrentCoverage } from '../lib/recall-sources';
 import { IDENTIFIER_SEARCH_PLACEHOLDER, getNoResultIdentifierHint } from '../lib/identifier-guidance';
 import { getSourceLandingPageCards } from '../lib/source-landing-pages';
 import { getProductFamilyI18nKey, getSourceLandingTitleI18nKey } from '../lib/i18n';
@@ -82,7 +82,7 @@ const checkerRecalls = siteRecalls.map((recall) => {
   taxonomyReason: recall.taxonomyReason,
   taxonomyQualityFlags: recall.taxonomyQualityFlags,
   hazard: recall.hazard,
-  remedy: cleanRecallDisplayText(recall.remedy),
+  remedy: getRecallActionSummary(formatRecallAction(recall.remedy).text, getRecallDefaultActionFallback(recall.source)),
   recallDate: recall.recallDate,
   affectedUnits: recall.affectedUnits,
   description: cleanRecallDisplayText(recall.description),
@@ -1078,7 +1078,7 @@ const sourceCardDetails = {
       }
 
       function actionTextFor(recall: SearchItem['recall']): string {
-        return cleanRecallDisplayText(recall.remedy || getRecallDefaultActionFallback(recall.source));
+        return recall.remedy || getRecallDefaultActionFallback(recall.source);
       }
 
       function normalizeDisplayText(value: string): string {
@@ -1223,7 +1223,7 @@ const sourceCardDetails = {
         const productSummary = createCardLine(uiMessage('checker.productBrand'), productBrandSummaryFor(recall), 'result-card-line result-card-product-summary');
         const taxonomy = createTaxonomyChips(recall);
         const reason = createCardLine(reasonLabelFor(recall), shortText(reasonTextFor(recall), 180), 'result-card-line result-card-reason');
-        const action = createCardLine(getRecallActionLabel(recall.source), shortText(actionTextFor(recall), 170), 'result-card-line result-card-action');
+        const action = createCardLine(getRecallActionLabel(recall.source), actionTextFor(recall), 'result-card-line result-card-action');
         const taxonomyReviewNote = createTaxonomyReviewNote(recall);
         const matchReason = createCardLine(
           uiMessage('checker.whyShown'),
@@ -1275,7 +1275,7 @@ const sourceCardDetails = {
         const productSummary = createCardLine(uiMessage('checker.productBrand'), productBrandSummaryFor(recall), 'result-card-line result-card-product-summary');
         const taxonomy = createTaxonomyChips(recall);
         const reason = createCardLine(reasonLabelFor(recall), shortText(reasonTextFor(recall), 180), 'result-card-line result-card-reason');
-        const action = createCardLine(getRecallActionLabel(recall.source), shortText(actionTextFor(recall), 170), 'result-card-line result-card-action');
+        const action = createCardLine(getRecallActionLabel(recall.source), actionTextFor(recall), 'result-card-line result-card-action');
         const taxonomyReviewNote = createTaxonomyReviewNote(recall);
 
         const links = document.createElement('div');

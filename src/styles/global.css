@@ -350,6 +350,16 @@ html:lang(ko) .home-hero .lead {
   border-top: 1px solid rgba(11, 18, 32, 0.06);
 }
 
+.recall-report-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr));
+  gap: 0.9rem;
+}
+
+.recall-report-grid > :only-child {
+  max-width: 42rem;
+}
+
 .section-header {
   display: flex;
   align-items: center;
@@ -2260,9 +2270,14 @@ button:disabled {
   gap: 0.4rem;
 }
 
-.result-card-reason,
-.result-card-action {
+.result-card-reason {
   -webkit-line-clamp: 2;
+}
+
+.result-card-action,
+.recall-card-summary-row .result-card-action {
+  display: block;
+  overflow-wrap: anywhere;
 }
 
 .result-card-reason {
@@ -2702,6 +2717,11 @@ button:disabled {
   font-weight: 860;
 }
 
+.summary-action p {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
 .summary-list {
   display: grid;
   gap: 0.9rem;
@@ -3015,6 +3035,7 @@ button:disabled {
   color: var(--ink);
   font-size: clamp(0.98rem, 1.45vw, 1.06rem);
   line-height: 1.55;
+  overflow-wrap: anywhere;
 }
 
 .detail-action-list.compact {
@@ -3599,8 +3620,7 @@ button:disabled {
     line-height: 1.5;
   }
 
-  .recall-list-card .result-card-reason,
-  .recall-list-card .result-card-action {
+  .recall-list-card .result-card-reason {
     -webkit-line-clamp: 2;
   }
 

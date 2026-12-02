@@ -20,7 +20,8 @@ import {
   usingProcessedLocalData
 } from '../lib/recall-data';
 import { getRecallImageForContext } from '../lib/recall-images';
-import { cleanRecallDisplayText } from '../lib/recall-display-text';
+import { cleanRecallDisplayText, formatRecallAction, getRecallActionSummary } from '../lib/recall-display-text';
+import { getRecallDefaultActionFallback } from '../lib/recall-sources';
 import '../styles/global.css';
 
 const title = 'Saved Watchlist | Recall Radar';
@@ -59,7 +60,7 @@ const watchlistRecalls = siteRecalls.map((recall) => {
   taxonomyAudienceLabels: recall.taxonomyAudienceLabels,
   taxonomyReason: recall.taxonomyReason,
   hazard: recall.hazard,
-  remedy: cleanRecallDisplayText(recall.remedy),
+  remedy: getRecallActionSummary(formatRecallAction(recall.remedy).text, getRecallDefaultActionFallback(recall.source)),
   recallDate: recall.recallDate,
   affectedUnits: recall.affectedUnits,
   description: cleanRecallDisplayText(recall.description),

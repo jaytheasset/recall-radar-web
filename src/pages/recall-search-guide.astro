@@ -7,10 +7,12 @@ import { jointPowerBankRecall, recallSearchExamples } from '../lib/recall-search
 import '../styles/global.css';
 
 const title = 'How to check a product recall | Recall Radar';
-const description = 'Use a model number, barcode, lot code, or recall number to check an item against official notices. Compare the US and Canadian notices for the same solar power bank.';
+const description = 'Use the model, barcode, batch, or date on your product label to check a recall. Follow examples for a drink carton, an infant bouncer, and a power bank.';
 const [model, barcode, lot, recallNumber] = recallSearchExamples;
 const us = siteRecalls.find((recall) => recall.id === jointPowerBankRecall.usId);
 const canada = siteRecalls.find((recall) => recall.id === jointPowerBankRecall.canadaId);
+const cola = siteRecalls.find((recall) => recall.id === 'fsanz-food-recalls-fsanz-coca-cola-zero-sugar-375ml-x-30-pack');
+const bouncer = siteRecalls.find((recall) => recall.id === 'cpsc-27092');
 ---
 
 <!doctype html>
@@ -53,6 +55,32 @@ const canada = siteRecalls.find((recall) => recall.id === jointPowerBankRecall.c
         </dl>
         <p>If the first search yields no matches, try the brand and product name, then check the issuer’s website. A notice may omit the identifier printed on your item.</p>
       </section>
+
+      {(cola || bouncer) && (
+        <section class="section detail-card detail-section-card recall-guide-section" aria-labelledby="examples-heading">
+          <h2 id="examples-heading">Check a real product label</h2>
+          <div class="recall-guide-markets">
+            {cola && (
+              <article>
+                <h3>Coca-Cola Zero Sugar carton</h3>
+                <p>Start with the carton size, <strong>30 cans of 375 mL</strong>. Compare each marking separately with the notice: best before <strong>9 May 2027</strong>, printed time <strong>01:00–05:00</strong>, and batch <strong>B2</strong>. The carton size only helps identify the package. The notice covers Queensland and northern New South Wales.</p>
+                <a href="/checker?q=Coca-Cola+Zero+Sugar&amp;source=FSANZ_FOOD_RECALLS">Search for Coca-Cola Zero Sugar</a>
+                <a href={`${cola.detailPath}/#what-to-check`}>Compare the pack and date markings</a>
+                <a href={cola.sourceUrl}>Official FSANZ notice</a>
+              </article>
+            )}
+            {bouncer && (
+              <article>
+                <h3>Kidsview infant bouncer</h3>
+                <p>Turn the empty bouncer around and find the label sewn to the back of the fabric seat. The notice lists date codes starting with <strong>2022/08</strong>, <strong>2022/09</strong>, or <strong>2022/10</strong>. Use the code on the seat, since the order date tells you when it was bought.</p>
+                <a href="/checker?q=Kidsview&amp;source=CPSC">Search for Kidsview</a>
+                <a href={`${bouncer.detailPath}/#what-to-check`}>Check the date codes and product photo</a>
+                <a href={bouncer.sourceUrl}>Official CPSC notice</a>
+              </article>
+            )}
+          </div>
+        </section>
+      )}
 
       {us && canada && (
         <section id="super-off-road" class="section detail-card detail-section-card recall-guide-section" aria-labelledby="joint-heading">

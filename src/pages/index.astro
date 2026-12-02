@@ -4,6 +4,7 @@ import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import EuImageResourceHints from '../components/EuImageResourceHints.astro';
 import AdSenseSlot from '../components/AdSenseSlot.astro';
+import RecallReportCard from '../components/RecallReportCard.astro';
 import { adSensePublisherClient, getAdSenseSlotConfig } from '../lib/monetization';
 import {
   categoryRoutes,
@@ -28,6 +29,7 @@ import { getRecallSourcePlaceholder } from '../lib/recall-sources';
 import { getBalancedRecentRecalls } from '../lib/homepage-recent';
 import { getSourceLandingPageCards } from '../lib/source-landing-pages';
 import { getProductFamilyI18nKey, getSourceLandingTitleI18nKey } from '../lib/i18n';
+import { getRecallReports } from '../lib/recall-reports';
 import '../styles/global.css';
 
 const title = 'Recall Radar | Global product recall search';
@@ -35,6 +37,7 @@ const homeAdSense = getAdSenseSlotConfig('home');
 const description =
   'Recall Radar helps consumers search official recall information across markets by brand, product name, model number, barcode, lot or batch code, date mark, recall number, ingredient, or keyword.';
 const recentRecalls = getBalancedRecentRecalls(siteRecalls, { limit: 4 });
+const latestReports = (await getRecallReports()).slice(0, 3);
 const jointRecallUs = siteRecalls.find((recall) => recall.id === jointPowerBankRecall.usId);
 const hasJointRecall = jointRecallUs && siteRecalls.some((recall) => recall.id === jointPowerBankRecall.canadaId);
 const jointRecallImage = jointRecallUs && getRecallImageForContext(jointRecallUs, 'card');
@@ -384,6 +387,18 @@ function getHomeIssueBadge(recall: (typeof recentRecalls)[number]): string {
           })}
         </div>
       </section>
+
+      {latestReports.length > 0 && (
+        <section class="section" aria-labelledby="home-recall-reports">
+          <div class="section-header">
+            <h2 id="home-recall-reports">Recall Reports</h2>
+            <a class="section-link" href="/reports/">View all reports <span aria-hidden="true">&rsaquo;</span></a>
+          </div>
+          <div class="recall-report-grid">
+            {latestReports.map((report) => <RecallReportCard report={report} />)}
+          </div>
+        </section>
+      )}
 
       <AdSenseSlot placement="home" />
 

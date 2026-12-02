@@ -2,7 +2,7 @@
 import UiIcon from './UiIcon.astro';
 import type { SiteRecall } from '../lib/recall-data';
 import { getMessage } from '../lib/i18n';
-import { cleanRecallDisplayText, formatRecallAction, getPhotoSubmissionNoticeUrl } from '../lib/recall-display-text';
+import { cleanRecallDisplayText, formatRecallAction, getPhotoSubmissionNoticeUrl, getRecallActionSummary } from '../lib/recall-display-text';
 import { getRecallImageForContext, type RecallImageContext } from '../lib/recall-images';
 import { getOfficialAllergenTerms } from '../lib/multilingual-search';
 import {
@@ -46,7 +46,9 @@ const brandText = recall.displayBrandNames.length
   ? recall.displayBrandNames.slice(0, 3).join(', ')
   : recall.primaryBrand;
 const reasonText = cleanRecallDisplayText(recall.hazard || recall.reason || 'Not listed in the recall notice.');
-const action = formatRecallAction(recall.remedy || getRecallDefaultActionFallback(recall.source));
+const actionFallback = getRecallDefaultActionFallback(recall.source);
+const action = formatRecallAction(recall.remedy);
+const actionSummary = getRecallActionSummary(action.text, actionFallback);
 const photoSubmissionNoticeUrl = getPhotoSubmissionNoticeUrl(recall.source, recall.sourceUrl, action.hasPhotoSubmission);
 const reviewNeeded = needsTaxonomyReview(recall);
 const allergens = searchText ? getOfficialAllergenTerms(recall) : [];
@@ -98,7 +100,7 @@ const allergens = searchText ? getOfficialAllergenTerms(recall) : [];
       </div>
       <div class="recall-card-summary-row">
         <UiIcon name="checklist" />
-        <p class="result-card-line result-card-action"><strong>{getRecallActionLabel(recall.source)}: </strong>{action.text}</p>
+        <p class="result-card-line result-card-action"><strong>{getRecallActionLabel(recall.source)}: </strong>{actionSummary}</p>
       </div>
     </div>
     {photoSubmissionNoticeUrl ? (

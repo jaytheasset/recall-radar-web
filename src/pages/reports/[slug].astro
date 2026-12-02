@@ -1,0 +1,196 @@
+---
+import { render } from 'astro:content';
+import CanonicalUrl from '../../components/CanonicalUrl.astro';
+import SiteFooter from '../../components/SiteFooter.astro';
+import SiteHeader from '../../components/SiteHeader.astro';
+import { siteRecalls } from '../../lib/recall-data';
+import { getRecallReports, getReportLabelPhoto, reportDate, type RecallReport } from '../../lib/recall-reports';
+import '../../styles/global.css';
+
+export async function getStaticPaths() {
+  return (await getRecallReports()).map((report) => ({ params: { slug: report.id }, props: { report } }));
+}
+
+interface Props {
+  report: RecallReport;
+}
+
+const { report } = Astro.props;
+const { Content } = await render(report);
+const { title, description, relatedRecallIds } = report.data;
+const { date, label } = reportDate(report);
+const photo = getReportLabelPhoto(report);
+const sources = relatedRecallIds.map((id) => {
+  const recall = siteRecalls.find((entry) => entry.id === id);
+  if (!recall?.sourceUrl) throw new Error('Missing official source ' + id + ' in report ' + report.id);
+  return recall;
+});
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <CanonicalUrl />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title} | Recall Radar</title>
+    <meta name="description" content={description} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <SiteHeader />
+    <main class="page-shell directory-page">
+      <article class="report-article">
+        <header class="directory-hero">
+          <a class="section-link" href="/reports/">Recall Reports</a>
+          <h1>{title}</h1>
+          <time datetime={date}>{label}</time>
+        </header>
+        <div class="link-row">
+          <a class="btn btn-primary" href={sources[0].sourceUrl}>View official notice</a>
+          <a class="btn btn-secondary" href={sources[0].detailPath + '/'}>View recall details</a>
+        </div>
+        {photo && (
+          <figure class="report-label-photo">
+            <img src={photo.url} alt={photo.alt} loading="lazy" decoding="async" />
+            <figcaption>{photo.caption}. <a href={photo.sourceUrl}>Photo source</a></figcaption>
+          </figure>
+        )}
+        <div class="report-body">
+          <Content />
+        </div>
+        <section class="section report-sources" aria-labelledby="report-source-title">
+          <h2 id="report-source-title">Official sources</h2>
+          <ul>
+            {sources.map((recall) => (
+              <li>
+                <a href={recall.sourceUrl}>{recall.primaryProductName} · {recall.sourceLabel}</a>
+                <a class="report-detail-link" href={recall.detailPath + '/'}>View recall details</a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      </article>
+    </main>
+    <SiteFooter />
+  </body>
+</html>
+
+<style>
+  .report-article {
+    max-width: 46rem;
+    margin-inline: auto;
+    padding-bottom: 2.5rem;
+  }
+
+  .report-article .directory-hero {
+    gap: 0.6rem;
+    padding-top: 0.75rem;
+  }
+
+  .report-article h1 {
+    max-width: 26ch;
+    font-size: clamp(1.75rem, 1.1rem + 2.5vw, 2.875rem);
+    line-height: 1.14;
+  }
+
+  .report-article time,
+  figcaption {
+    color: var(--muted);
+    font-size: 0.875rem;
+    line-height: 1.5;
+  }
+
+  .report-label-photo {
+    margin: 1.35rem 0;
+  }
+
+  .report-label-photo img {
+    display: block;
+    width: min(100%, clamp(17rem, 40vw, 21rem));
+    height: auto;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+  }
+
+  figcaption {
+    margin-top: 0.5rem;
+  }
+
+  .report-body {
+    max-width: 68ch;
+    margin-top: 1.3rem;
+    color: var(--ink);
+    font-size: clamp(1rem, 0.94rem + 0.28vw, 1.125rem);
+    line-height: 1.68;
+  }
+
+  .report-body :global(h2),
+  .report-sources h2 {
+    margin: 1.85rem 0 0.7rem;
+    font-size: clamp(1.3rem, 1.15rem + 0.55vw, 1.55rem);
+    line-height: 1.28;
+  }
+
+  .report-body :global(p) {
+    margin: 0 0 1rem;
+  }
+
+  .report-body :global(table) {
+    width: 100%;
+    margin-bottom: 1rem;
+    border-collapse: collapse;
+    table-layout: fixed;
+    font-size: clamp(0.9rem, 0.84rem + 0.25vw, 1rem);
+    line-height: 1.55;
+    overflow-wrap: anywhere;
+  }
+
+  .report-body :global(th),
+  .report-body :global(td) {
+    padding: clamp(0.45rem, 1.5vw, 0.75rem);
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+
+  .report-body :global(th) {
+    background: var(--surface-soft);
+  }
+
+  .report-body :global(th:first-child) {
+    width: 23%;
+  }
+
+  .report-body :global(td:first-child) {
+    font-weight: 650;
+  }
+
+  .report-body :global(tbody tr:nth-child(even)) {
+    background: var(--surface-soft);
+  }
+
+  .report-sources h2 {
+    margin-top: 0;
+  }
+
+  .report-sources ul {
+    display: grid;
+    gap: 0.8rem;
+    margin-bottom: 0;
+    padding-left: 1.2rem;
+  }
+
+  .report-detail-link {
+    display: block;
+    margin-top: 0.2rem;
+    font-size: 0.875rem;
+  }
+
+  figcaption a,
+  .report-sources a {
+    color: var(--blue);
+    text-decoration: underline;
+    text-underline-offset: 0.16em;
+  }
+</style>

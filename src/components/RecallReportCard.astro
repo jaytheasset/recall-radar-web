@@ -1,0 +1,67 @@
+---
+import { getReportLabelPhoto, reportDate, reportPath, type RecallReport } from '../lib/recall-reports';
+
+interface Props {
+  report: RecallReport;
+  heading?: 'h2' | 'h3';
+}
+
+const { report, heading: Heading = 'h3' } = Astro.props;
+const photo = getReportLabelPhoto(report);
+const { date, label } = reportDate(report);
+---
+
+<article class="recall-report-card">
+  {photo && <img src={photo.url} alt={photo.alt} width="96" height="96" loading="lazy" decoding="async" />}
+  <div>
+    <Heading><a href={reportPath(report)}>{report.data.title}</a></Heading>
+    <p>{report.data.description}</p>
+    <time datetime={date}>{label}</time>
+  </div>
+</article>
+
+<style>
+  .recall-report-card {
+    display: flex;
+    align-items: flex-start;
+    gap: clamp(0.75rem, 2vw, 1.1rem);
+    padding: clamp(0.9rem, 2vw, 1.2rem);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: var(--surface);
+  }
+
+  .recall-report-card img {
+    width: clamp(3.75rem, 14vw, 6rem);
+    height: auto;
+    flex: 0 0 auto;
+    aspect-ratio: 1;
+    object-fit: contain;
+    border-radius: 10px;
+    background: var(--surface-soft);
+  }
+
+  .recall-report-card div {
+    min-width: 0;
+  }
+
+  h2, h3 {
+    margin: 0;
+    font-size: clamp(1.0625rem, 0.98rem + 0.35vw, 1.25rem);
+    line-height: 1.33;
+  }
+
+  p {
+    max-width: 58ch;
+    margin: 0.5rem 0 0.55rem;
+    color: var(--source);
+    font-size: 0.9375rem;
+    line-height: 1.6;
+  }
+
+  time {
+    color: var(--muted);
+    font-size: 0.8125rem;
+    line-height: 1.45;
+  }
+</style>

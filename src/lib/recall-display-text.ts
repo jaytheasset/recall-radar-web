@@ -11,11 +11,12 @@ const contactActionPattern =
 const photoNoun = /\b(?:photo(?:graph)?s?|pictures?|images?)\b/.source;
 const submissionVerb = /\b(?:send(?:ing)?|submit(?:ting)?|upload(?:ing)?|e-?mail(?:ing)?|provid(?:e|ing)|attach(?:ing)?)\b/.source;
 const photoSubmissionPattern = new RegExp(
-  `${submissionVerb}.*${photoNoun}|${photoNoun}.*${submissionVerb}\\s+(?:it|them|the proof)\\b`,
+  `${submissionVerb}.*${photoNoun}|${photoNoun}.*${submissionVerb}\\s+(?:it|them|the proof|to)\\b`,
   'i'
 );
 const photoDestinationPattern = /,?\s+(?:(?:or|and)\s+online\s+)?(?:(?:by|via)\s+e-?mail\s+)?(?:to|at|via|through|using)\s*:?\s*(?:https?:\/\/[^\s)]+|www\.[^\s)]+|[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b)/gi;
 const emailPhotoVerbPattern = new RegExp(`\\be-?mail(?=\\s+(?:it\\b|them\\b|(?:a |the |your )?${photoNoun}))`, 'gi');
+const sentenceSegmenter = new Intl.Segmenter('en', { granularity: 'sentence' });
 
 function stripContactDetails(value: string): string {
   return value
@@ -76,7 +77,8 @@ export function cleanRecallDisplayText(value: string): string {
 
 export function formatRecallAction(value: string): { text: string; hasPhotoSubmission: boolean } {
   let hasPhotoSubmission = false;
-  const action = value.split(/(?<=[.!?])\s+/).map((sentence) => {
+  const action = Array.from(sentenceSegmenter.segment(value), ({ segment }) => {
+    const sentence = segment.trim();
     if (!photoSubmissionPattern.test(sentence)) return sentence;
 
     const instruction = sentence.replace(photoDestinationPattern, (destination) => {
@@ -85,10 +87,19 @@ export function formatRecallAction(value: string): { text: string; hasPhotoSubmi
     });
     return instruction === sentence
       ? sentence
-      : instruction.replace(emailPhotoVerbPattern, (verb) => (verb[0] === 'E' ? 'Send' : 'send'));
-  }).join(' ');
+      : instruction
+        .replace(/\be-?mail(?=[.!?]?$)/i, 'send it')
+        .replace(emailPhotoVerbPattern, (verb) => (verb[0] === 'E' ? 'Send' : 'send'));
+  }).filter(Boolean).join(' ');
 
-  return { text: simplifyContactHeavyAction(action), hasPhotoSubmission };
+  return { text: action.replace(/\s+/g, ' ').trim(), hasPhotoSubmission };
+}
+
+export function getRecallActionSummary(text: string, fallback: string): string {
+  const firstSentence = sentenceSegmenter.segment(text).containing(0)?.segment.trim();
+  return firstSentence && firstSentence.length <= 170 && /[.!?][’”"')]*$/.test(firstSentence)
+    ? firstSentence
+    : fallback;
 }
 
 export function getPhotoSubmissionNoticeUrl(source: string, sourceUrl: string, hasPhotoSubmission: boolean): string {
