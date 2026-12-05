@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-02T10:08:51.669Z",
+  "generatedAt": "2026-12-05T10:05:40.209Z",
   "provider": "mixed",
   "model": "gemini-2.5-flash-lite + gpt-6-luna",
   "promptVersion": "recall-classifier-v2",
   "taxonomyVersion": "recall-taxonomy-v2",
-  "totalRecords": 4780,
-  "success": 4780,
+  "totalRecords": 4908,
+  "success": 4908,
   "failed": 0,
   "sourceCounts": {
-    "CA_RECALLS": 856,
-    "EU_SAFETY_GATE": 525,
-    "FR_RAPPELCONSO": 1529,
-    "UK_FSA": 149,
-    "FSANZ_FOOD_RECALLS": 129,
-    "NZ_PRODUCT_SAFETY": 168,
+    "CA_RECALLS": 877,
+    "EU_SAFETY_GATE": 575,
+    "FR_RAPPELCONSO": 1576,
+    "UK_FSA": 151,
+    "FSANZ_FOOD_RECALLS": 130,
+    "NZ_PRODUCT_SAFETY": 169,
     "HK_CFS": 118,
-    "CPSC": 537,
+    "CPSC": 543,
     "FDA": 574,
     "AU_PRODUCT_SAFETY": 195
   },
   "qualityFlagCounts": {
     "baby-kids-evidence-food-family": 1,
-    "needs-review": 95,
-    "unknown-hazard-type": 106,
+    "needs-review": 97,
+    "unknown-hazard-type": 107,
     "medical-evidence-non-medical-domain": 5,
     "low-confidence": 2
   },
@@ -77890,7 +77890,7 @@
       "recordId": "fr-rappelconso-sr/03272/26",
       "source": "FR_RAPPELCONSO",
       "title": "ford - bronco voiture particulière",
-      "recallDate": "2026-11-23",
+      "recallDate": "2026-12-01",
       "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/50110/rapex",
       "success": true,
       "failed": false,
@@ -77900,23 +77900,23 @@
         "productType": "passenger-vehicle",
         "hazardType": "fire",
         "hazardTags": [
-          "wiring abrasion",
-          "short circuit"
+          "wiring",
+          "short-circuit"
         ],
         "recallDomain": "vehicle",
         "audience": [
           "vehicle-users"
         ],
-        "confidence": 0.97,
+        "confidence": 0.95,
         "needsReview": false,
-        "reason": "A Ford Bronco passenger vehicle may develop an engine-compartment wiring short circuit and fire due to inadequate abrasion protection.",
+        "reason": "The Ford Bronco wiring may abrade, expose internal wires, and cause a short circuit and fire.",
         "evidenceFields": [
           "title",
           "productNames",
           "brandNames",
           "hazard",
           "description",
-          "identifiers"
+          "rawSourceCategory"
         ],
         "taxonomyVersion": "recall-taxonomy-v2",
         "method": "llm",
@@ -77928,7 +77928,7 @@
       "recordId": "fr-rappelconso-sr/03273/26",
       "source": "FR_RAPPELCONSO",
       "title": "porsche - 911, gt4, spyder voiture particulière.",
-      "recallDate": "2026-11-26",
+      "recallDate": "2026-12-01",
       "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/50109/rapex",
       "success": true,
       "failed": false,
@@ -77938,8 +77938,8 @@
         "productType": "passenger-vehicle",
         "hazardType": "injury",
         "hazardTags": [
-          "wheel bolt defect",
-          "wheel detachment"
+          "wheel-detachment",
+          "crash"
         ],
         "recallDomain": "vehicle",
         "audience": [
@@ -77947,13 +77947,14 @@
         ],
         "confidence": 0.95,
         "needsReview": false,
-        "reason": "Defective wheel bolts may cause the Porsche wheel locking nut to break and the wheel to detach.",
+        "reason": "Defective wheel bolts on the Porsche 911, GT4, and Spyder may cause a wheel to detach, increasing accident and injury risk.",
         "evidenceFields": [
           "title",
           "productNames",
           "brandNames",
           "hazard",
-          "description"
+          "description",
+          "rawSourceCategory"
         ],
         "taxonomyVersion": "recall-taxonomy-v2",
         "method": "llm",
@@ -86425,23 +86426,18 @@
       "recordId": "fr-rappelconso-sr/02999/26",
       "source": "FR_RAPPELCONSO",
       "title": "ford - ranger voiture particulière",
-      "recallDate": "2026-10-23",
+      "recallDate": "2026-12-01",
       "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/50092/rapex",
       "success": true,
       "failed": false,
       "qualityFlags": [],
       "classification": {
-        "taxonomyVersion": "recall-taxonomy-v2",
-        "method": "llm",
-        "model": "gpt-6-luna",
-        "promptVersion": "recall-classifier-v2",
         "productFamily": "vehicles-mobility",
         "productType": "passenger-vehicle",
         "hazardType": "injury",
         "hazardTags": [
-          "airbag deployment failure",
-          "detaching pillar panels",
-          "collision injury"
+          "airbag",
+          "collision"
         ],
         "recallDomain": "vehicle",
         "audience": [
@@ -86449,17 +86445,19 @@
         ],
         "confidence": 0.94,
         "needsReview": false,
-        "reason": "Airbag deployment and detaching pillar panels may reduce occupant protection in a collision.",
+        "reason": "The Ford Ranger airbag and pillar panel defects could reduce occupant protection and increase injury risk in a collision.",
         "evidenceFields": [
           "title",
           "productNames",
           "brandNames",
-          "category",
           "hazard",
           "description",
-          "rawSourceCategory",
-          "identifiers"
-        ]
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
       }
     },
     {
@@ -130369,36 +130367,37 @@
       "recordId": "ca-recalls-82878",
       "source": "CA_RECALLS",
       "title": "Rota Flow Console",
-      "recallDate": "2026-10-29",
+      "recallDate": "2026-12-02",
       "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/rotaflow-console",
       "success": true,
       "failed": false,
       "qualityFlags": [],
       "classification": {
-        "taxonomyVersion": "recall-taxonomy-v2",
-        "method": "llm",
-        "model": "gpt-6-luna",
-        "promptVersion": "recall-classifier-v2",
         "productFamily": "health-personal-care",
         "productType": "medical-device-consumer",
         "hazardType": "quality-defect",
         "hazardTags": [
-          "performance issue",
-          "cardiopulmonary console"
+          "performance"
         ],
         "recallDomain": "medical-health",
         "audience": [
-          "general"
+          "workers"
         ],
-        "confidence": 0.91,
+        "confidence": 0.83,
         "needsReview": false,
-        "reason": "The Rota Flow console is medical cardiopulmonary equipment with a stated performance issue.",
+        "reason": "The RotaFlow Console is identified as a cardiovascular medical device with a performance issue.",
         "evidenceFields": [
           "title",
           "productNames",
+          "brandNames",
+          "category",
           "hazard",
-          "rawSourceCategory"
-        ]
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
       }
     },
     {
@@ -153062,30 +153061,31 @@
       "failed": false,
       "qualityFlags": [],
       "classification": {
-        "taxonomyVersion": "recall-taxonomy-v2",
-        "method": "llm",
-        "model": "gpt-6-luna",
-        "promptVersion": "recall-classifier-v2",
         "productFamily": "baby-kids",
         "productType": "toy",
         "hazardType": "choking",
         "hazardTags": [
-          "detachable small parts"
+          "small-parts",
+          "detachable-parts"
         ],
         "recallDomain": "consumer-product",
         "audience": [
           "children"
         ],
-        "confidence": 0.97,
+        "confidence": 0.96,
         "needsReview": false,
-        "reason": "The musical toy has detachable small parts that could choke a small child.",
+        "reason": "A detachable label on the musical toy is a small part that a child could put in their mouth and choke on.",
         "evidenceFields": [
           "title",
           "productNames",
           "hazard",
           "remedy",
           "rawSourceCategory"
-        ]
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
       }
     },
     {
@@ -153714,16 +153714,12 @@
       "recordId": "eu-safety-gate-10119783",
       "source": "EU_SAFETY_GATE",
       "title": "Dborki - Plastic toy - Safety Gate alert",
-      "recallDate": "2026-11-19",
+      "recallDate": "2026-12-04",
       "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119783",
       "success": true,
       "failed": false,
       "qualityFlags": [],
       "classification": {
-        "taxonomyVersion": "recall-taxonomy-v2",
-        "method": "llm",
-        "model": "gpt-6-luna",
-        "promptVersion": "recall-classifier-v2",
         "productFamily": "baby-kids",
         "productType": "toy",
         "hazardType": "choking",
@@ -153737,13 +153733,18 @@
         ],
         "confidence": 0.96,
         "needsReview": false,
-        "reason": "The plastic crawling toy has small and detachable parts that may cause choking.",
+        "reason": "The toy has detachable small parts that may cause a child to choke.",
         "evidenceFields": [
           "title",
           "productNames",
           "hazard",
+          "remedy",
           "rawSourceCategory"
-        ]
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
       }
     },
     {
@@ -167092,20 +167093,23 @@
         "productType": "toy",
         "hazardType": "choking",
         "hazardTags": [
-          "detachable small parts"
+          "detachable small parts",
+          "choking hazard"
         ],
         "recallDomain": "consumer-product",
         "audience": [
           "children"
         ],
-        "confidence": 0.95,
+        "confidence": 0.97,
         "needsReview": false,
-        "reason": "Small detachable parts on the xylophone may be put in a child's mouth and cause choking.",
+        "reason": "The xylophone has detachable plastic nails and screws that small children could choke on.",
         "evidenceFields": [
           "title",
           "productNames",
-          "hazard",
+          "brandNames",
           "rawSourceCategory",
+          "hazard",
+          "remedy",
           "identifiers"
         ],
         "taxonomyVersion": "recall-taxonomy-v2",
@@ -168555,8 +168559,8 @@
         "productType": "passenger-vehicle",
         "hazardType": "injury",
         "hazardTags": [
-          "airbag inflator",
-          "projectile fragments"
+          "airbag",
+          "inflator fragments"
         ],
         "recallDomain": "vehicle",
         "audience": [
@@ -168564,15 +168568,13 @@
         ],
         "confidence": 0.95,
         "needsReview": false,
-        "reason": "Deteriorating airbag propellant may cause inflator fragments to injure occupants when deployed.",
+        "reason": "Passenger cars have an airbag inflator that may deteriorate and release fragments that injure occupants.",
         "evidenceFields": [
           "title",
           "productNames",
-          "brandNames",
           "hazard",
-          "rawSourceCategory",
-          "source",
-          "identifiers"
+          "remedy",
+          "rawSourceCategory"
         ],
         "taxonomyVersion": "recall-taxonomy-v2",
         "method": "llm",
@@ -168808,24 +168810,26 @@
       "failed": false,
       "qualityFlags": [],
       "classification": {
-        "productFamily": "industrial-workplace",
+        "productFamily": "tools-equipment",
         "productType": "helmet-protective-gear",
         "hazardType": "injury",
         "hazardTags": [
-          "insufficient impact absorption",
-          "head injury"
+          "head-injury",
+          "impact-protection"
         ],
         "recallDomain": "workplace-industrial",
         "audience": [
           "workers"
         ],
-        "confidence": 0.9,
+        "confidence": 0.94,
         "needsReview": false,
-        "reason": "The safety helmet has insufficient impact absorption capacity, with risk of head injury.",
+        "reason": "The safety helmet has insufficient impact absorption capacity and users may suffer head injuries.",
         "evidenceFields": [
           "title",
           "productNames",
+          "brandNames",
           "hazard",
+          "remedy",
           "rawSourceCategory"
         ],
         "taxonomyVersion": "recall-taxonomy-v2",
@@ -170241,20 +170245,21 @@
         "productType": "toy",
         "hazardType": "choking",
         "hazardTags": [
-          "detachable-small-parts",
-          "suction-cups"
+          "small-parts",
+          "detachable-parts"
         ],
         "recallDomain": "consumer-product",
         "audience": [
           "children"
         ],
-        "confidence": 0.97,
+        "confidence": 0.96,
         "needsReview": false,
-        "reason": "The crossbow toy’s suction cups can detach and pose a choking risk to small children.",
+        "reason": "Detachable suction cups on the crossbow toy set are small parts that a child could put in their mouth and choke on.",
         "evidenceFields": [
           "title",
           "productNames",
           "hazard",
+          "remedy",
           "rawSourceCategory"
         ],
         "taxonomyVersion": "recall-taxonomy-v2",
@@ -172650,7 +172655,7 @@
       "recordId": "eu-safety-gate-10119917",
       "source": "EU_SAFETY_GATE",
       "title": "Plastic coverall - Safety Gate alert",
-      "recallDate": "2026-11-26",
+      "recallDate": "2026-12-02",
       "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119917",
       "success": true,
       "failed": false,
@@ -172661,22 +172666,20 @@
         "hazardType": "chemical-exposure",
         "hazardTags": [
           "DEHP",
-          "cadmium",
-          "reproductive harm",
-          "kidney and bone damage"
+          "cadmium"
         ],
-        "recallDomain": "chemical",
+        "recallDomain": "consumer-product",
         "audience": [
           "general"
         ],
-        "confidence": 0.94,
+        "confidence": 0.95,
         "needsReview": false,
-        "reason": "The raincoat contains excessive DEHP and cadmium, which the notice associates with health harms.",
+        "reason": "The adult raincoat contains excessive DEHP and cadmium in its plastic material.",
         "evidenceFields": [
           "title",
           "productNames",
-          "category",
-          "hazard"
+          "hazard",
+          "rawSourceCategory"
         ],
         "taxonomyVersion": "recall-taxonomy-v2",
         "method": "llm",
@@ -173085,7 +173088,7 @@
       "recordId": "eu-safety-gate-10119921",
       "source": "EU_SAFETY_GATE",
       "title": "MKB - Electric toy car - Safety Gate alert",
-      "recallDate": "2026-11-26",
+      "recallDate": "2026-12-02",
       "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119921",
       "success": true,
       "failed": false,
@@ -173095,16 +173098,16 @@
         "productType": "toy",
         "hazardType": "contamination-chemical",
         "hazardTags": [
-          "lead",
-          "environmental-risk"
+          "lead in solder",
+          "environmental risk"
         ],
         "recallDomain": "consumer-product",
         "audience": [
           "children"
         ],
-        "confidence": 0.95,
+        "confidence": 0.94,
         "needsReview": false,
-        "reason": "The electric toy car contains lead in its solder, identified as an environmental risk.",
+        "reason": "The electric toy car contains excessive lead in its solder, identified as an environmental risk.",
         "evidenceFields": [
           "title",
           "productNames",
@@ -173157,35 +173160,32 @@
       "recordId": "eu-safety-gate-10119752",
       "source": "EU_SAFETY_GATE",
       "title": "Xerteam - Fancy-dress costume - Safety Gate alert",
-      "recallDate": "2026-11-26",
+      "recallDate": "2026-12-02",
       "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119752",
       "success": true,
       "failed": false,
       "qualityFlags": [],
       "classification": {
-        "productFamily": "clothing-accessories",
-        "productType": "clothing",
+        "productFamily": "baby-kids",
+        "productType": "child-clothing",
         "hazardType": "entrapment",
         "hazardTags": [
           "long functional cords",
-          "child injury"
+          "injury risk"
         ],
         "recallDomain": "consumer-product",
         "audience": [
           "children"
         ],
-        "confidence": 0.93,
+        "confidence": 0.94,
         "needsReview": false,
-        "reason": "Long cords on the children's costume may become trapped during activities and cause injury.",
+        "reason": "The children's pirate costumes have waist cords that may become trapped during activity and cause injury.",
         "evidenceFields": [
           "title",
           "productNames",
-          "brandNames",
-          "rawSourceCategory",
-          "hazard",
-          "remedy",
           "description",
-          "identifiers"
+          "hazard",
+          "rawSourceCategory"
         ],
         "taxonomyVersion": "recall-taxonomy-v2",
         "method": "llm",
@@ -173425,15 +173425,15 @@
         "productType": "toy",
         "hazardType": "choking",
         "hazardTags": [
-          "detachable metal ring"
+          "detachable small part"
         ],
         "recallDomain": "consumer-product",
         "audience": [
           "children"
         ],
-        "confidence": 0.95,
+        "confidence": 0.96,
         "needsReview": false,
-        "reason": "The keyring's detachable metal ring could be mouthed by a small child and cause choking.",
+        "reason": "The toy keyring has a detachable metal ring that a small child could put in their mouth and choke on.",
         "evidenceFields": [
           "title",
           "productNames",
@@ -173557,7 +173557,7 @@
       "recordId": "eu-safety-gate-10119821",
       "source": "EU_SAFETY_GATE",
       "title": "I TOTAL - Keyring with soft toy - Safety Gate alert",
-      "recallDate": "2026-11-26",
+      "recallDate": "2026-12-02",
       "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119821",
       "success": true,
       "failed": false,
@@ -173567,16 +173567,16 @@
         "productType": "toy",
         "hazardType": "choking",
         "hazardTags": [
-          "detachable metal ring",
-          "accessible fibrous filling"
+          "detachable small part",
+          "accessible filling"
         ],
         "recallDomain": "consumer-product",
         "audience": [
           "children"
         ],
-        "confidence": 0.95,
+        "confidence": 0.96,
         "needsReview": false,
-        "reason": "Detachable ring and accessible filling on the soft toy may be mouthed by a small child and cause choking.",
+        "reason": "The toy keyring has a detachable metal ring and accessible filling that a small child could choke on.",
         "evidenceFields": [
           "title",
           "productNames",
@@ -173737,7 +173737,7 @@
       "recordId": "eu-safety-gate-10119851",
       "source": "EU_SAFETY_GATE",
       "title": "Genesis - Passenger car - Safety Gate alert",
-      "recallDate": "2026-11-26",
+      "recallDate": "2026-12-02",
       "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119851",
       "success": true,
       "failed": false,
@@ -173753,16 +173753,14 @@
         "audience": [
           "vehicle-users"
         ],
-        "confidence": 0.95,
+        "confidence": 0.97,
         "needsReview": false,
-        "reason": "Insufficiently tightened fuel-rail union nuts may cause fuel leakage and increase fire risk in the passenger cars.",
+        "reason": "The passenger cars may leak fuel because fuel rail union nuts are insufficiently tightened, increasing fire risk.",
         "evidenceFields": [
           "title",
           "productNames",
           "brandNames",
-          "category",
           "hazard",
-          "remedy",
           "identifiers"
         ],
         "taxonomyVersion": "recall-taxonomy-v2",
@@ -174414,22 +174412,24 @@
         "productType": "toy",
         "hazardType": "choking",
         "hazardTags": [
-          "detachable small parts"
+          "detachable small parts",
+          "choking hazard"
         ],
         "recallDomain": "consumer-product",
         "audience": [
           "children"
         ],
-        "confidence": 0.98,
+        "confidence": 0.96,
         "needsReview": false,
-        "reason": "The soft toy has detachable small parts that a child could put in their mouth and choke on.",
+        "reason": "The keyring includes a soft toy with detachable small parts that could cause a child to choke.",
         "evidenceFields": [
           "title",
           "productNames",
           "brandNames",
-          "category",
+          "rawSourceCategory",
           "hazard",
-          "description"
+          "remedy",
+          "identifiers"
         ],
         "taxonomyVersion": "recall-taxonomy-v2",
         "method": "llm",
@@ -174451,22 +174451,23 @@
         "productType": "toy",
         "hazardType": "injury",
         "hazardTags": [
-          "excessive LED intensity",
-          "sight damage"
+          "LED light",
+          "eye damage"
         ],
         "recallDomain": "consumer-product",
         "audience": [
           "children"
         ],
-        "confidence": 0.96,
+        "confidence": 0.94,
         "needsReview": false,
-        "reason": "The toy car's LED light is too intense and direct viewing could damage sight.",
+        "reason": "The toy car emits LED light intense enough that direct viewing could damage sight.",
         "evidenceFields": [
           "title",
           "productNames",
-          "category",
+          "rawSourceCategory",
           "hazard",
-          "description"
+          "remedy",
+          "identifiers"
         ],
         "taxonomyVersion": "recall-taxonomy-v2",
         "method": "llm",
@@ -175938,7 +175939,7 @@
       "recordId": "eu-safety-gate-10119918",
       "source": "EU_SAFETY_GATE",
       "title": "Shein - Decorative pastry - Safety Gate alert",
-      "recallDate": "2026-11-27",
+      "recallDate": "2026-12-02",
       "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119918",
       "success": true,
       "failed": false,
@@ -175948,23 +175949,21 @@
         "productType": "household-product",
         "hazardType": "choking",
         "hazardTags": [
-          "food-imitating-product",
-          "magnet-ingestion",
-          "intestinal-injury"
+          "small parts",
+          "magnet ingestion injury"
         ],
         "recallDomain": "consumer-product",
         "audience": [
           "children"
         ],
-        "confidence": 0.97,
+        "confidence": 0.93,
         "needsReview": false,
-        "reason": "The decorative cake magnet may be mistaken for food and poses choking and intestinal injury risks if swallowed.",
+        "reason": "The decorative cake magnet can be mistaken for food and may cause choking or intestinal injury if multiple magnets are swallowed.",
         "evidenceFields": [
           "title",
           "productNames",
-          "category",
           "hazard",
-          "remedy"
+          "rawSourceCategory"
         ],
         "taxonomyVersion": "recall-taxonomy-v2",
         "method": "llm",
@@ -176140,7 +176139,7 @@
       "recordId": "eu-safety-gate-10119873",
       "source": "EU_SAFETY_GATE",
       "title": "Earrings - Safety Gate alert",
-      "recallDate": "2026-11-27",
+      "recallDate": "2026-12-02",
       "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119873",
       "success": true,
       "failed": false,
@@ -176155,20 +176154,17 @@
         ],
         "recallDomain": "consumer-product",
         "audience": [
-          "general",
-          "children",
-          "pregnant-people"
+          "general"
         ],
         "confidence": 0.96,
         "needsReview": false,
-        "reason": "The earrings contain excessive lead and cadmium, which can harm health and affect children or unborn children.",
+        "reason": "The earrings contain excessive lead and cadmium concentrations associated with health harms.",
         "evidenceFields": [
           "title",
           "productNames",
-          "category",
           "hazard",
-          "remedy",
-          "identifiers"
+          "identifiers",
+          "rawSourceCategory"
         ],
         "taxonomyVersion": "recall-taxonomy-v2",
         "method": "llm",
@@ -176382,7 +176378,7 @@
       "recordId": "fr-rappelconso-sr/03448/26",
       "source": "FR_RAPPELCONSO",
       "title": "lexus and toyota - 4runner, avensis, corolla, sequoia, gx460, is convert, is350/250, is-f , sc430 voiture particulière",
-      "recallDate": "2026-11-27",
+      "recallDate": "2026-12-02",
       "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/50115/rapex",
       "success": true,
       "failed": false,
@@ -176392,22 +176388,23 @@
         "productType": "passenger-vehicle",
         "hazardType": "injury",
         "hazardTags": [
-          "airbag inflator rupture",
-          "projectile fragments"
+          "airbag",
+          "projectile"
         ],
         "recallDomain": "vehicle",
         "audience": [
           "vehicle-users"
         ],
-        "confidence": 0.94,
+        "confidence": 0.95,
         "needsReview": false,
-        "reason": "The listed Toyota and Lexus passenger cars have an airbag inflator that may deteriorate and send fragments into the vehicle when deployed.",
+        "reason": "The listed Toyota and Lexus passenger cars have an airbag inflator defect that could injure occupants with fragments.",
         "evidenceFields": [
           "title",
           "productNames",
           "brandNames",
           "hazard",
-          "description"
+          "description",
+          "rawSourceCategory"
         ],
         "taxonomyVersion": "recall-taxonomy-v2",
         "method": "llm",
@@ -178455,8 +178452,8 @@
       "recordId": "fr-rappelconso-2026-11-0209",
       "source": "FR_RAPPELCONSO",
       "title": "artist - plaque de decoupe",
-      "recallDate": "2026-11-30",
-      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24204/interne",
+      "recallDate": "2026-12-02",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24237/interne",
       "success": true,
       "failed": false,
       "qualityFlags": [],
@@ -178466,20 +178463,22 @@
         "hazardType": "chemical-exposure",
         "hazardTags": [
           "DEHP",
-          "reproductive toxicant"
+          "reproductive toxicity"
         ],
-        "recallDomain": "consumer-product",
+        "recallDomain": "chemical",
         "audience": [
           "general"
         ],
-        "confidence": 0.91,
+        "confidence": 0.86,
         "needsReview": false,
-        "reason": "The cutting mat contains DEHP above the permitted concentration, presenting a chemical exposure concern.",
+        "reason": "The cutting mat contains DEHP above the stated threshold for the plasticized material.",
         "evidenceFields": [
           "title",
           "productNames",
           "hazard",
-          "description"
+          "description",
+          "remedy",
+          "identifiers"
         ],
         "taxonomyVersion": "recall-taxonomy-v2",
         "method": "llm",
@@ -179050,25 +179049,28 @@
       "recordId": "eu-safety-gate-10119468",
       "source": "EU_SAFETY_GATE",
       "title": "Hand soap - Safety Gate alert",
-      "recallDate": "2026-12-01",
+      "recallDate": "2026-12-02",
       "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119468",
       "success": true,
       "failed": false,
       "qualityFlags": [],
       "classification": {
         "productFamily": "health-personal-care",
-        "productType": "personal-care-product",
+        "productType": "hygiene-product",
         "hazardType": "contamination-pathogen",
         "hazardTags": [
-          "bacterial-contamination"
+          "microbiological-contamination",
+          "pseudomonas-aeruginosa",
+          "klebsiella-oxytoca"
         ],
         "recallDomain": "consumer-product",
         "audience": [
-          "general"
+          "general",
+          "elderly"
         ],
-        "confidence": 0.94,
+        "confidence": 0.92,
         "needsReview": false,
-        "reason": "The hand soap is contaminated with potentially harmful bacteria.",
+        "reason": "The hand soap is microbiologically contaminated with bacteria that may cause illness, especially in immunocompromised consumers.",
         "evidenceFields": [
           "title",
           "productNames",
@@ -179157,7 +179159,7 @@
       "recordId": "eu-safety-gate-10119687",
       "source": "EU_SAFETY_GATE",
       "title": "Squeeze toy - Safety Gate alert",
-      "recallDate": "2026-12-01",
+      "recallDate": "2026-12-02",
       "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119687",
       "success": true,
       "failed": false,
@@ -179167,7 +179169,8 @@
         "productType": "toy",
         "hazardType": "choking",
         "hazardTags": [
-          "detachable-magnets",
+          "small-parts",
+          "magnets",
           "intestinal-injury"
         ],
         "recallDomain": "consumer-product",
@@ -179176,7 +179179,7 @@
         ],
         "confidence": 0.97,
         "needsReview": false,
-        "reason": "The toy's detachable magnets and food-like appearance may cause choking or internal injury if swallowed.",
+        "reason": "The squeeze toy resembles food and contains detachable high-flux magnets that pose choking and intestinal injury risks.",
         "evidenceFields": [
           "title",
           "productNames",
@@ -179267,7 +179270,7 @@
       "recordId": "eu-safety-gate-10119976",
       "source": "EU_SAFETY_GATE",
       "title": "NG - Eau de toilette - Safety Gate alert",
-      "recallDate": "2026-12-01",
+      "recallDate": "2026-12-02",
       "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119976",
       "success": true,
       "failed": false,
@@ -179277,18 +179280,16 @@
         "productType": "cosmetic",
         "hazardType": "chemical-exposure",
         "hazardTags": [
-          "prohibited cosmetic ingredient",
-          "reproductive harm",
-          "unborn child harm",
+          "prohibited BMHCA",
           "skin sensitisation"
         ],
         "recallDomain": "chemical",
         "audience": [
-          "pregnant-people"
+          "general"
         ],
-        "confidence": 0.94,
+        "confidence": 0.95,
         "needsReview": false,
-        "reason": "The eau de toilette contains prohibited BMHCA, which may harm reproduction and the unborn child and cause skin sensitisation.",
+        "reason": "The eau de toilette contains prohibited BMHCA, which may harm health and cause skin sensitisation.",
         "evidenceFields": [
           "title",
           "productNames",
@@ -179418,7 +179419,7 @@
       "recordId": "eu-safety-gate-10119880",
       "source": "EU_SAFETY_GATE",
       "title": "Night light - Safety Gate alert",
-      "recallDate": "2026-12-01",
+      "recallDate": "2026-12-02",
       "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119880",
       "success": true,
       "failed": false,
@@ -179428,16 +179429,16 @@
         "productType": "lighting",
         "hazardType": "contamination-chemical",
         "hazardTags": [
-          "excessive lead in solder",
+          "lead in solder",
           "environmental risk"
         ],
         "recallDomain": "consumer-product",
         "audience": [
           "general"
         ],
-        "confidence": 0.91,
+        "confidence": 0.89,
         "needsReview": false,
-        "reason": "The night light has excessive lead in its solder, identified as an environmental risk.",
+        "reason": "The night light's solder contains excessive lead, which the notice identifies as an environmental risk.",
         "evidenceFields": [
           "title",
           "productNames",
@@ -179491,7 +179492,7 @@
       "recordId": "eu-safety-gate-10120017",
       "source": "EU_SAFETY_GATE",
       "title": "LUCA BOSSI - Perfume - Safety Gate alert",
-      "recallDate": "2026-12-01",
+      "recallDate": "2026-12-02",
       "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120017",
       "success": true,
       "failed": false,
@@ -179501,26 +179502,21 @@
         "productType": "cosmetic",
         "hazardType": "chemical-exposure",
         "hazardTags": [
-          "prohibited cosmetic ingredient",
-          "reproductive harm",
+          "prohibited BMHCA",
           "skin sensitisation"
         ],
-        "recallDomain": "consumer-product",
+        "recallDomain": "chemical",
         "audience": [
-          "general",
-          "pregnant-people"
+          "general"
         ],
-        "confidence": 0.94,
+        "confidence": 0.95,
         "needsReview": false,
-        "reason": "The perfume contains prohibited BMHCA, which may harm reproduction and cause skin sensitisation.",
+        "reason": "The perfume contains prohibited BMHCA, which may harm health and cause skin sensitisation.",
         "evidenceFields": [
           "title",
           "productNames",
-          "brandNames",
-          "rawSourceCategory",
           "hazard",
-          "remedy",
-          "identifiers"
+          "rawSourceCategory"
         ],
         "taxonomyVersion": "recall-taxonomy-v2",
         "method": "llm",
@@ -179683,7 +179679,7 @@
       "recordId": "eu-safety-gate-10119971",
       "source": "EU_SAFETY_GATE",
       "title": "NG - Eau de toilette - Safety Gate alert",
-      "recallDate": "2026-12-01",
+      "recallDate": "2026-12-02",
       "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119971",
       "success": true,
       "failed": false,
@@ -179693,18 +179689,16 @@
         "productType": "cosmetic",
         "hazardType": "chemical-exposure",
         "hazardTags": [
-          "prohibited cosmetic ingredient",
-          "reproductive harm",
-          "unborn child harm",
+          "prohibited BMHCA",
           "skin sensitisation"
         ],
         "recallDomain": "chemical",
         "audience": [
-          "pregnant-people"
+          "general"
         ],
-        "confidence": 0.94,
+        "confidence": 0.95,
         "needsReview": false,
-        "reason": "The eau de toilette contains prohibited BMHCA, which may harm reproduction and the unborn child and cause skin sensitisation.",
+        "reason": "The eau de toilette contains prohibited BMHCA, which may harm health and cause skin sensitisation.",
         "evidenceFields": [
           "title",
           "productNames",
@@ -180033,13 +180027,13 @@
       "recordId": "eu-safety-gate-10119782",
       "source": "EU_SAFETY_GATE",
       "title": "Trampoline - Safety Gate alert",
-      "recallDate": "2026-12-01",
+      "recallDate": "2026-12-02",
       "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119782",
       "success": true,
       "failed": false,
       "qualityFlags": [],
       "classification": {
-        "productFamily": "sports-outdoor",
+        "productFamily": "baby-kids",
         "productType": "exercise-equipment",
         "hazardType": "fall",
         "hazardTags": [
@@ -180048,16 +180042,17 @@
         ],
         "recallDomain": "consumer-product",
         "audience": [
+          "infants",
           "children"
         ],
-        "confidence": 0.94,
+        "confidence": 0.9,
         "needsReview": false,
-        "reason": "The toddler trampoline slips easily and may cause falls and injuries.",
+        "reason": "The trampoline is intended for toddlers and can slip, causing a user to fall and suffer injury.",
         "evidenceFields": [
           "title",
           "productNames",
-          "hazard",
-          "rawSourceCategory"
+          "description",
+          "hazard"
         ],
         "taxonomyVersion": "recall-taxonomy-v2",
         "method": "llm",
@@ -180215,7 +180210,7 @@
       "recordId": "eu-safety-gate-10119757",
       "source": "EU_SAFETY_GATE",
       "title": "LANJUE - Pilates ball - Safety Gate alert",
-      "recallDate": "2026-12-01",
+      "recallDate": "2026-12-02",
       "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119757",
       "success": true,
       "failed": false,
@@ -180228,17 +180223,18 @@
           "DIBP",
           "phthalate"
         ],
-        "recallDomain": "consumer-product",
+        "recallDomain": "chemical",
         "audience": [
-          "children"
+          "general"
         ],
-        "confidence": 0.95,
+        "confidence": 0.94,
         "needsReview": false,
-        "reason": "The Pilates ball contains excessive DIBP, which may harm reproductive health, including in children.",
+        "reason": "The Pilates ball contains excessive DIBP, a phthalate that may harm reproductive health.",
         "evidenceFields": [
           "title",
           "productNames",
           "hazard",
+          "remedy",
           "rawSourceCategory"
         ],
         "taxonomyVersion": "recall-taxonomy-v2",
@@ -180288,7 +180284,7 @@
       "recordId": "eu-safety-gate-10119861",
       "source": "EU_SAFETY_GATE",
       "title": "I TOTAL - Soft toy pillow - Safety Gate alert",
-      "recallDate": "2026-12-01",
+      "recallDate": "2026-12-02",
       "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119861",
       "success": true,
       "failed": false,
@@ -180298,16 +180294,15 @@
         "productType": "toy",
         "hazardType": "choking",
         "hazardTags": [
-          "accessible fibrous filling",
-          "weak seams"
+          "accessible fibrous filling"
         ],
         "recallDomain": "consumer-product",
         "audience": [
           "children"
         ],
-        "confidence": 0.95,
+        "confidence": 0.96,
         "needsReview": false,
-        "reason": "The soft toy pillow has accessible fibrous filling that a small child could choke on.",
+        "reason": "The soft toy pillow has accessible filling that a small child could choke on.",
         "evidenceFields": [
           "title",
           "productNames",
@@ -180746,6 +180741,4745 @@
           "productNames",
           "hazard",
           "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "cpsc-27116",
+      "source": "CPSC",
+      "title": "Fantasia Trading Recalls AnkerWork Speakers Due to Risk of Serious Injury from Overheating and Fire Hazards",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://cpsc.gov/Recalls/2027/Fantasia-Trading-Recalls-AnkerWork-Speakers-Due-to-Risk-of-Serious-Injury-from-Overheating-and-Fire-Hazards",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "electronics-batteries",
+        "productType": "electronics-other",
+        "hazardType": "fire",
+        "hazardTags": [
+          "lithium-ion battery",
+          "overheating"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.96,
+        "needsReview": false,
+        "reason": "Portable conference speakers have lithium-ion batteries that can overheat and pose a fire hazard.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "description",
+          "hazard",
+          "remedy"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "cpsc-27112",
+      "source": "CPSC",
+      "title": "Harppa Expands Recall of Convertible High Chairs Due to Risk of Serious Injury or Death from Fall and Entrapment Hazards; Violate Mandatory Standard for High Chairs",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://cpsc.gov/Recalls/2027/Harppa-Expands-Recall-of-Convertible-High-Chairs-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-High-Chairs",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "baby-kids",
+        "productType": "child-furniture",
+        "hazardType": "fall",
+        "hazardTags": [
+          "entrapment",
+          "high chair standard"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "infants",
+          "children"
+        ],
+        "confidence": 0.92,
+        "needsReview": false,
+        "reason": "Convertible high chairs are recalled for fall and entrapment risks and mandatory standard violations.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "description",
+          "hazard",
+          "remedy"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "cpsc-27117",
+      "source": "CPSC",
+      "title": "Hunt Arsenal Recalls Climbing Stick Aiders Due to Risk of Serious Injury or Death from Fall Hazard",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://cpsc.gov/Recalls/2027/Hunt-Arsenal-Recalls-Climbing-Stick-Aiders-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "sports-outdoor",
+        "productType": "camping-outdoor",
+        "hazardType": "fall",
+        "hazardTags": [
+          "climbing equipment",
+          "support rope failure"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "outdoor-users"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "Climbing stick aiders can break during use and cause a fall.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "description",
+          "hazard",
+          "remedy"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "cpsc-27115",
+      "source": "CPSC",
+      "title": "LeMieux Recalls Children’s Horseback Riding Stirrups Due to Risk of Serious Injury from Fall Hazard",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://cpsc.gov/Recalls/2027/LeMieux-Recalls-Childrens-Horseback-Riding-Stirrups-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "sports-outdoor",
+        "productType": "sports-other",
+        "hazardType": "fall",
+        "hazardTags": [
+          "riding stirrup",
+          "failure to release"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "children",
+          "outdoor-users"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "Junior riding stirrups can fail to release the rider's foot during a fall.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "description",
+          "hazard",
+          "remedy"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "cpsc-27102",
+      "source": "CPSC",
+      "title": "Teton Outfitters Recalls 509 and 509 for Polaris Youth Tactical 2.0 Helmets Due to Risk of Serious Injury from Lead Exposure; Violate Federal Lead Content Ban",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://cpsc.gov/Recalls/2027/Teton-Outfitters-Recalls-509-and-509-for-Polaris-Youth-Tactical-2-0-Helmets-Due-to-Risk-of-Serious-Injury-from-Lead-Exposure-Violate-Federal-Lead-Content-Ban",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "sports-outdoor",
+        "productType": "helmet-protective-gear",
+        "hazardType": "chemical-exposure",
+        "hazardTags": [
+          "lead",
+          "lead exposure"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "children"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "Youth helmets have lead in the eye port gasket that exceeds the federal content limit.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "description",
+          "hazard",
+          "remedy"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "cpsc-27113",
+      "source": "CPSC",
+      "title": "Yucenan Recalls Sonew Hair Dryers Due to Risk of Serious Injury or Death from Shock and Electrocution; Violate Federal Regulations for Hairdryers",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://cpsc.gov/Recalls/2027/Yucenan-Recalls-Sonew-Hair-Dryers-Due-To-Risk-of-Serious-Injury-or-Death-from-Shock-and-Electrocution-Violate-Federal-Regulations-for-Hairdryers",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "electronics-batteries",
+        "productType": "personal-care-product",
+        "hazardType": "electric-shock",
+        "hazardTags": [
+          "electrocution",
+          "immersion protection",
+          "regulatory violation"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.93,
+        "needsReview": false,
+        "reason": "Hair dryer brushes lack an immersion protection device, creating a shock and electrocution hazard.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "description",
+          "hazard",
+          "remedy"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0010",
+      "source": "FR_RAPPELCONSO",
+      "title": "leclerc dainville - roulade pistache fe",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24235/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "snacks-bakery",
+        "hazardType": "contamination-chemical",
+        "hazardTags": [
+          "aflatoxins",
+          "pistachio"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "Roulade pistache is recalled for aflatoxin B1 contamination in pistachios.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "description",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0022",
+      "source": "FR_RAPPELCONSO",
+      "title": "la ferme d'aurélie - rillettes de volaille",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24249/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "meat-seafood",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "clostridium-botulinum",
+          "botulism"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "Poultry rillettes are recalled for Clostridium botulinum contamination risk.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0027",
+      "source": "FR_RAPPELCONSO",
+      "title": "the concept factory - peluche renard swiigo - 20 cm",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24254/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "baby-kids",
+        "productType": "toy",
+        "hazardType": "suffocation",
+        "hazardTags": [
+          "seam-failure",
+          "stuffing-accessible"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "children"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "The plush fox toy has a seam that can fail and expose fibrous stuffing, creating a suffocation risk.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "description",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0013",
+      "source": "FR_RAPPELCONSO",
+      "title": "christophe hay collection privé - fabrication boeuf wagyu",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24239/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "meat-seafood",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "biological-contaminant",
+          "wagyu"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.91,
+        "needsReview": false,
+        "reason": "Wagyu meat products are recalled for a biological contamination risk.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0023",
+      "source": "FR_RAPPELCONSO",
+      "title": "la ferme d'aurélie - terrines et rillettes de limousine",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24250/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "meat-seafood",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "clostridium-botulinum",
+          "botulism"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "Beef terrines and rillettes are recalled for Clostridium botulinum contamination risk.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0015",
+      "source": "FR_RAPPELCONSO",
+      "title": "la ferme d'aurélie - plats cuisinés de volaille",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24242/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "meat-seafood",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "clostridium-botulinum",
+          "botulism"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.96,
+        "needsReview": false,
+        "reason": "Prepared poultry dishes are recalled for Clostridium botulinum contamination risk.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0016",
+      "source": "FR_RAPPELCONSO",
+      "title": "la ferme d'aurélie - plats cuisinés de boeuf",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24243/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "meat-seafood",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "clostridium-botulinum",
+          "botulism"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.96,
+        "needsReview": false,
+        "reason": "Prepared beef dishes are recalled for Clostridium botulinum contamination risk.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0019",
+      "source": "FR_RAPPELCONSO",
+      "title": "gaec des bio pres - jambon cuit",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24246/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "meat-seafood",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "listeria-monocytogenes",
+          "listeriosis"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general",
+          "pregnant-people"
+        ],
+        "confidence": 0.96,
+        "needsReview": false,
+        "reason": "Cooked ham is recalled due to the presence of Listeria monocytogenes.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0014",
+      "source": "FR_RAPPELCONSO",
+      "title": "le palet de provence - le croustillou reblochon lardon",
+      "recallDate": "2026-12-02",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24240/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "snacks-bakery",
+        "hazardType": "allergen",
+        "hazardTags": [
+          "undeclared-gluten"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "allergy-sensitive-consumers"
+        ],
+        "confidence": 0.96,
+        "needsReview": false,
+        "reason": "The reblochon and bacon croustillou contains undeclared gluten.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "description",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0017",
+      "source": "FR_RAPPELCONSO",
+      "title": "vendu par supermarches match jarny - filet de saumon",
+      "recallDate": "2026-12-02",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24244/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "meat-seafood",
+        "hazardType": "labeling-error",
+        "hazardTags": [
+          "incorrect-use-by-date"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.93,
+        "needsReview": false,
+        "reason": "The salmon fillet was labeled with an incorrect use-by date.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "description",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0020",
+      "source": "FR_RAPPELCONSO",
+      "title": "la ferme de charlin - tartinables, lentilles et pois chiches cuisinés",
+      "recallDate": "2026-12-02",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24247/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "packaged-food",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "clostridium-botulinum",
+          "biological-contaminant",
+          "botulism"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.96,
+        "needsReview": false,
+        "reason": "Prepared spreads, lentils and chickpeas are recalled for Clostridium botulinum and other biological contamination risks.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "description",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0011",
+      "source": "FR_RAPPELCONSO",
+      "title": "la ferme de charlin - tartinables, lentilles et pois chiches cuisinés",
+      "recallDate": "2026-12-02",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24236/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "packaged-food",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "clostridium-botulinum",
+          "biological-contaminant",
+          "botulism"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.96,
+        "needsReview": false,
+        "reason": "Prepared spreads, lentils and chickpeas are recalled for Clostridium botulinum and other biological contamination risks.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "description",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-11-0227",
+      "source": "FR_RAPPELCONSO",
+      "title": "grc - nettoyant store exterieur - nettoyant degraissant support sensible",
+      "recallDate": "2026-12-02",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24222/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "chemicals-cleaning",
+        "productType": "cleaning-product",
+        "hazardType": "chemical-exposure",
+        "hazardTags": [
+          "corrosive",
+          "high-ph"
+        ],
+        "recallDomain": "chemical",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The exterior awning cleaner has a high pH and is described as corrosive to skin.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "description",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0004",
+      "source": "FR_RAPPELCONSO",
+      "title": "daco bello - mélange salade la croquante",
+      "recallDate": "2026-12-02",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24229/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "food-other",
+        "hazardType": "chemical-exposure",
+        "hazardTags": [
+          "pesticide-residues",
+          "exceeds-legal-limits"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.96,
+        "needsReview": false,
+        "reason": "The salad mix exceeds permitted pesticide limits.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "description",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0003",
+      "source": "FR_RAPPELCONSO",
+      "title": "imobile - chargeur secteur 15 v / 1,2 a pour tablettes asus eee pad transformer",
+      "recallDate": "2026-12-02",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24228/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "electronics-batteries",
+        "productType": "charger",
+        "hazardType": "electric-shock",
+        "hazardTags": [
+          "fire-risk"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.97,
+        "needsReview": false,
+        "reason": "The tablet charger presents electric shock and fire risks.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "description",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0007",
+      "source": "FR_RAPPELCONSO",
+      "title": "locomocean - figurine canard lumineux",
+      "recallDate": "2026-12-02",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24232/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "baby-kids",
+        "productType": "toy",
+        "hazardType": "suffocation",
+        "hazardTags": [
+          "burn-risk",
+          "toy-regulatory-noncompliance"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "children"
+        ],
+        "confidence": 0.88,
+        "needsReview": false,
+        "reason": "The illuminated duck figurines are toys with reported suffocation and burn hazards.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0018",
+      "source": "FR_RAPPELCONSO",
+      "title": "asiwo - scooter sous-marin manta",
+      "recallDate": "2026-12-04",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24245/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "vehicles-mobility",
+        "productType": "scooter",
+        "hazardType": "fire",
+        "hazardTags": [
+          "battery-overheating",
+          "water ingress"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "outdoor-users"
+        ],
+        "confidence": 0.91,
+        "needsReview": false,
+        "reason": "The underwater scooter has a cracked electronics housing that may admit water and heat or ignite its battery.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "description",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0049",
+      "source": "FR_RAPPELCONSO",
+      "title": "carte nature - salade équilibre aux lentilles vertes et tofu",
+      "recallDate": "2026-12-04",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24276/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "packaged-food",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "listeria"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general",
+          "pregnant-people"
+        ],
+        "confidence": 0.96,
+        "needsReview": false,
+        "reason": "The packaged lentil and tofu salad recall cites detection of Listeria monocytogenes.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0047",
+      "source": "FR_RAPPELCONSO",
+      "title": "sans marque - crevettes roses cuites 40/60",
+      "recallDate": "2026-12-04",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24274/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "meat-seafood",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "listeria"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general",
+          "pregnant-people"
+        ],
+        "confidence": 0.96,
+        "needsReview": false,
+        "reason": "The cooked shrimp recall cites the presence of Listeria monocytogenes.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0028",
+      "source": "FR_RAPPELCONSO",
+      "title": "framages bach - buchette cendre",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24255/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "dairy",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "Listeria monocytogenes",
+          "listeriosis"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general",
+          "pregnant-people"
+        ],
+        "confidence": 0.96,
+        "needsReview": false,
+        "reason": "The recalled cheese product is identified with Listeria monocytogenes contamination.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "description",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0029",
+      "source": "FR_RAPPELCONSO",
+      "title": "gaec le boel - rillette de volailles",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24256/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "meat-seafood",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "clostridium botulinum",
+          "botulism"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.96,
+        "needsReview": false,
+        "reason": "The poultry rillettes are recalled for Clostridium botulinum contamination.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0073",
+      "source": "FR_RAPPELCONSO",
+      "title": "sans marque - viandes et abats de bœuf ( hampes, onglets, langues, bavettes, filets) au rayon boucherie",
+      "recallDate": "2026-12-04",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24300/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "meat-seafood",
+        "hazardType": "contamination-chemical",
+        "hazardTags": [
+          "chemical contaminants"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.9,
+        "needsReview": false,
+        "reason": "Beef cuts and offal are recalled due to suspected chemical contaminants.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0069",
+      "source": "FR_RAPPELCONSO",
+      "title": "la ferme de la faubonnière - tripes de boeuf",
+      "recallDate": "2026-12-04",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24296/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "meat-seafood",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "botulism",
+          "Clostridium botulinum"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "Beef tripe in a glass jar is recalled because of Clostridium botulinum contamination.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0031",
+      "source": "FR_RAPPELCONSO",
+      "title": "la fleur aux becs - légumes d'été poêlés et tomates cerises",
+      "recallDate": "2026-12-04",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24258/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "food-other",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "packaging seal defect",
+          "pasteurization process defect"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.88,
+        "needsReview": false,
+        "reason": "The vegetables and cherry tomatoes have packaging seal and pasteurization process defects that compromise sanitary guarantees.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0030",
+      "source": "FR_RAPPELCONSO",
+      "title": "la fleur aux becs - poêlée de légumes d'été",
+      "recallDate": "2026-12-04",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24257/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "food-other",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "packaging seal defect",
+          "pasteurization process defect"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.88,
+        "needsReview": false,
+        "reason": "The vegetable sauté has packaging seal and pasteurization process defects that compromise sanitary guarantees.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0032",
+      "source": "FR_RAPPELCONSO",
+      "title": "la fleur aux becs - coulis de tomates aux légumes d'été",
+      "recallDate": "2026-12-04",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24259/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "packaged-food",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "packaging seal defect",
+          "pasteurization process defect"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.88,
+        "needsReview": false,
+        "reason": "The tomato coulis has packaging seal and pasteurization process defects that compromise sanitary guarantees.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0033",
+      "source": "FR_RAPPELCONSO",
+      "title": "la fleur aux becs - tomates cerises nature",
+      "recallDate": "2026-12-04",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24260/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "food-other",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "packaging seal defect",
+          "pasteurization process defect"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.88,
+        "needsReview": false,
+        "reason": "The cherry tomatoes have packaging seal and pasteurization process defects that compromise sanitary guarantees.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0059",
+      "source": "FR_RAPPELCONSO",
+      "title": "délices de sologne - tête de veau",
+      "recallDate": "2026-12-04",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24286/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "meat-seafood",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "botulism",
+          "Clostridium botulinum"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "Veal head in a glass jar is recalled because of Clostridium botulinum contamination.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0060",
+      "source": "FR_RAPPELCONSO",
+      "title": "délices de sologne - cépes de sologne et tartinade de cépes",
+      "recallDate": "2026-12-04",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24287/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "food-other",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "botulism",
+          "Clostridium botulinum"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "Mushroom products are recalled because of Clostridium botulinum contamination.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0061",
+      "source": "FR_RAPPELCONSO",
+      "title": "délices de sologne - rillettes d'esturgeon",
+      "recallDate": "2026-12-04",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24288/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "meat-seafood",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "botulism",
+          "Clostridium botulinum"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "Sturgeon rillettes are recalled because of Clostridium botulinum contamination.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0057",
+      "source": "FR_RAPPELCONSO",
+      "title": "délices de sologne - poulet aux écrevisses",
+      "recallDate": "2026-12-04",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24284/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "packaged-food",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "Clostridium botulinum",
+          "botulism"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The chicken and crayfish prepared dish is associated with Clostridium botulinum contamination.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0055",
+      "source": "FR_RAPPELCONSO",
+      "title": "délices de sologne - plats cuisinés à base de gibier delices de sologne",
+      "recallDate": "2026-12-04",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24282/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "packaged-food",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "Clostridium botulinum",
+          "botulism"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The game meat prepared dishes are associated with Clostridium botulinum contamination.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0046",
+      "source": "FR_RAPPELCONSO",
+      "title": "u - bain de bouche classique fraîcheur u flacon 500ml",
+      "recallDate": "2026-12-04",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24273/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "health-personal-care",
+        "productType": "hygiene-product",
+        "hazardType": "quality-defect",
+        "hazardTags": [
+          "organoleptic change",
+          "bitter persistent taste"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.9,
+        "needsReview": false,
+        "reason": "The mouthwash recall cites an organoleptic defect causing a persistent bitter taste.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0054",
+      "source": "FR_RAPPELCONSO",
+      "title": "délices de sologne - rillettes délices de sologne",
+      "recallDate": "2026-12-04",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24281/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "meat-seafood",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "Clostridium botulinum",
+          "botulism"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The meat rillettes are associated with Clostridium botulinum contamination.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0050",
+      "source": "FR_RAPPELCONSO",
+      "title": "délices de sologne - terrines délices de sologne",
+      "recallDate": "2026-12-04",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24277/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "meat-seafood",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "Clostridium botulinum",
+          "botulism"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The meat terrines are associated with Clostridium botulinum contamination.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0041",
+      "source": "FR_RAPPELCONSO",
+      "title": "gummies - bonbons",
+      "recallDate": "2026-12-04",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24268/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "snacks-bakery",
+        "hazardType": "regulatory-noncompliance",
+        "hazardTags": [
+          "unauthorized additives",
+          "unauthorized flavorings"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The candy recall cites unauthorized additives and flavorings.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0026",
+      "source": "FR_RAPPELCONSO",
+      "title": "earl frederic jaffre - saucisses lentilles",
+      "recallDate": "2026-12-04",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24253/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "meat-seafood",
+        "hazardType": "contamination-chemical",
+        "hazardTags": [
+          "exceeded safety thresholds"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.79,
+        "needsReview": false,
+        "reason": "Sausages with lentils are recalled due to exceeded safety thresholds, with no contaminant specified.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0025",
+      "source": "FR_RAPPELCONSO",
+      "title": "earl frederic jaffre - chili con carne",
+      "recallDate": "2026-12-04",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24252/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "packaged-food",
+        "hazardType": "contamination-chemical",
+        "hazardTags": [
+          "exceeded safety thresholds"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.79,
+        "needsReview": false,
+        "reason": "Chili con carne is recalled due to exceeded safety thresholds, with no contaminant specified.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0024",
+      "source": "FR_RAPPELCONSO",
+      "title": "earl frederic jaffre - rillette de boeuf",
+      "recallDate": "2026-12-04",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24251/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "meat-seafood",
+        "hazardType": "contamination-chemical",
+        "hazardTags": [
+          "exceeded safety thresholds"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.79,
+        "needsReview": false,
+        "reason": "Beef rillettes are recalled due to exceeded safety thresholds, with no contaminant specified.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0021",
+      "source": "FR_RAPPELCONSO",
+      "title": "la ferme d'aurélie - terrines de volaille",
+      "recallDate": "2026-12-04",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24248/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "meat-seafood",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "Clostridium botulinum",
+          "botulism"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The poultry terrines are associated with Clostridium botulinum contamination.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0045",
+      "source": "FR_RAPPELCONSO",
+      "title": "la ferme de la faubonnière - graisse de canard",
+      "recallDate": "2026-12-04",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24272/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "food-other",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "Clostridium botulinum",
+          "botulism"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "Duck fat is associated with Clostridium botulinum contamination.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0042",
+      "source": "FR_RAPPELCONSO",
+      "title": "la ferme de la faubonnière - foie gras de canard",
+      "recallDate": "2026-12-04",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24269/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "meat-seafood",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "Clostridium botulinum",
+          "botulism"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "Duck foie gras is associated with Clostridium botulinum contamination.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0040",
+      "source": "FR_RAPPELCONSO",
+      "title": "la ferme de la faubonnière - rillons de canard",
+      "recallDate": "2026-12-04",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24267/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "meat-seafood",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "Clostridium botulinum",
+          "botulism"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "Duck rillons are associated with Clostridium botulinum contamination.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0039",
+      "source": "FR_RAPPELCONSO",
+      "title": "la ferme de la faubonnière - plats cuisinés ferme de la faubonnière",
+      "recallDate": "2026-12-04",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24266/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "packaged-food",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "Clostridium botulinum",
+          "botulism"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "Prepared dishes are associated with Clostridium botulinum contamination.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0037",
+      "source": "FR_RAPPELCONSO",
+      "title": "la ferme de la faubonnière - conserves à base de confit de canard",
+      "recallDate": "2026-12-04",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24264/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "meat-seafood",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "Clostridium botulinum",
+          "botulism"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "Duck confit preserves are associated with Clostridium botulinum contamination.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0035",
+      "source": "FR_RAPPELCONSO",
+      "title": "la ferme de la faubonnière - terrines de volailles",
+      "recallDate": "2026-12-04",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24262/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "meat-seafood",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "Clostridium botulinum",
+          "botulism"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "Poultry terrines are associated with Clostridium botulinum contamination.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fr-rappelconso-2026-12-0034",
+      "source": "FR_RAPPELCONSO",
+      "title": "la ferme de la faubonnière - rillettes de volailles",
+      "recallDate": "2026-12-04",
+      "sourceUrl": "https://rappel.conso.gouv.fr/fiche-rappel/24261/interne",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "meat-seafood",
+        "hazardType": "contamination-pathogen",
+        "hazardTags": [
+          "Clostridium botulinum",
+          "botulism"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "Poultry rillettes are associated with Clostridium botulinum contamination.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "ca-recalls-83033",
+      "source": "CA_RECALLS",
+      "title": "President's Choice brand Honey Crunchy Cubs Graham Cookies Lunch Box Packs recalled due to rancidity",
+      "recallDate": "2026-12-01",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/president-s-choice-brand-honey-crunchy-cubs-graham-cookies-lunch-box-packs-recalled",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "snacks-bakery",
+        "hazardType": "quality-defect",
+        "hazardTags": [
+          "rancidity"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.9,
+        "needsReview": false,
+        "reason": "The graham cookie packs were recalled due to rancidity.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "description",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "ca-recalls-83032",
+      "source": "CA_RECALLS",
+      "title": "Farm Boy brand Vegan Tikka Masala recalled due to undeclared peanut and sesame",
+      "recallDate": "2026-12-01",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/farm-boy-brand-vegan-tikka-masala-recalled-due-undeclared-peanut-and-sesame",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "packaged-food",
+        "hazardType": "allergen",
+        "hazardTags": [
+          "undeclared-peanut",
+          "undeclared-sesame"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "allergy-sensitive-consumers"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "The vegan tikka masala recall is for undeclared peanut and sesame allergens.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "description",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "ca-recalls-83023",
+      "source": "CA_RECALLS",
+      "title": "JAMP Senna: Affected lot may contain foreign matter (silica-based)",
+      "recallDate": "2026-12-01",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/jamp-senna-affected-lot-may-contain-foreign-matter-silica-based",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "health-personal-care",
+        "productType": "supplement-like-food",
+        "hazardType": "foreign-matter",
+        "hazardTags": [
+          "silica-based-foreign-matter",
+          "senna"
+        ],
+        "recallDomain": "medical-health",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.88,
+        "needsReview": false,
+        "reason": "The JAMP Senna health product may contain silica-based foreign matter.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "description",
+          "identifiers",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "ca-recalls-83037",
+      "source": "CA_RECALLS",
+      "title": "Green Giant brand Cream Style Corn recalled due to pieces of plastic",
+      "recallDate": "2026-12-02",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/green-giant-brand-cream-style-corn-recalled-due-pieces-plastic",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "packaged-food",
+        "hazardType": "foreign-matter",
+        "hazardTags": [
+          "plastic"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "The canned cream style corn is recalled due to pieces of plastic.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "ca-recalls-83036",
+      "source": "CA_RECALLS",
+      "title": "Teva-5 ASA 400mg tablets: Out-of-specification (dissolution)",
+      "recallDate": "2026-12-02",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/teva-5-asa-400mg-tablets-out-specification-dissolution",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "health-personal-care",
+        "productType": "health-personal-care-other",
+        "hazardType": "quality-defect",
+        "hazardTags": [
+          "dissolution",
+          "out-of-specification",
+          "drug"
+        ],
+        "recallDomain": "medical-health",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The Teva-5 ASA tablets are recalled for out-of-specification dissolution.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "ca-recalls-83035",
+      "source": "CA_RECALLS",
+      "title": "Prana Organic brand Chia Love Protein Overnight Chia Oats - Blueberry Muffin recalled due to pieces of sharp woody stems",
+      "recallDate": "2026-12-02",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/prana-organic-brand-chia-love-protein-overnight-chia-oats-blueberry-muffin-recalled",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "packaged-food",
+        "hazardType": "foreign-matter",
+        "hazardTags": [
+          "sharp woody stems"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.96,
+        "needsReview": false,
+        "reason": "The overnight chia oats recall cites pieces of sharp woody stems.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "ca-recalls-83034",
+      "source": "CA_RECALLS",
+      "title": "Hemodialysis Blood Tubing Set",
+      "recallDate": "2026-12-02",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/hemodialysis-blood-tubing-set",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "health-personal-care",
+        "productType": "medical-device-consumer",
+        "hazardType": "quality-defect",
+        "hazardTags": [
+          "hemodialysis",
+          "blood tubing",
+          "performance"
+        ],
+        "recallDomain": "medical-health",
+        "audience": [
+          "unknown"
+        ],
+        "confidence": 0.9,
+        "needsReview": false,
+        "reason": "The hemodialysis blood tubing set is identified as having a performance issue.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "ca-recalls-83030",
+      "source": "CA_RECALLS",
+      "title": "RELX ALPHA-1 Refill Pod and Device Kit recalled due to lack of child-resistant packaging",
+      "recallDate": "2026-12-02",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/relx-alpha-1-refill-pod-and-device-kit-recalled-due-lack-child-resistant-packaging",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "health-personal-care",
+        "productType": "electronic-accessory",
+        "hazardType": "regulatory-noncompliance",
+        "hazardTags": [
+          "vaping product",
+          "child-resistant packaging"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "children"
+        ],
+        "confidence": 0.84,
+        "needsReview": false,
+        "reason": "The RELX refill pod and device kit lacks child-resistant packaging.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "description",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "ca-recalls-83040",
+      "source": "CA_RECALLS",
+      "title": "Transport Canada Recall - 2026564 - FIAT CHRYSLER AUTOMOBILES",
+      "recallDate": "2026-11-30",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2026564-fiat-chrysler-automobiles",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [
+        "needs-review",
+        "unknown-hazard-type"
+      ],
+      "classification": {
+        "productFamily": "vehicles-mobility",
+        "productType": "passenger-vehicle",
+        "hazardType": "unknown",
+        "hazardTags": [
+          "SUV",
+          "lights and instruments"
+        ],
+        "recallDomain": "vehicle",
+        "audience": [
+          "vehicle-users"
+        ],
+        "confidence": 0.78,
+        "needsReview": true,
+        "reason": "The SUV recall cites a lights and instruments issue but provides no specific failure or risk.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory",
+          "brandNames"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "ca-recalls-83039",
+      "source": "CA_RECALLS",
+      "title": "Transport Canada Recall - 2026551 - WINNEBAGO INDUSTRIES",
+      "recallDate": "2026-11-30",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2026551-winnebago-industries",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "vehicles-mobility",
+        "productType": "trailer",
+        "hazardType": "labeling-error",
+        "hazardTags": [
+          "RV trailer",
+          "label"
+        ],
+        "recallDomain": "vehicle",
+        "audience": [
+          "vehicle-users"
+        ],
+        "confidence": 0.85,
+        "needsReview": false,
+        "reason": "The RV trailer recall identifies a vehicle label issue.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "ca-recalls-83038",
+      "source": "CA_RECALLS",
+      "title": "Transport Canada Recall - 2026550 - PACCAR",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2026550-paccar",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "vehicles-mobility",
+        "productType": "vehicles-other",
+        "hazardType": "quality-defect",
+        "hazardTags": [
+          "powertrain"
+        ],
+        "recallDomain": "vehicle",
+        "audience": [
+          "vehicle-users"
+        ],
+        "confidence": 0.85,
+        "needsReview": false,
+        "reason": "A medium or heavy duty truck is identified with a powertrain issue.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory",
+          "source"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "ca-recalls-83050",
+      "source": "CA_RECALLS",
+      "title": "Medline Sparkle Fresh Denture Adhesive Cream",
+      "recallDate": "2026-12-04",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/medline-sparklefresh-denture-adhesive-cream",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "health-personal-care",
+        "productType": "medical-device-consumer",
+        "hazardType": "quality-defect",
+        "hazardTags": [
+          "performance issue"
+        ],
+        "recallDomain": "medical-health",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.92,
+        "needsReview": false,
+        "reason": "The notice identifies denture adhesive cream as a medical device with a performance issue.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "category",
+          "hazard"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "ca-recalls-83048",
+      "source": "CA_RECALLS",
+      "title": "Composi TCP Double Loaded Suture Anchors",
+      "recallDate": "2026-12-04",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/compositcp-double-loaded-suture-anchors",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "health-personal-care",
+        "productType": "medical-device-consumer",
+        "hazardType": "quality-defect",
+        "hazardTags": [
+          "performance issue"
+        ],
+        "recallDomain": "medical-health",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.92,
+        "needsReview": false,
+        "reason": "The product is a suture anchor and the notice identifies a performance issue.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "category",
+          "hazard"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "ca-recalls-83029",
+      "source": "CA_RECALLS",
+      "title": "PACEARTH Swing Seats sold on Amazon.ca recalled due to fall hazard",
+      "recallDate": "2026-12-04",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/pacearth-swing-seats-sold-amazonca-recalled-due-fall-hazard",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "sports-outdoor",
+        "productType": "other",
+        "hazardType": "fall",
+        "hazardTags": [
+          "fall hazard"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "children"
+        ],
+        "confidence": 0.91,
+        "needsReview": false,
+        "reason": "PACEARTH swing seats are recalled for a stated fall hazard.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "ca-recalls-83047",
+      "source": "CA_RECALLS",
+      "title": "Eufy Smart Sock",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/eufy-smart-sock",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "health-personal-care",
+        "productType": "medical-device-consumer",
+        "hazardType": "regulatory-noncompliance",
+        "hazardTags": [
+          "device compatibility",
+          "unauthorised device"
+        ],
+        "recallDomain": "medical-health",
+        "audience": [
+          "infants"
+        ],
+        "confidence": 0.82,
+        "needsReview": false,
+        "reason": "Eufy Smart Sock is listed as a medical device with a compatibility issue involving an unauthorised device.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "ca-recalls-83046",
+      "source": "CA_RECALLS",
+      "title": "CEFALY Connected",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/cefaly-connected",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "health-personal-care",
+        "productType": "medical-device-consumer",
+        "hazardType": "quality-defect",
+        "hazardTags": [
+          "medical device performance"
+        ],
+        "recallDomain": "medical-health",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.83,
+        "needsReview": false,
+        "reason": "CEFALY Connected is identified as a medical device with a performance issue.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "ca-recalls-83044",
+      "source": "CA_RECALLS",
+      "title": "Elisa Intensive care ventilator",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/elisa-intensive-care-ventilator",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "health-personal-care",
+        "productType": "medical-device-consumer",
+        "hazardType": "quality-defect",
+        "hazardTags": [
+          "medical device performance"
+        ],
+        "recallDomain": "medical-health",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.87,
+        "needsReview": false,
+        "reason": "The intensive care ventilator recall concerns a medical device performance issue.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "ca-recalls-83042",
+      "source": "CA_RECALLS",
+      "title": "Landwash Brewery brand Ruby Line Raspberry Lime Sour Ale and Landwash Fan Favourites recalled due to bulging cans",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/landwash-brewery-brand-ruby-line-raspberry-lime-sour-ale-and-landwash-fan-favourites",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "beverage",
+        "hazardType": "quality-defect",
+        "hazardTags": [
+          "bulging cans"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.86,
+        "needsReview": false,
+        "reason": "Canned sour ale products are recalled due to bulging cans.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "ca-recalls-83021",
+      "source": "CA_RECALLS",
+      "title": "Le Mieux Junior Vector Balance Stirrup recalled due to injury hazard",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/lemieux-junior-vector-balance-stirrup-recalled-due-injury-hazard",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "sports-outdoor",
+        "productType": "sports-other",
+        "hazardType": "injury",
+        "hazardTags": [
+          "injury hazard",
+          "riding stirrup"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "children",
+          "outdoor-users"
+        ],
+        "confidence": 0.9,
+        "needsReview": false,
+        "reason": "A junior riding stirrup is recalled for an injury hazard.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "ca-recalls-82842",
+      "source": "CA_RECALLS",
+      "title": "509 Youth Tactical 2.0 helmets and 509 for Polaris Youth Tactical 2.0 helmets recalled due to chemical hazard",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/509-youth-tactical-20-helmets-and-509-polaris-youth-tactical-20-helmets-recalled-due",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [
+        "needs-review"
+      ],
+      "classification": {
+        "productFamily": "sports-outdoor",
+        "productType": "helmet-protective-gear",
+        "hazardType": "chemical-exposure",
+        "hazardTags": [
+          "chemical hazard"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "children",
+          "outdoor-users"
+        ],
+        "confidence": 0.85,
+        "needsReview": true,
+        "reason": "Youth helmets are identified as posing a chemical hazard, but the specific chemical and exposure risk are not stated in this record.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "ca-recalls-83043",
+      "source": "CA_RECALLS",
+      "title": "Transport Canada Recall - 2026561 - BOMBARDIER RECREATIONAL PRODUCTS",
+      "recallDate": "2026-12-01",
+      "sourceUrl": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2026561-bombardier-recreational-products",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "vehicles-mobility",
+        "productType": "vehicles-other",
+        "hazardType": "quality-defect",
+        "hazardTags": [
+          "lights and instruments"
+        ],
+        "recallDomain": "vehicle",
+        "audience": [
+          "vehicle-users"
+        ],
+        "confidence": 0.85,
+        "needsReview": false,
+        "reason": "The snowmobile recall concerns a lights and instruments issue.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory",
+          "source"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119759",
+      "source": "EU_SAFETY_GATE",
+      "title": "Vevor - Fitness kit - Safety Gate alert",
+      "recallDate": "2026-12-02",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119759",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "sports-outdoor",
+        "productType": "exercise-equipment",
+        "hazardType": "chemical-exposure",
+        "hazardTags": [
+          "dibp",
+          "lead",
+          "phthalates"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "children",
+          "pregnant-people"
+        ],
+        "confidence": 0.92,
+        "needsReview": false,
+        "reason": "The fitness kit contains excessive DIBP and lead concentrations with stated health concerns.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119832",
+      "source": "EU_SAFETY_GATE",
+      "title": "Em Milano ® - Gel nail polish - Safety Gate alert",
+      "recallDate": "2026-12-02",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119832",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "health-personal-care",
+        "productType": "cosmetic",
+        "hazardType": "chemical-exposure",
+        "hazardTags": [
+          "tpo",
+          "prohibited-ingredient",
+          "reproductive-harm"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "pregnant-people",
+          "allergy-sensitive-consumers"
+        ],
+        "confidence": 0.96,
+        "needsReview": false,
+        "reason": "The gel nail polish contains TPO, which is prohibited in cosmetics and may cause reproductive harm or allergic reactions.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119972",
+      "source": "EU_SAFETY_GATE",
+      "title": "FRIGG - Balloons - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119972",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "baby-kids",
+        "productType": "toy",
+        "hazardType": "contamination-chemical",
+        "hazardTags": [
+          "nitrosamines",
+          "carcinogenic chemical"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "children"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The balloons release nitrosatable substances that can expose children to nitrosamines through contact or mouthing.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119968",
+      "source": "EU_SAFETY_GATE",
+      "title": "RUNFREE - Electronic cigarette cartridge - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119968",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "chemicals-cleaning",
+        "productType": "chemical-product",
+        "hazardType": "poisoning",
+        "hazardTags": [
+          "nicotine",
+          "toxic exposure"
+        ],
+        "recallDomain": "chemical",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.92,
+        "needsReview": false,
+        "reason": "The nicotine liquid has excessive volume and concentration and may cause toxic exposure by ingestion or skin contact.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10120028",
+      "source": "EU_SAFETY_GATE",
+      "title": "SanMingMei - Rubber boots - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120028",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "clothing-accessories",
+        "productType": "footwear",
+        "hazardType": "chemical-exposure",
+        "hazardTags": [
+          "DEHP",
+          "DBP",
+          "phthalates"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The rubber boots contain excessive phthalates described as potentially damaging reproductive health.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "description",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10120026",
+      "source": "EU_SAFETY_GATE",
+      "title": "QOD - Hair-straightening product - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120026",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "health-personal-care",
+        "productType": "cosmetic",
+        "hazardType": "burn",
+        "hazardTags": [
+          "low pH",
+          "skin burns",
+          "eye damage"
+        ],
+        "recallDomain": "chemical",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The hair straightening treatment's very low pH can cause severe skin burns and eye damage.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10120025",
+      "source": "EU_SAFETY_GATE",
+      "title": "Naturelle - Hair-straightening product - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120025",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "health-personal-care",
+        "productType": "cosmetic",
+        "hazardType": "chemical-exposure",
+        "hazardTags": [
+          "glyoxylic acid",
+          "low pH",
+          "burns",
+          "kidney damage"
+        ],
+        "recallDomain": "chemical",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "The hair straightener's high glyoxylic acid concentration and low pH can cause burns, eye damage, and kidney injury.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10120006",
+      "source": "EU_SAFETY_GATE",
+      "title": "Beauty - Plastic doll - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120006",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "baby-kids",
+        "productType": "toy",
+        "hazardType": "chemical-exposure",
+        "hazardTags": [
+          "DBP",
+          "phthalate"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "children"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The doll contains excessive DBP, a phthalate described as potentially damaging reproductive health.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "description",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10120037",
+      "source": "EU_SAFETY_GATE",
+      "title": "Not specified - Yoga ball - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120037",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "sports-outdoor",
+        "productType": "exercise-equipment",
+        "hazardType": "chemical-exposure",
+        "hazardTags": [
+          "DIBP",
+          "phthalate"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The yoga ball contains excessive DIBP, a phthalate described as potentially damaging reproductive health.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10120038",
+      "source": "EU_SAFETY_GATE",
+      "title": "Not specified - Rain clothing set - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120038",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "clothing-accessories",
+        "productType": "clothing",
+        "hazardType": "chemical-exposure",
+        "hazardTags": [
+          "DEHP",
+          "phthalate"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The rain clothing set contains excessive DEHP, a phthalate described as potentially damaging reproductive health.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10120002",
+      "source": "EU_SAFETY_GATE",
+      "title": "Fancy-dress costume - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120002",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "clothing-accessories",
+        "productType": "clothing-accessory-other",
+        "hazardType": "choking",
+        "hazardTags": [
+          "small detachable parts",
+          "entrapment"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "children"
+        ],
+        "confidence": 0.93,
+        "needsReview": false,
+        "reason": "The children's costume has detachable foam pieces that may cause choking and long ribbons that may cause entrapment.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "description",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10120050",
+      "source": "EU_SAFETY_GATE",
+      "title": "GEARLASSO - Battery charger - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120050",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "electronics-batteries",
+        "productType": "charger",
+        "hazardType": "fire",
+        "hazardTags": [
+          "cord overheating",
+          "plug overheating",
+          "explosion"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "The vehicle battery charger has a high-resistance cord and noncompliant plug that may overheat or explode.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10120005",
+      "source": "EU_SAFETY_GATE",
+      "title": "Plastic ball - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120005",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "baby-kids",
+        "productType": "toy",
+        "hazardType": "chemical-exposure",
+        "hazardTags": [
+          "DIBP",
+          "DBP",
+          "phthalates"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "children"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The plastic toy ball contains excessive phthalates described as potentially harming children's reproductive health.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119915",
+      "source": "EU_SAFETY_GATE",
+      "title": "RENdM TORNADO - Disposable electronic cigarette - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119915",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "electronics-batteries",
+        "productType": "electronics-other",
+        "hazardType": "poisoning",
+        "hazardTags": [
+          "nicotine toxicity",
+          "excessive nicotine concentration",
+          "excessive liquid volume",
+          "skin contact",
+          "ingestion"
+        ],
+        "recallDomain": "chemical",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The disposable electronic cigarette contains excessive nicotine concentration and liquid volume, risking toxic exposure.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10120051",
+      "source": "EU_SAFETY_GATE",
+      "title": "LEDSone UK Ltd - Adaptor - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120051",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "electronics-batteries",
+        "productType": "charger",
+        "hazardType": "electric-shock",
+        "hazardTags": [
+          "inadequate insulation",
+          "plug overheating",
+          "live parts"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "The power adapter has inadequate plug insulation that can expose live parts and cause electric shock.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10120031",
+      "source": "EU_SAFETY_GATE",
+      "title": "LUCA BOSSI - Perfume - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120031",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "health-personal-care",
+        "productType": "cosmetic",
+        "hazardType": "chemical-exposure",
+        "hazardTags": [
+          "BMHCA",
+          "prohibited cosmetic ingredient",
+          "skin sensitisation"
+        ],
+        "recallDomain": "chemical",
+        "audience": [
+          "general",
+          "pregnant-people"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The perfume contains prohibited BMHCA, linked to reproductive, unborn-child, and skin sensitisation risks.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10120048",
+      "source": "EU_SAFETY_GATE",
+      "title": "KRUZZEL® - Musical toy - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120048",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "baby-kids",
+        "productType": "toy",
+        "hazardType": "choking",
+        "hazardTags": [
+          "small detachable parts",
+          "strangulation",
+          "button batteries"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "children",
+          "infants"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The musical toy has detachable eyes, long cords that may entangle a child's neck, and accessible batteries with ingestion-related risks.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119998",
+      "source": "EU_SAFETY_GATE",
+      "title": "HAWAIIN TROPIC - Sunscreen - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119998",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "health-personal-care",
+        "productType": "cosmetic",
+        "hazardType": "chemical-exposure",
+        "hazardTags": [
+          "homosalate",
+          "endocrine disruptor"
+        ],
+        "recallDomain": "chemical",
+        "audience": [
+          "pregnant-people"
+        ],
+        "confidence": 0.91,
+        "needsReview": false,
+        "reason": "The sunscreen contains excessive homosalate, which is described as an endocrine disruptor with fertility and developmental risks.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119961",
+      "source": "EU_SAFETY_GATE",
+      "title": "Crystal Nails - Gel nail polish base - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119961",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "health-personal-care",
+        "productType": "cosmetic",
+        "hazardType": "chemical-exposure",
+        "hazardTags": [
+          "prohibited TPO",
+          "reproductive harm",
+          "unborn child harm",
+          "allergic skin reaction"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "pregnant-people",
+          "allergy-sensitive-consumers"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "The gel nail polish base contains prohibited TPO, which may harm reproduction and cause allergic skin reactions.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10120057",
+      "source": "EU_SAFETY_GATE",
+      "title": "LEAN Toys - Toy drone - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120057",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "baby-kids",
+        "productType": "toy",
+        "hazardType": "contamination-chemical",
+        "hazardTags": [
+          "DEHP",
+          "DBP",
+          "lead",
+          "cadmium"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "children"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The toy drone contains excessive phthalates and heavy metals, with stated health and environmental risks.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119890",
+      "source": "EU_SAFETY_GATE",
+      "title": "Headphones - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119890",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "electronics-batteries",
+        "productType": "electronics-other",
+        "hazardType": "contamination-chemical",
+        "hazardTags": [
+          "lead",
+          "cadmium",
+          "phthalates",
+          "chlorinated paraffins"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The headphones contain excessive lead, cadmium, phthalates and chlorinated paraffins in their materials.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119906",
+      "source": "EU_SAFETY_GATE",
+      "title": "Peggy Sage - Gel nail polish - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119906",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "health-personal-care",
+        "productType": "cosmetic",
+        "hazardType": "chemical-exposure",
+        "hazardTags": [
+          "prohibited TPO",
+          "reproductive harm",
+          "unborn child harm",
+          "allergic skin reaction"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "pregnant-people",
+          "allergy-sensitive-consumers"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "The gel nail polish contains prohibited TPO, which may harm reproduction and cause allergic skin reactions.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119940",
+      "source": "EU_SAFETY_GATE",
+      "title": "Grifema - Extension lead - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119940",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "electronics-batteries",
+        "productType": "electronic-accessory",
+        "hazardType": "electric-shock",
+        "hazardTags": [
+          "exposed live parts",
+          "defective earthing"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.96,
+        "needsReview": false,
+        "reason": "The power strip may expose live parts and compromise earthing, creating an electric shock risk.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119945",
+      "source": "EU_SAFETY_GATE",
+      "title": "Piper K - Keyring with soft toy - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119945",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "baby-kids",
+        "productType": "toy",
+        "hazardType": "choking",
+        "hazardTags": [
+          "detachable small part"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "children"
+        ],
+        "confidence": 0.96,
+        "needsReview": false,
+        "reason": "The soft toy has a small part that may detach and choke a small child.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119944",
+      "source": "EU_SAFETY_GATE",
+      "title": "Piper K - Keyring with soft toy - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119944",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "baby-kids",
+        "productType": "toy",
+        "hazardType": "choking",
+        "hazardTags": [
+          "detachable small part"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "children"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "The soft toy keyring has a small part that can detach and cause choking.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "description",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119977",
+      "source": "EU_SAFETY_GATE",
+      "title": "7&7 - Toy scooter - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119977",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "vehicles-mobility",
+        "productType": "scooter",
+        "hazardType": "fall",
+        "hazardTags": [
+          "wheel failure",
+          "missing braking system"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "children"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "The toy scooter can fail or stop inadequately, creating a risk that a child falls and is injured.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119948",
+      "source": "EU_SAFETY_GATE",
+      "title": "Mini trampoline - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119948",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "sports-outdoor",
+        "productType": "exercise-equipment",
+        "hazardType": "fall",
+        "hazardTags": [
+          "tip-over",
+          "limb entrapment",
+          "injury"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "children"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "The mini trampoline may tip over and its gaps can trap a child's limb, causing falls or injuries.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119966",
+      "source": "EU_SAFETY_GATE",
+      "title": "Laser projector - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119966",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "electronics-batteries",
+        "productType": "electronics-other",
+        "hazardType": "injury",
+        "hazardTags": [
+          "laser radiation",
+          "eye damage"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The laser projector emits a beam powerful enough that direct viewing could damage eyesight.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119974",
+      "source": "EU_SAFETY_GATE",
+      "title": "Moulding kit - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119974",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "baby-kids",
+        "productType": "toy",
+        "hazardType": "contamination-chemical",
+        "hazardTags": [
+          "lead"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "children"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The moulding kit has excessive lead migration, with stated developmental risks to children.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10120020",
+      "source": "EU_SAFETY_GATE",
+      "title": "Car Seats - Inflatable swim seat - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120020",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "sports-outdoor",
+        "productType": "pool-water-sports",
+        "hazardType": "drowning",
+        "hazardTags": [
+          "unsupervised water use"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "children"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The inflatable swim seat presents a drowning risk if children use it without constant adult supervision.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119908",
+      "source": "EU_SAFETY_GATE",
+      "title": "Smiffy's - Fancy-dress costume - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119908",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "clothing-accessories",
+        "productType": "clothing",
+        "hazardType": "fire",
+        "hazardTags": [
+          "burns"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "children"
+        ],
+        "confidence": 0.91,
+        "needsReview": false,
+        "reason": "The costume fabric may catch fire near an ignition source and burn its wearer.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119947",
+      "source": "EU_SAFETY_GATE",
+      "title": "Grill brush - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119947",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "tools-equipment",
+        "productType": "hand-tool",
+        "hazardType": "injury",
+        "hazardTags": [
+          "detaching steel bristles",
+          "ingestion",
+          "internal injury"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The grill brush's steel bristles can detach and cause internal injuries if ingested.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119996",
+      "source": "EU_SAFETY_GATE",
+      "title": "Bauhaus - Grill brush - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119996",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "furniture-household",
+        "productType": "household-product",
+        "hazardType": "foreign-matter",
+        "hazardTags": [
+          "detachable steel bristles",
+          "food contamination"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The grill brush can shed steel bristles that may enter food and cause internal injury if ingested.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119840",
+      "source": "EU_SAFETY_GATE",
+      "title": "Biltema - Grill brush - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119840",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "tools-equipment",
+        "productType": "hand-tool",
+        "hazardType": "injury",
+        "hazardTags": [
+          "detaching steel bristles",
+          "ingestion",
+          "internal injury"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "The grill brush's steel bristles can detach and cause internal injuries if ingested.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119841",
+      "source": "EU_SAFETY_GATE",
+      "title": "Biltema - Grill brush - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119841",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "tools-equipment",
+        "productType": "hand-tool",
+        "hazardType": "injury",
+        "hazardTags": [
+          "detaching steel bristles",
+          "ingestion",
+          "internal injury"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The grill brush's steel bristles can detach and cause internal injuries if ingested.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119997",
+      "source": "EU_SAFETY_GATE",
+      "title": "Bauhaus - Grill brush - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119997",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "furniture-household",
+        "productType": "household-product",
+        "hazardType": "foreign-matter",
+        "hazardTags": [
+          "detachable steel bristles",
+          "food contamination"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The grill brush can shed steel bristles that may enter food and cause internal injury if ingested.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119838",
+      "source": "EU_SAFETY_GATE",
+      "title": "Biltema - Grill brush - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119838",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "tools-equipment",
+        "productType": "hand-tool",
+        "hazardType": "injury",
+        "hazardTags": [
+          "detaching steel bristles",
+          "ingestion",
+          "internal injury"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The grill brush's steel bristles can detach and cause internal injuries if ingested.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119907",
+      "source": "EU_SAFETY_GATE",
+      "title": "Peggy Sage - Gel nail polish - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119907",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "health-personal-care",
+        "productType": "cosmetic",
+        "hazardType": "chemical-exposure",
+        "hazardTags": [
+          "prohibited TPO",
+          "reproductive harm",
+          "unborn child harm",
+          "allergic skin reaction"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "pregnant-people",
+          "allergy-sensitive-consumers"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "The gel nail polish contains prohibited TPO, which may harm reproduction and cause allergic skin reactions.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10120009",
+      "source": "EU_SAFETY_GATE",
+      "title": "Playboy - Aftershave - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120009",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "health-personal-care",
+        "productType": "cosmetic",
+        "hazardType": "chemical-exposure",
+        "hazardTags": [
+          "BMHCA",
+          "prohibited cosmetic ingredient",
+          "skin sensitisation"
+        ],
+        "recallDomain": "chemical",
+        "audience": [
+          "general",
+          "pregnant-people"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The aftershave contains prohibited BMHCA, linked to reproductive, unborn-child, and skin sensitisation risks.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10120004",
+      "source": "EU_SAFETY_GATE",
+      "title": "Miss Goco - Eau de toilette - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120004",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "health-personal-care",
+        "productType": "cosmetic",
+        "hazardType": "chemical-exposure",
+        "hazardTags": [
+          "BMHCA",
+          "prohibited cosmetic ingredient",
+          "skin sensitisation"
+        ],
+        "recallDomain": "chemical",
+        "audience": [
+          "general",
+          "pregnant-people"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The eau de toilette contains prohibited BMHCA, which is linked to reproductive, unborn-child, and skin sensitisation risks.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119869",
+      "source": "EU_SAFETY_GATE",
+      "title": "Crystal Nails - Gel nail polish - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119869",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "health-personal-care",
+        "productType": "cosmetic",
+        "hazardType": "chemical-exposure",
+        "hazardTags": [
+          "prohibited TPO",
+          "reproductive harm",
+          "unborn child harm",
+          "allergic skin reaction"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "pregnant-people",
+          "allergy-sensitive-consumers"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "The gel nail polish contains prohibited TPO, which may harm reproduction and cause allergic skin reactions.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119919",
+      "source": "EU_SAFETY_GATE",
+      "title": "AuSpika Tor - Novelty lighter - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119919",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "other",
+        "productType": "other",
+        "hazardType": "fire",
+        "hazardTags": [
+          "burns",
+          "child appeal"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "children"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The novelty lighter is designed to resemble lipstick and may attract children, who could cause a fire or suffer burns.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119920",
+      "source": "EU_SAFETY_GATE",
+      "title": "Ataa Baby - Children's tricycle - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119920",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "vehicles-mobility",
+        "productType": "bicycle",
+        "hazardType": "entrapment",
+        "hazardTags": [
+          "finger entrapment"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "children"
+        ],
+        "confidence": 0.91,
+        "needsReview": false,
+        "reason": "The children's tricycle has wheel gaps where a child may trap their fingers.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119874",
+      "source": "EU_SAFETY_GATE",
+      "title": "Rockford - Perfume - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119874",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "health-personal-care",
+        "productType": "cosmetic",
+        "hazardType": "chemical-exposure",
+        "hazardTags": [
+          "prohibited BMHCA",
+          "reproductive harm",
+          "unborn child harm",
+          "skin sensitisation"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "pregnant-people",
+          "allergy-sensitive-consumers"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "The perfume contains prohibited BMHCA, which may harm reproduction and cause skin sensitisation.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119875",
+      "source": "EU_SAFETY_GATE",
+      "title": "Peggy Sage - Gel nail polish - Safety Gate alert",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119875",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "health-personal-care",
+        "productType": "cosmetic",
+        "hazardType": "chemical-exposure",
+        "hazardTags": [
+          "prohibited TPO",
+          "reproductive harm",
+          "unborn child harm",
+          "allergic skin reaction"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "pregnant-people",
+          "allergy-sensitive-consumers"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "The gel nail polish contains prohibited TPO, which may harm reproduction and cause allergic skin reactions.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119637",
+      "source": "EU_SAFETY_GATE",
+      "title": "TONGKTAI - USB charger - Safety Gate alert",
+      "recallDate": "2026-11-18",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119637",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "electronics-batteries",
+        "productType": "charger",
+        "hazardType": "electric-shock",
+        "hazardTags": [
+          "electric-shock"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "The USB charger may expose users to live parts because its dielectric strength is insufficient.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119693",
+      "source": "EU_SAFETY_GATE",
+      "title": "Balloons - Safety Gate alert",
+      "recallDate": "2026-11-18",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119693",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "baby-kids",
+        "productType": "toy",
+        "hazardType": "chemical-exposure",
+        "hazardTags": [
+          "nitrosamines",
+          "chemical-exposure"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "children"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "The toy balloons release nitrosatable substances that can generate nitrosamines during contact or mouthing.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119624",
+      "source": "EU_SAFETY_GATE",
+      "title": "Tesla - Carbon monoxide detector - Safety Gate alert",
+      "recallDate": "2026-11-18",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119624",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "electronics-batteries",
+        "productType": "electronics-other",
+        "hazardType": "poisoning",
+        "hazardTags": [
+          "carbon-monoxide",
+          "asphyxiation"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "The smoke and carbon monoxide detector is insufficiently sensitive, creating a risk of carbon monoxide poisoning and asphyxiation.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119604",
+      "source": "EU_SAFETY_GATE",
+      "title": "Jatwefiv - LED light - Safety Gate alert",
+      "recallDate": "2026-11-18",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119604",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "electronics-batteries",
+        "productType": "lighting",
+        "hazardType": "electric-shock",
+        "hazardTags": [
+          "LED light",
+          "inadequate insulation",
+          "accessible live parts"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.97,
+        "needsReview": false,
+        "reason": "The LED luminaires have inadequate insulation that can expose accessible live parts and cause electric shock.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "description",
+          "hazard",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "eu-safety-gate-10119499",
+      "source": "EU_SAFETY_GATE",
+      "title": "Mint Velvet - Sandals - Safety Gate alert",
+      "recallDate": "2026-11-18",
+      "sourceUrl": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119499",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "clothing-accessories",
+        "productType": "footwear",
+        "hazardType": "fall",
+        "hazardTags": [
+          "sandal",
+          "detaching footbed",
+          "injury"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.95,
+        "needsReview": false,
+        "reason": "The sandal footbed may detach and cause the user to fall and suffer injuries.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "description",
+          "hazard",
+          "remedy",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "uk-fsa-fsa-aa-54-2026-update-1",
+      "source": "UK_FSA",
+      "title": "Update 1 - Healthy Fit recalls Vegan Protein Bar Hazelnut Nougat because of undeclared peanuts",
+      "recallDate": "2026-12-03",
+      "sourceUrl": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-54-2026-update-1",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "snacks-bakery",
+        "hazardType": "allergen",
+        "hazardTags": [
+          "peanuts",
+          "undeclared allergen"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "allergy-sensitive-consumers"
+        ],
+        "confidence": 0.97,
+        "needsReview": false,
+        "reason": "The protein bar contains undeclared peanuts that pose a risk to people with peanut allergies.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "identifiers"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "uk-fsa-fsa-aa-56-2026",
+      "source": "UK_FSA",
+      "title": "Pladis recalls 2 varieties of McVities Penguin Bites Baked Snack Crackers because of undeclared milk",
+      "recallDate": "2026-12-04",
+      "sourceUrl": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-56-2026",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "snacks-bakery",
+        "hazardType": "allergen",
+        "hazardTags": [
+          "milk",
+          "undeclared milk"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "allergy-sensitive-consumers"
+        ],
+        "confidence": 0.96,
+        "needsReview": false,
+        "reason": "Baked snack crackers contain undeclared milk that is not listed on the label.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "description",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "nz-product-safety-ergolux-pro-max-ergonomic-mesh-office-chair-with-footrest-sold-at-kogan-com-dick-smith-and-mighty-ape",
+      "source": "NZ_PRODUCT_SAFETY",
+      "title": "Ergolux Pro Max Ergonomic Mesh Office Chair with Footrest sold at Kogan.com, Dick Smith and Mighty Ape",
+      "recallDate": "2026-12-04",
+      "sourceUrl": "https://www.productsafety.govt.nz/recalls/ergolux-pro-max-ergonomic-mesh-office-chair-with-footrest-sold-at-kogan-com-dick-smith-and-mighty-ape",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "furniture-household",
+        "productType": "furniture",
+        "hazardType": "entrapment",
+        "hazardTags": [
+          "pinch point",
+          "finger injury"
+        ],
+        "recallDomain": "consumer-product",
+        "audience": [
+          "general",
+          "children"
+        ],
+        "confidence": 0.96,
+        "needsReview": false,
+        "reason": "The office chair footrest mechanism can trap a user's fingers at a pinch point.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "remedy",
+          "rawSourceCategory"
+        ],
+        "taxonomyVersion": "recall-taxonomy-v2",
+        "method": "llm",
+        "model": "gpt-6-luna",
+        "promptVersion": "recall-classifier-v2"
+      }
+    },
+    {
+      "recordId": "fsanz-food-recalls-fsanz-samphire-cooked-and-chilled-mussels-500g",
+      "source": "FSANZ_FOOD_RECALLS",
+      "title": "Samphire Cooked and Chilled Mussels - 500g",
+      "recallDate": "2026-12-02",
+      "sourceUrl": "https://www.foodstandards.gov.au/food-recalls/recall-alert/samphire-cooked-and-chilled-mussels-500g",
+      "success": true,
+      "failed": false,
+      "qualityFlags": [],
+      "classification": {
+        "productFamily": "food-grocery",
+        "productType": "meat-seafood",
+        "hazardType": "labeling-error",
+        "hazardTags": [
+          "incorrect-use-by-date",
+          "illness-risk-beyond-shelf-life"
+        ],
+        "recallDomain": "food",
+        "audience": [
+          "general"
+        ],
+        "confidence": 0.94,
+        "needsReview": false,
+        "reason": "The mussels have an incorrect use-by date that may extend beyond their validated shelf life.",
+        "evidenceFields": [
+          "title",
+          "productNames",
+          "hazard",
+          "description",
+          "identifiers"
         ],
         "taxonomyVersion": "recall-taxonomy-v2",
         "method": "llm",

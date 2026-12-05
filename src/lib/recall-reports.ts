@@ -24,6 +24,8 @@ export function getReportLabelPhoto(report: RecallReport) {
   const photo = report.data.labelPhoto;
   if (!photo) return undefined;
   const recall = siteRecalls.find(({ id }) => id === photo.recallId);
-  const image = recall?.images.find(({ caption }) => caption === photo.caption);
+  const matches = recall?.images.filter(({ caption }) =>
+    caption === photo.caption || caption?.startsWith(photo.caption + '. '));
+  const image = matches?.length === 1 ? matches[0] : undefined;
   return image?.url && recall ? { url: image.url, alt: photo.alt, caption: photo.caption, sourceUrl: recall.sourceUrl } : undefined;
 }
