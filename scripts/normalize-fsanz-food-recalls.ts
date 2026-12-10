@@ -3,6 +3,7 @@ import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { NormalizedRecall, ProcessedRecallFile, RecallImage } from '../src/data/recall-types.ts';
 import { slugify } from '../src/lib/slug.ts';
+import { fsanzDistribution } from '../src/lib/fsanz-distribution.ts';
 import { canonicalProcessedPath, fsanzFoodRecallsProcessedPath, mergeProcessedRecalls } from './merge-recalls.ts';
 import { writeJsonAtomic } from './normalize-cpsc.ts';
 
@@ -39,6 +40,7 @@ export type FsanzFoodRecallRaw = {
     companyName?: unknown;
     metaDescription?: unknown;
     introduction?: unknown;
+    distribution?: unknown;
     dateMarking?: unknown;
     problem?: unknown;
     foodSafetyHazard?: unknown;
@@ -303,7 +305,7 @@ function cleanFsanzRawLinks(raw: FsanzFoodRecallRaw): FsanzFoodRecallLink[] {
 
 function cleanFsanzDetailText(raw: FsanzFoodRecallRaw): string {
   return uniqueNonEmpty([
-    raw.detail?.introduction ? `Product availability: ${normalizeFsanzText(raw.detail.introduction)}` : '',
+    raw.detail?.distribution ? `Product availability: ${normalizeFsanzText(raw.detail.distribution)}` : '',
     raw.detail?.dateMarking ? `Date marking: ${normalizeFsanzText(raw.detail.dateMarking)}` : '',
     raw.detail?.problem ? `Problem: ${normalizeFsanzText(raw.detail.problem)}` : '',
     raw.detail?.foodSafetyHazard ? `Food safety hazard: ${normalizeFsanzText(raw.detail.foodSafetyHazard)}` : '',
@@ -336,6 +338,7 @@ function cleanFsanzRawRecord(raw: FsanzFoodRecallRaw): FsanzFoodRecallRaw {
       companyName: normalizeFsanzText(raw.detail?.companyName),
       metaDescription: normalizeFsanzText(raw.detail?.metaDescription),
       introduction: normalizeFsanzText(raw.detail?.introduction),
+      distribution: fsanzDistribution(normalizeFsanzText(raw.detail?.distribution), normalizeFsanzText(raw.detail?.introduction)),
       dateMarking: normalizeFsanzText(raw.detail?.dateMarking),
       problem: normalizeFsanzText(raw.detail?.problem),
       foodSafetyHazard: normalizeFsanzText(raw.detail?.foodSafetyHazard),
@@ -426,7 +429,7 @@ function extractIdentifierText(raw: FsanzFoodRecallRaw): string[] {
 function descriptionFor(raw: FsanzFoodRecallRaw, identifiers: string[]): string {
   return truncateText(
     uniqueNonEmpty([
-      raw.detail?.introduction ? `Product availability: ${normalizeFsanzText(raw.detail.introduction)}` : '',
+      raw.detail?.distribution ? `Product availability: ${normalizeFsanzText(raw.detail.distribution)}` : '',
       raw.detail?.dateMarking ? `Date marking: ${normalizeFsanzText(raw.detail.dateMarking)}` : '',
       raw.detail?.problem ? `Problem: ${normalizeFsanzText(raw.detail.problem)}` : '',
       raw.detail?.foodSafetyHazard ? `Food safety hazard: ${normalizeFsanzText(raw.detail.foodSafetyHazard)}` : '',
@@ -506,7 +509,7 @@ export function normalizeFsanzFoodRecallRecords(records: FsanzFoodRecallRaw[]): 
         slug: slugify(`${productName}-${id}`),
         classification: 'Food Standards Australia New Zealand food recall',
         reason: hazard,
-        distributionPattern: normalizeFsanzText(cleanedRaw.detail?.introduction || cleanedRaw.listSummary),
+        distributionPattern: normalizeFsanzText(cleanedRaw.detail?.distribution),
         productQuantity: packSizes.join('; '),
         recallNumber: sourceRecordId,
         status: '',

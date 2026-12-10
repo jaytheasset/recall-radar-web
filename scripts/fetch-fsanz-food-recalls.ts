@@ -293,14 +293,26 @@ export function extractFsanzRecallDetail(html: string, sourceUrl: string): NonNu
   const firstHeading = fieldHtml.search(/<h2\b/i);
   const introductionHtml = firstHeading >= 0 ? fieldHtml.slice(0, firstHeading) : fieldHtml;
   const introLines = htmlLines(introductionHtml);
-  const summary = articleHtml.match(/<section class="recall-summary">([\s\S]*?)<\/section>/i)?.[1];
-  const introduction = summary ? paragraphs(summary).join(' ') : introLines.filter((line) => !/^Date Marking:/i.test(line)).join(' ');
+  const summary = articleHtml.match(/<section\b[^>]*class=["'][^"']*\brecall-summary\b[^"']*["'][^>]*>([\s\S]*?)<\/section>/i)?.[1];
+  const summaryParagraphs = summary ? paragraphs(summary) : [];
+  const introduction = summaryParagraphs.length
+    ? summaryParagraphs.join(' ')
+    : introLines.filter((line) => !/^(?:Date Marking:|Recall published\b|Click to expand\b)/i.test(line)).join(' ');
   const sections = extractSections(fieldHtml);
   const detailField = (label: string) => {
     const heading = new RegExp(`<h3[^>]*>\\s*${label}\\s*<\\/h3>\\s*<div class="field-item">([\\s\\S]*?)<\\/div>`, 'i');
     return textFromFirst(heading, articleHtml) || sectionValue(sections, label);
   };
   const information = articleHtml.match(/<section class="recall-information">([\s\S]*?)<\/section>/i)?.[1];
+  const locations = articleHtml.match(/<h3\b[^>]*>\s*Distributed in\s*<\/h3>([\s\S]*?)(?=<h[2-4]\b|<\/section>|$)/i)?.[1] ?? '';
+  const regionLabels = [...locations.matchAll(/<div\b[^>]*class=["']field-item["'][^>]*>([\s\S]*?)<\/div>/gi)]
+    .map((item) => stripHtml(item[1])).filter(Boolean);
+  const segmenter = new Intl.Segmenter('en', { granularity: 'sentence' });
+  const availability = (summaryParagraphs.length ? summaryParagraphs : paragraphs(fieldHtml))
+    .flatMap((text) => Array.from(segmenter.segment(text), ({ segment }) => segment.trim()))
+    .filter((text) => /\b(?:available for (?:sale|purchase)|(?:been|was|were) sold (?:directly|at|in|through|online)|distributed (?:in|through|to|by))\b/i.test(text))
+    .join(' ');
+  const distribution = availability || [...new Set(regionLabels)].join(', ');
 
   return {
     title: textFromFirst(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i, html).replace(/^Food Recalls\s*/i, ''),
@@ -309,6 +321,7 @@ export function extractFsanzRecallDetail(html: string, sourceUrl: string): NonNu
       textFromFirst(/Published\s*<time[^>]*>([\s\S]*?)<\/time>/i, html),
     metaDescription: html.match(/<meta[^>]+name=["']description["'][^>]+content=["']([^"']*)["'][^>]*>/i)?.[1] ?? '',
     introduction,
+    distribution,
     companyName: textFromFirst(/<div class="recall-information__label">\s*Business\s*<\/div>\s*<div class="recall-information__value">([\s\S]*?)<\/div>/i, articleHtml),
     dateMarking: extractDateMarking(articleHtml, summary ?? fieldHtml) || detailField('Date marking'),
     problem: detailField('Problem'),

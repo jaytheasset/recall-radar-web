@@ -211,7 +211,10 @@ function getHomeIssueBadge(recall: (typeof recentRecalls)[number]): string {
               <span data-i18n="common.try">Try:</span>
               {recallSearchExamples.map((example) => <a href={example.href} aria-label={`${example.label} ${example.query}`}>{example.query}</a>)}
             </div>
-            <a class="home-search-guide-link" href="/recall-search-guide/" data-i18n="home.searchGuide">How to check a recall</a>
+            <div class="home-search-resource-links">
+              <a class="home-search-guide-link" href="/recall-search-guide/" data-i18n="home.searchGuide">How to check a recall</a>
+              <a class="home-search-guide-link" href="/reports/" data-i18n="common.reports">Reports</a>
+            </div>
           </div>
           <p
             class="data-count-line"

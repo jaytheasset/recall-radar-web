@@ -12,6 +12,7 @@ export type RecallSearchTextRecord = {
   primaryBrandRawName: string;
   productNames: string[];
   primaryProductName: string;
+  verifiedIdentifiers?: string[];
   category: string;
   rawCategory: string;
   categoryLabel: string;
@@ -281,6 +282,7 @@ export function buildRecallSearchText(record: RecallSearchTextRecord): string {
     ...(record.taxonomyHazardTags ?? []),
     ...(record.taxonomyAudienceLabels ?? []),
     ...(record.taxonomyQualityFlags ?? []),
+    ...(record.verifiedIdentifiers ?? []),
     ...record.brandNames,
     ...record.displayBrandNames,
     ...record.productNames

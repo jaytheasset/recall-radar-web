@@ -2,6 +2,8 @@ import processedRecallData from '../../data/processed/recalls.json';
 import type { NormalizedRecall, ProcessedRecallFile, RecallImage } from '../data/recall-types';
 import type { SiteRecall } from './recall-data';
 import { isKnownBrandName, stripMissingEnglishName } from './brand-normalize';
+import { getCanadaMarketplaceProducts } from './canada-marketplace-codes.ts';
+import { fsanzDistribution } from './fsanz-distribution.ts';
 import { correctCpscRecallAction } from './recall-source-corrections';
 import { getDetailVerificationIdentifierHint } from './identifier-guidance.ts';
 import { getDisplayImageCaption } from './recall-images';
@@ -57,6 +59,7 @@ export type RecallDetailView = {
   actionParagraphs: string[];
   description: string;
   identificationDetails: DetailFact[];
+  marketplaceProducts?: ReturnType<typeof getCanadaMarketplaceProducts>;
   verificationIntro: string;
   verificationChecklist: string[];
   identifierVerificationHint: string;
@@ -540,6 +543,11 @@ function buildRappelConsoView(recall: SiteRecall, raw: RawObject): SourceDetailV
 
 function buildCanadaView(recall: SiteRecall, raw: RawObject): SourceDetailView {
   const detail = rawObject(raw, 'Detail');
+  const marketplaceProducts = getCanadaMarketplaceProducts(raw);
+  const officialAction = rawText(raw, 'What you should do').replace(
+    /([.!?])(?=For more information\b|Please note that\b|Health Canada would like\b|This recall is also posted\b)/g,
+    '$1 '
+  );
   const summary = rawObject(detail, 'summary');
   const productName = firstNonEmpty([rawText(summary, 'product'), rawText(raw, 'Product'), ...recall.productNames, recall.primaryProductName], 'Product');
   const brandName = firstNonEmpty([...recall.displayBrandNames, ...recall.brandNames], '');
@@ -547,9 +555,10 @@ function buildCanadaView(recall: SiteRecall, raw: RawObject): SourceDetailView {
   const organization = rawText(raw, 'Organization');
   const reason = firstNonEmpty([rawText(summary, 'issue'), recall.reason ?? '', rawText(raw, 'Issue'), recall.hazard], 'Reason not listed.');
   const action = firstNonEmpty(
-    [rawText(raw, 'What you should do'), recall.remedy],
+    [officialAction, recall.remedy],
     getRecallDefaultActionFallback(recall.source)
   );
+  const actionParagraphs = paragraphs(action);
   const identifiers = uniqueNonEmpty(
     identifierDetails([officialTitle, productName, recall.description, rawText(raw, 'What you should do')].join(' '))
   );
@@ -584,10 +593,13 @@ function buildCanadaView(recall: SiteRecall, raw: RawObject): SourceDetailView {
     reason,
     action,
     actionDetail: action,
-    actionParagraphs: paragraphs(action),
+    actionParagraphs: marketplaceProducts.length
+      ? actionParagraphs.filter((text) => !/^(?:For more information|Health Canada would like|This recall is also posted)\b/.test(text))
+      : actionParagraphs,
     description: recall.description || productName,
     identificationDetails: details,
-    consumerContact: '',
+    marketplaceProducts,
+    consumerContact: officialAction || rawText(detail, 'consumerContact'),
     soldAt: uniqueNonEmpty([recall.distributionPattern ?? '']),
     incidents: [],
     importer: [],
@@ -861,6 +873,7 @@ function buildFsanzFoodRecallView(recall: SiteRecall, raw: RawObject): SourceDet
     .filter((value) => /^\d+(?:\.\d+)?\s*(?:kg|g|ml|l|litres?)(?:\s*[x×]\s*\d+(?:\s*(?:packs?|cans?|bottles?))?)?$/i.test(value))
     .join('; ');
   const introduction = rawText(detail, 'introduction');
+  const distribution = fsanzDistribution(rawText(detail, 'distribution'), recall.distributionPattern || introduction);
   const otherIdentifiers = identifierDetails([cleanTitle, introduction, recall.description].join(' '))
     .filter((value) => !/^(?:lot|date of manufacture|date code|best by|use by|sell by|expiration date|expiry date)\b/i.test(value));
   const details: DetailFact[] = [];
@@ -872,7 +885,7 @@ function buildFsanzFoodRecallView(recall: SiteRecall, raw: RawObject): SourceDet
   addFact(details, 'Other product identifiers', otherIdentifiers);
   addFact(details, 'Problem', problem);
   addFact(details, 'Food safety hazard', foodSafetyHazard);
-  addFact(details, 'Distribution or availability', introduction);
+  addFact(details, 'Distribution or availability', distribution);
 
   return {
     displayTitle: displayTitleFor(productName, cleanTitle),
@@ -889,7 +902,7 @@ function buildFsanzFoodRecallView(recall: SiteRecall, raw: RawObject): SourceDet
     description: firstNonEmpty([introduction, recall.description, productName], productName),
     identificationDetails: details,
     consumerContact: rawText(detail, 'contact'),
-    soldAt: uniqueNonEmpty([introduction]),
+    soldAt: uniqueNonEmpty([distribution]),
     incidents: [],
     importer: [],
     manufacturer: uniqueNonEmpty([brandName]),

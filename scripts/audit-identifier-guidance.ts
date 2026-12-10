@@ -141,7 +141,7 @@ async function runAudit(): Promise<void> {
   assert(recallSearch.includes('getSourceIdentifierGuidance'), 'Search result identifier hints must use the shared helper.', blockers);
   assert(checkerPage.includes('getNoResultIdentifierHint'), 'Checker no-result copy must use shared identifier guidance.', blockers);
   assert(watchlistPage.includes('getNoResultIdentifierHint'), 'Watchlist no-result copy must use shared identifier guidance.', blockers);
-  assert(sourceLanding.includes('getNoResultIdentifierHint'), 'Source landing no-result copy must use shared identifier guidance.', blockers);
+  assert(sourceComponent.includes('getNoResultIdentifierHint()'), 'Source landing no-result copy must use shared identifier guidance.', blockers);
   assert(sourceComponent.includes('getSourceIdentifierGuidance'), 'Source landing pages must show source-specific guidance.', blockers);
 
   for (const categoryPage of [

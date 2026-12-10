@@ -20,9 +20,8 @@ import {
   processedUkFsaRecordCount,
   siteRecalls
 } from '../lib/recall-data';
-import { getRecallImageForContext } from '../lib/recall-images';
-import { cleanRecallDisplayText, formatRecallAction, getRecallActionSummary } from '../lib/recall-display-text';
-import { getRecallDefaultActionFallback, getSourceOptionsForCurrentCoverage } from '../lib/recall-sources';
+import { checkerDataBySource } from '../lib/checker-search-data';
+import { getSourceOptionsForCurrentCoverage } from '../lib/recall-sources';
 import { IDENTIFIER_SEARCH_PLACEHOLDER, getNoResultIdentifierHint } from '../lib/identifier-guidance';
 import { getSourceLandingPageCards } from '../lib/source-landing-pages';
 import { getProductFamilyI18nKey, getSourceLandingTitleI18nKey } from '../lib/i18n';
@@ -46,62 +45,6 @@ const activeSourceCount = [
 ].filter((count) => count > 0).length;
 const checkerCountLine = `Search ${processedLocalRecordCount} recalls from ${activeSourceCount} official sources.`;
 const featuredBrands = brandGroups.slice(0, 18);
-const checkerRecalls = siteRecalls.map((recall) => {
-  const cardImage = getRecallImageForContext(recall, 'list');
-
-  return {
-  id: recall.id,
-  source: recall.source,
-  sourceLabel: recall.sourceLabel,
-  sourceUrl: recall.sourceUrl,
-  title: recall.title,
-  brandNames: recall.brandNames,
-  displayBrandNames: recall.displayBrandNames,
-  primaryBrand: recall.primaryBrand,
-  primaryBrandRawName: recall.primaryBrandRawName,
-  primaryBrandSlug: recall.primaryBrandSlug,
-  productNames: recall.productNames,
-  primaryProductName: recall.primaryProductName,
-  verifiedIdentifiers: recall.verifiedIdentifiers,
-  category: recall.category,
-  rawCategory: recall.rawCategory,
-  categoryLabel: recall.categoryLabel,
-  taxonomyProductFamily: recall.taxonomyProductFamily,
-  taxonomyProductFamilyLabel: recall.taxonomyProductFamilyLabel,
-  taxonomyProductType: recall.taxonomyProductType,
-  taxonomyProductTypeLabel: recall.taxonomyProductTypeLabel,
-  taxonomyHazardType: recall.taxonomyHazardType,
-  taxonomyHazardTypeLabel: recall.taxonomyHazardTypeLabel,
-  taxonomyHazardTags: recall.taxonomyHazardTags,
-  taxonomyRecallDomain: recall.taxonomyRecallDomain,
-  taxonomyRecallDomainLabel: recall.taxonomyRecallDomainLabel,
-  taxonomyAudience: recall.taxonomyAudience,
-  taxonomyAudienceLabels: recall.taxonomyAudienceLabels,
-  taxonomyConfidence: recall.taxonomyConfidence,
-  taxonomyNeedsReview: recall.taxonomyNeedsReview,
-  taxonomyReason: recall.taxonomyReason,
-  taxonomyQualityFlags: recall.taxonomyQualityFlags,
-  hazard: recall.hazard,
-  remedy: getRecallActionSummary(formatRecallAction(recall.remedy).text, getRecallDefaultActionFallback(recall.source)),
-  recallDate: recall.recallDate,
-  affectedUnits: recall.affectedUnits,
-  description: cleanRecallDisplayText(recall.description),
-  slug: recall.slug,
-  detailPath: recall.detailPath,
-  classification: recall.classification,
-  reason: recall.reason,
-  distributionPattern: recall.distributionPattern,
-  productQuantity: recall.productQuantity,
-  recallNumber: recall.recallNumber,
-  status: recall.status,
-  primaryImageUrl: recall.primaryImageUrl,
-  primaryImageThumbnailUrl: recall.primaryImageThumbnailUrl,
-  primaryImageAlt: recall.primaryImageAlt,
-  cardImageUrl: cardImage.url,
-  cardImageAlt: cardImage.alt
-  };
-});
-const checkerRecallsJson = JSON.stringify(checkerRecalls).replace(/</g, '\\u003c');
 const noResultIdentifierHintJson = JSON.stringify(getNoResultIdentifierHint());
 const sourceOptions = [
   { value: 'all', label: 'All countries and sources' },
@@ -384,6 +327,7 @@ const sourceCardDetails = {
           </p>
           <button id="save-search-watchlist" class="save-search-link" type="button" hidden>Save this search</button>
           <p id="save-search-status" class="form-note" hidden></p>
+          <p id="search-data-status" class="form-note" role="status" hidden></p>
           <div id="search-results" class="notice-panel result-panel" hidden>
             <div class="meta-row">
               <span id="result-match" class="status-pill">No clear match</span>
@@ -481,7 +425,7 @@ const sourceCardDetails = {
 
     <SiteFooter />
 
-    <script id="recall-search-data" type="application/json" is:inline set:html={checkerRecallsJson}></script>
+    <script id="recall-search-data" type="application/json" is:inline set:html={JSON.stringify(checkerDataBySource)}></script>
     <script id="no-result-identifier-hint" type="application/json" is:inline set:html={noResultIdentifierHintJson}></script>
     <script>
       import { SEARCH_RESULTS_DISCLAIMER, searchRecalls, type RecallMatchType } from '../lib/recall-search';
@@ -513,9 +457,11 @@ const sourceCardDetails = {
 
       const dataNode = document.querySelector<HTMLScriptElement>('#recall-search-data');
       const noResultHintNode = document.querySelector<HTMLScriptElement>('#no-result-identifier-hint');
-      const siteRecalls = dataNode?.textContent
-        ? (JSON.parse(dataNode.textContent) as Parameters<typeof searchRecalls>[1])
-        : [];
+      const searchDataPaths = JSON.parse(dataNode?.textContent ?? '{}') as Record<string, string[]>;
+      const loadedChunks = new Map<string, Promise<Parameters<typeof searchRecalls>[1]>>();
+      let siteRecalls: Parameters<typeof searchRecalls>[1] = [];
+      let loadedSource: string | undefined;
+      let requestVersion = 0;
       const sharedNoResultIdentifierHint = noResultHintNode?.textContent
         ? (JSON.parse(noResultHintNode.textContent) as string)
         : '';
@@ -531,6 +477,7 @@ const sourceCardDetails = {
       const advancedFilters = document.querySelector<HTMLDetailsElement>('#advanced-filters');
       const saveSearchButton = document.querySelector<HTMLButtonElement>('#save-search-watchlist');
       const saveSearchStatus = document.querySelector<HTMLElement>('#save-search-status');
+      const searchDataStatus = document.querySelector<HTMLElement>('#search-data-status');
       const panel = document.querySelector<HTMLElement>('#search-results');
       const matchLabel = document.querySelector<HTMLElement>('#result-match');
       const countLabel = document.querySelector<HTMLElement>('#result-count');
@@ -1518,10 +1465,56 @@ const sourceCardDetails = {
         initProgressiveCardImages();
       }
 
+      function loadChunk(path: string): Promise<Parameters<typeof searchRecalls>[1]> {
+        const cached = loadedChunks.get(path);
+        if (cached) return cached;
+        const request = fetch(path).then((response) => {
+          if (!response.ok) throw new Error('Recall search data could not be loaded');
+          return response.json() as Promise<Parameters<typeof searchRecalls>[1]>;
+        }).catch((error: unknown) => {
+          loadedChunks.delete(path);
+          throw error;
+        });
+        loadedChunks.set(path, request);
+        return request;
+      }
+
+      function showSearchDataStatus(message: '' | 'checker.loadingData' | 'checker.loadDataFailed'): void {
+        if (!searchDataStatus) return;
+        searchDataStatus.hidden = !message;
+        searchDataStatus.textContent = message ? uiMessage(message) : '';
+      }
+
+      async function loadAndRenderSearch(state: SearchState): Promise<void> {
+        const version = ++requestVersion;
+        if (!hasActiveState(state)) {
+          if (panel) panel.hidden = true;
+          if (saveSearchButton) saveSearchButton.hidden = true;
+          showSearchDataStatus('');
+          return;
+        }
+        if (loadedSource !== state.source && loadedSource !== 'all') {
+          if (panel) panel.hidden = true;
+          showSearchDataStatus('checker.loadingData');
+          try {
+            const paths = state.source === 'all' ? Object.values(searchDataPaths).flat() : searchDataPaths[state.source] ?? [];
+            const chunks = await Promise.all(paths.map(loadChunk));
+            if (version !== requestVersion) return;
+            siteRecalls = chunks.flat().sort((a, b) => b.recallDate.localeCompare(a.recallDate) || a.id.localeCompare(b.id));
+            loadedSource = state.source;
+          } catch {
+            if (version === requestVersion) showSearchDataStatus('checker.loadDataFailed');
+            return;
+          }
+        }
+        showSearchDataStatus('');
+        renderSearch(state);
+      }
+
       function updateSearch(): void {
         const state = readState();
         syncUrl(state);
-        renderSearch(state);
+        void loadAndRenderSearch(state);
       }
 
       function saveCurrentSearch(): void {
@@ -1560,7 +1553,7 @@ const sourceCardDetails = {
         select.addEventListener('change', () => {
           const state = readState();
           if (hasActiveState(state) || !panel?.hidden) {
-            renderSearch(state);
+            void loadAndRenderSearch(state);
           }
         });
       });
@@ -1579,7 +1572,7 @@ const sourceCardDetails = {
         advancedFilters.open = true;
       }
       if (hasActiveState(initialState)) {
-        renderSearch(initialState);
+        void loadAndRenderSearch(initialState);
       }
     </script>
   </body>

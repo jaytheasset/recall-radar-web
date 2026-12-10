@@ -3,6 +3,7 @@ import { mockRecalls, type MockRecall, type RecallCategory } from '../data/mock-
 import type { RecallAudience, RecallClassificationV2 } from '../data/recall-taxonomy-v2';
 import type { NormalizedRecall, ProcessedRecallFile, RecallImage } from '../data/recall-types';
 import { isKnownBrandName, normalizeBrandName } from './brand-normalize';
+import { getCanadaMarketplaceProducts } from './canada-marketplace-codes.ts';
 import {
   classificationV2RuntimeStats,
   getClassificationV2Result
@@ -616,6 +617,10 @@ function toSiteRecallFromProcessed(record: NormalizedRecall): SiteRecall {
   });
   const images = extractRecallImages(record);
   const primaryImage = images[0];
+  const verifiedIdentifiers = record.source === 'CA_RECALLS'
+    ? getCanadaMarketplaceProducts(record.raw).flatMap(({ sellerSku, asin }) => [sellerSku, asin]).filter(Boolean)
+    : [];
+  if (isJointPowerBankRecall(record.id)) verifiedIdentifiers.push(jointPowerBankRecall.model);
 
   return {
     id: record.id,
@@ -630,7 +635,7 @@ function toSiteRecallFromProcessed(record: NormalizedRecall): SiteRecall {
     primaryBrandSlug: primaryBrandInfo?.slug ?? '',
     productNames,
     primaryProductName,
-    verifiedIdentifiers: isJointPowerBankRecall(record.id) ? [jointPowerBankRecall.model] : undefined,
+    verifiedIdentifiers: verifiedIdentifiers.length ? verifiedIdentifiers : undefined,
     category,
     rawCategory: record.category,
     categoryLabel: taxonomyV2 ? getProductFamilyLabel(taxonomyV2.productFamily) : categoryLabels[category],

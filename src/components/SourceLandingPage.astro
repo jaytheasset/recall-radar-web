@@ -7,7 +7,7 @@ import RecallListCard from './RecallListCard.astro';
 import UiIcon from './UiIcon.astro';
 import { getSourceLandingProductTypeFilters, type SourceLandingPageConfig } from '../lib/source-landing-pages';
 import type { SiteRecall } from '../lib/recall-data';
-import { getGeneralIdentifierGuidance, getSourceIdentifierGuidance } from '../lib/identifier-guidance';
+import { getGeneralIdentifierGuidance, getNoResultIdentifierHint, getSourceIdentifierGuidance } from '../lib/identifier-guidance';
 import { formatUiMessage, getMessage, getProductFamilyI18nKey } from '../lib/i18n';
 import { sourcePageSearchTextFor } from '../lib/source-page-search';
 import '../styles/global.css';
@@ -94,6 +94,7 @@ const initialCount = { count: recalls.length.toLocaleString('en-US') };
         </p>
         <div class="notice-panel category-no-results" data-category-no-results hidden>
           <p data-i18n="category.noMatches">{getMessage('category.noMatches')}</p>
+          <p>{getNoResultIdentifierHint()}</p>
         </div>
       </section>
 

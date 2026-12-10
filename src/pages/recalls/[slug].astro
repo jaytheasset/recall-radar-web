@@ -98,10 +98,17 @@ const displayAudienceLabels = view.taxonomyAudienceLabels.filter(isUsefulDisplay
 const displayProductName = view.productName.replace(/[.\s]+$/g, '');
 const action = formatRecallAction(view.action);
 const photoSubmissionNoticeUrl = getPhotoSubmissionNoticeUrl(recall.source, view.officialSourceUrl, action.hasPhotoSubmission);
-const displayActionItems = buildRecallActionItems([view.action, ...view.actionParagraphs]);
+const marketplaceProducts = view.marketplaceProducts ?? [];
+const hasMarketplaceProducts = marketplaceProducts.length > 0;
+const displayActionItems = buildRecallActionItems(hasMarketplaceProducts && view.actionParagraphs.length
+  ? view.actionParagraphs
+  : [view.action, ...view.actionParagraphs]);
 const actionFallback = getRecallDefaultActionFallback(recall.source);
 const actionSummary = getRecallActionSummary(action.text, actionFallback);
 const displayContactItems = buildRecallContactItems([view.action, view.consumerContact]);
+const showMarketplaceColour = marketplaceProducts.some(({ colour }) => colour);
+const showSellerSku = marketplaceProducts.some(({ sellerSku }) => sellerSku);
+const showAsin = marketplaceProducts.some(({ asin }) => asin);
 const primarySummaryFacts = [
   pageFact('Product family', view.taxonomyProductFamilyLabel),
   pageFact('Product type', displayProductTypeLabel),
@@ -114,7 +121,7 @@ const secondarySummaryFacts = [
   pageFact('Area', displayRecallDomainLabel)
 ].filter((fact): fact is DetailFact => Boolean(fact));
 const baseSupportingNoticeFacts = [
-  pageFact('Consumer contact', displayContactItems),
+  pageFact('Consumer contact', hasMarketplaceProducts ? [] : displayContactItems),
   pageFact(view.distributionLabel, view.soldAt),
   ...companyDetails,
   pageFact('Incidents reported', view.incidents)
@@ -377,6 +384,27 @@ const detailHeroCaption = getDisplayImageCaption(detailHeroImage?.caption);
               </p>
             </div>
           </div>
+          {hasMarketplaceProducts && (
+            <table class="recall-facts-table marketplace-products-table">
+              <caption>Affected listings in the official notice</caption>
+              <thead>
+                <tr>
+                  {showMarketplaceColour && <th scope="col">Colour</th>}
+                  {showSellerSku && <th scope="col">Seller SKU</th>}
+                  {showAsin && <th scope="col">Amazon product ID (ASIN)</th>}
+                </tr>
+              </thead>
+              <tbody>
+                {marketplaceProducts.map(({ colour, sellerSku, asin }) => (
+                  <tr>
+                    {showMarketplaceColour && <td>{colour || '—'}</td>}
+                    {showSellerSku && <td>{sellerSku || '—'}</td>}
+                    {showAsin && <td>{asin || '—'}</td>}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          )}
           {whatToCheckFacts.length ? (
             <table class="recall-facts-table">
               <thead><tr><th scope="col">What to check</th><th scope="col">In the official notice</th></tr></thead>
@@ -389,12 +417,16 @@ const detailHeroCaption = getDisplayImageCaption(detailHeroImage?.caption);
                 ))}
               </tbody>
             </table>
-          ) : (
+          ) : !hasMarketplaceProducts && (
             <p class="verification-note">{view.sparseIdentificationCopy}</p>
           )}
           <p class="verification-note compact-verification-note">{view.identifierVerificationHint}</p>
           <p class="verification-note compact-verification-note">{view.detailSafetyCopy}</p>
-          {jointPowerBank && <p><a class="section-link" href={jointPowerBankRecall.guidePath}>Compare the US and Canadian recall notices</a></p>}
+          {jointPowerBank ? (
+            <p><a class="section-link" href={jointPowerBankRecall.guidePath}>Compare the US and Canadian recall notices</a></p>
+          ) : (hasMarketplaceProducts || relatedReports.length > 0) && (
+            <p><a class="section-link" href="/recall-search-guide/">How to check a recall</a></p>
+          )}
         </article>
       </section>
 
@@ -406,6 +438,9 @@ const detailHeroCaption = getDisplayImageCaption(detailHeroImage?.caption);
               {displayActionItems.map((item) => <li>{item}</li>)}
             </ul>
           ) : <p>{actionFallback}</p>}
+          {hasMarketplaceProducts && displayContactItems.length > 0 && (
+            <p><strong>Consumer contact:</strong> {displayContactItems.join(' · ')}</p>
+          )}
           {photoSubmissionNoticeUrl ? (
             <a class="source-link source-link-small photo-submission-link" href={photoSubmissionNoticeUrl} target="_blank" rel="noopener noreferrer" data-i18n="detail.photoSubmissionNotice">
               {getMessage('detail.photoSubmissionNotice')}
