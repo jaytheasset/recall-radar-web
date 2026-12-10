@@ -1,10 +1,10 @@
 ---
+import PageAd from '../components/PageAd.astro';
 import CanonicalUrl from '../components/CanonicalUrl.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import EuImageResourceHints from '../components/EuImageResourceHints.astro';
 import AdSenseSlot from '../components/AdSenseSlot.astro';
-import AdsterraBanner from '../components/AdsterraBanner.astro';
 import RecallReportCard from '../components/RecallReportCard.astro';
 import { adSensePublisherClient, getAdSenseSlotConfig } from '../lib/monetization';
 import {
@@ -244,7 +244,7 @@ function getHomeIssueBadge(recall: (typeof recentRecalls)[number]): string {
         )}
       </section>
 
-      <AdsterraBanner />
+      <PageAd placement="primary" />
 
       <section id="browse-recalls" class="section home-category-section">
         <div class="section-header">
@@ -348,6 +348,8 @@ function getHomeIssueBadge(recall: (typeof recentRecalls)[number]): string {
           </button>
         </div>
       </section>
+
+      <PageAd placement="middle" />
 
       <section class="section home-latest-section">
         <div class="section-header">

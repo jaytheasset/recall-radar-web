@@ -17,6 +17,7 @@
   --blue: #175CD3;
   --blue-soft: #EFF8FF;
   --focus: #2563EB;
+  --page-max: 1080px;
   --media-frame-bg: #F5F6F8;
   --media-frame-border: rgba(17, 24, 39, 0.06);
   --media-frame-radius: 18px;
@@ -142,10 +143,10 @@ code {
   top: 0;
   z-index: 10;
   display: grid;
-  grid-template-columns: minmax(180px, 1fr) auto minmax(180px, 1fr);
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
   align-items: center;
   gap: 1rem;
-  padding: 0.58rem clamp(1rem, 4vw, 3rem);
+  padding: 0.58rem max(1rem, calc((100% - var(--page-max)) / 2));
   border-bottom: 1px solid rgba(11, 18, 32, 0.08);
   background: rgba(246, 247, 249, 0.94);
   backdrop-filter: blur(18px);
@@ -239,7 +240,7 @@ code {
 }
 
 .page-shell {
-  width: min(1180px, calc(100% - 2rem));
+  width: min(var(--page-max), calc(100% - 2rem));
   margin: 0 auto;
 }
 
@@ -249,10 +250,6 @@ code {
   gap: clamp(1.5rem, 4vw, 3.5rem);
   align-items: center;
   padding: clamp(2.25rem, 6vw, 4.5rem) 0 clamp(1.4rem, 3vw, 2rem);
-}
-
-.home-page {
-  width: min(1200px, calc(100% - 48px));
 }
 
 .home-hero {
@@ -265,7 +262,7 @@ code {
 
 .home-hero-with-example {
   grid-template-areas: "copy example" "search example";
-  grid-template-columns: minmax(0, 1fr) minmax(250px, 310px);
+  grid-template-columns: minmax(0, 1fr) minmax(230px, 280px);
   grid-template-rows: auto 1fr;
   column-gap: clamp(1.25rem, 3vw, 2.5rem);
 }
@@ -1141,6 +1138,10 @@ button:disabled {
 
 .home-category-section {
   padding-top: 32px;
+}
+
+.home-page > [data-ad-placement="primary"] + .home-category-section {
+  padding-top: 1rem;
 }
 
 .home-page .home-category-section .category-grid {
@@ -2054,20 +2055,6 @@ button:disabled {
   max-width: 100%;
 }
 
-.adsterra-banner-slot {
-  display: flex;
-  justify-content: center;
-  width: 100%;
-  max-width: 300px;
-  min-height: 250px;
-  margin: 1.5rem auto;
-  overflow: hidden;
-}
-
-.adsterra-banner-slot iframe {
-  max-width: 100%;
-}
-
 .category-search-panel {
   display: grid;
   gap: 0.8rem;
@@ -2416,7 +2403,7 @@ button:disabled {
 .detail-report-hero {
   width: 100%;
   min-width: 0;
-  max-width: 1180px;
+  max-width: var(--page-max);
   padding-top: clamp(1.15rem, 3.2vw, 2.35rem);
   padding-bottom: clamp(0.65rem, 1.7vw, 1rem);
 }
@@ -3187,7 +3174,7 @@ button:disabled {
 
 .page-footer-content {
   display: flex;
-  width: min(1180px, 100%);
+  width: min(var(--page-max), 100%);
   margin: 0 auto;
   gap: 1rem 2rem;
   align-items: center;
@@ -3261,7 +3248,7 @@ button:disabled {
 
 @media (max-width: 680px) {
   .page-shell {
-    width: min(100% - 1rem, 1180px);
+    width: calc(100% - 1rem);
   }
 
   .site-header {

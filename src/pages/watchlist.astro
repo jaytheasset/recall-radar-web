@@ -1,4 +1,5 @@
 ---
+import PageAd from '../components/PageAd.astro';
 import CanonicalUrl from '../components/CanonicalUrl.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
@@ -123,6 +124,8 @@ const watchlistRecallsJson = JSON.stringify(watchlistRecalls).replace(/</g, '\\u
           ) : null}
         </div>
       </section>
+
+      <PageAd placement="primary" />
 
       <section class="section">
         <div class="watchlist-layout">

@@ -1,4 +1,5 @@
 ---
+import PageAd from '../components/PageAd.astro';
 import CanonicalUrl from '../components/CanonicalUrl.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
@@ -90,6 +91,8 @@ const sourceCardDetails = {
         <h1 data-i18n="directory.countriesTitle">Browse recalls by country or source</h1>
         <p class="lead" data-i18n="directory.countriesLead">Choose a country or source to review official recall notices searchable in Recall Radar.</p>
       </section>
+
+      <PageAd placement="primary" />
 
       <section class="section">
         <div class="category-grid directory-source-grid">

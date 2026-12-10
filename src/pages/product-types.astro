@@ -1,4 +1,5 @@
 ---
+import PageAd from '../components/PageAd.astro';
 import CanonicalUrl from '../components/CanonicalUrl.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
@@ -71,6 +72,8 @@ const productTypes = productFamilyRoutes.map((route) => ({
         <h1 data-i18n="directory.productTypesTitle">Find recalls by product type</h1>
         <p class="lead" data-i18n="directory.productTypesLead">Explore official recall notices by the kind of product involved.</p>
       </section>
+
+      <PageAd placement="primary" />
 
       <section class="section">
         <div class="category-grid directory-product-type-grid">

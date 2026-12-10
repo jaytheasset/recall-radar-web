@@ -1,4 +1,5 @@
 ---
+import PageAd from './PageAd.astro';
 import CanonicalUrl from './CanonicalUrl.astro';
 import SiteHeader from './SiteHeader.astro';
 import SiteFooter from './SiteFooter.astro';
@@ -97,6 +98,8 @@ const initialCount = { count: recalls.length.toLocaleString('en-US') };
           <p>{getNoResultIdentifierHint()}</p>
         </div>
       </section>
+
+      <PageAd placement="primary" />
 
       <section class="section source-results-section" data-category-group>
         <h2 class="sr-only" data-i18n="common.recallNotices">Recall notices</h2>

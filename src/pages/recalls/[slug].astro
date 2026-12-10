@@ -1,4 +1,5 @@
 ---
+import PageAd from '../../components/PageAd.astro';
 import CanonicalUrl from '../../components/CanonicalUrl.astro';
 import SiteHeader from '../../components/SiteHeader.astro';
 import SiteFooter from '../../components/SiteFooter.astro';
@@ -515,6 +516,8 @@ const detailHeroCaption = getDisplayImageCaption(detailHeroImage?.caption);
           </details>
         </article>
       </section>
+
+      <PageAd placement="primary" />
 
       {relatedReports.length > 0 && (
         <section class="section" aria-labelledby="related-recall-reports">

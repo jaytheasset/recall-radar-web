@@ -1,0 +1,102 @@
+---
+interface Props {
+  placement: 'primary' | 'middle' | 'footer';
+}
+
+const { placement } = Astro.props;
+const preview = import.meta.env.DEV || import.meta.env.MODE === 'ad-layout-preview';
+const mobileSize = placement === 'footer' ? '300 × 250' : '320 × 50';
+const desktopSize = { primary: '728 × 90', middle: '468 × 60', footer: '320 × 50' }[placement];
+---
+
+<aside
+  class:list={['page-ad', { 'page-shell': placement === 'footer' }]}
+  aria-label="Advertisement"
+  data-ad-placement={placement}
+  data-live-ad={!preview ? '' : undefined}
+  hidden={!preview}
+>
+  <span class="page-ad-label" aria-hidden="true">Advertisement</span>
+  <div class:list={['page-ad-frame', { 'page-ad-preview': preview }]} data-ad-frame>
+    {preview && <span class="page-ad-preview-mobile">{mobileSize}</span>}
+    {preview && <span class="page-ad-preview-desktop">{desktopSize}</span>}
+  </div>
+</aside>
+
+<script>
+  import { initBannerAds } from '../lib/adsterra-banners';
+
+  initBannerAds();
+</script>
+
+<style>
+  .page-ad {
+    --ad-width: 320px;
+    --ad-height: 50px;
+    display: grid;
+    justify-items: center;
+    gap: 0.375rem;
+    margin: 0.75rem auto 1rem;
+  }
+
+  .page-ad[data-ad-placement="middle"] {
+    display: none;
+  }
+
+  .page-ad[data-ad-placement="footer"] {
+    --ad-width: 300px;
+    --ad-height: 250px;
+  }
+
+  .page-ad-label {
+    font-size: 0.6875rem;
+    line-height: 1rem;
+    letter-spacing: 0.035em;
+    color: var(--muted);
+  }
+
+  .page-ad-frame {
+    display: grid;
+    place-items: center;
+    inline-size: min(100%, var(--ad-width));
+    block-size: var(--ad-height);
+  }
+
+  .page-ad-preview {
+    border: 1px dashed var(--line);
+    border-radius: 6px;
+    background: var(--surface);
+    color: var(--muted);
+    font-size: 0.875rem;
+  }
+
+  .page-ad-preview-desktop {
+    display: none;
+  }
+
+  @media (min-width: 800px) {
+    .page-ad[data-ad-placement="primary"] {
+      --ad-width: 728px;
+      --ad-height: 90px;
+    }
+
+    .page-ad[data-ad-placement="middle"] {
+      --ad-width: 468px;
+      --ad-height: 60px;
+      display: grid;
+    }
+
+    .page-ad[data-ad-placement="footer"] {
+      --ad-width: 320px;
+      --ad-height: 50px;
+    }
+
+    .page-ad-preview-mobile {
+      display: none;
+    }
+
+    .page-ad-preview-desktop {
+      display: inline;
+    }
+  }
+</style>

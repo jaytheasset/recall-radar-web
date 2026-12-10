@@ -1,3 +1,15 @@
+---
+import PageAd from './PageAd.astro';
+
+interface Props {
+  showAd?: boolean;
+}
+
+const { showAd = true } = Astro.props;
+---
+
+{showAd && <PageAd placement="footer" />}
+
 <footer class="page-footer">
   <div class="page-footer-content">
     <p class="page-footer-copy" data-i18n="footer.disclaimer">

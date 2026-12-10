@@ -11,11 +11,13 @@ PUBLIC_ADSENSE_HOME_SLOT=...
 
 Without both values, the site emits no AdSense loader or ad markup. Ownership verification uses the homepage `google-adsense-account` meta tag and `/ads.txt`. Both use the publisher confirmed for `recall-radar.app` or the same valid `PUBLIC_ADSENSE_CLIENT` override if the account changes.
 
-The homepage has one Adsterra 300 × 250 banner immediately after the search hero and before product-type browsing. This puts it near the top without pushing the search field below the ad. Its code is tied to the active Adsterra unit for `recall-radar.app`; it is independent of AdSense approval. The Adult ads website option was off (and disabled in the dashboard when checked), so the banner uses the inventory available under the current account settings. Adsterra's dashboard offered other formats and sizes, but only this existing 300 × 250 unit is connected.
-
 Cloudflare Pages uses `npm run build` and publishes `dist`. Do not configure either AdSense environment variable before the approval step.
 
-The current placement deliberately excludes recall detail pages and the recall checker. Do not put ads beside official notices, consumer-action instructions, or the `What to check` section.
+## Display banner layout
+
+When the viewport is at least 800 CSS pixels wide, the top position uses 728 × 90, the optional middle position uses 468 × 60, and the footer uses 320 × 50. On narrower screens the top uses 320 × 50, and the footer uses 300 × 250. Home and search have the optional middle position. The first slot on recall details follows the consumer action and official source sections.
+
+The publisher dashboard allows one unit per size. The 320 × 50 unit serves as the desktop footer and the mobile top, so review its statistics by device. Positions that appear together use distinct units. Banners load when visitors approach the position, only on the production domain. Local development and Astro builds using `--mode ad-layout-preview` show placeholders.
 
 ## AdSense activation checklist
 

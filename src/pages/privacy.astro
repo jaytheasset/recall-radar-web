@@ -1,4 +1,5 @@
 ---
+import PageAd from '../components/PageAd.astro';
 import CanonicalUrl from '../components/CanonicalUrl.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import SiteHeader from '../components/SiteHeader.astro';
@@ -27,6 +28,8 @@ const description = 'Recall Radar privacy information for browsing, saved search
         <p class="lead">Recall Radar is designed for public recall search. It does not require an account to search notices.</p>
       </section>
 
+      <PageAd placement="primary" />
+
       <section class="section information-stack" aria-label="Privacy information">
         <article class="notice-panel information-card">
           <h2>Saved searches</h2>
@@ -43,7 +46,7 @@ const description = 'Recall Radar privacy information for browsing, saved search
         <article class="notice-panel information-card">
           <h2>Advertising</h2>
           <p>
-            Recall Radar uses Google AdSense to verify site ownership. The homepage also loads a 300 × 250 banner from Adsterra. Adsterra and its advertising partners may process IP address, browser and device details, page URLs, and ad interactions, and may use cookies or similar technologies to deliver, personalize, and measure advertising and prevent fraud. These providers manage their own advertising data under their policies: <a href="https://adsterra.com/privacy-policy/">Adsterra Privacy Policy</a>, <a href="https://adsterra.com/cookies/">Adsterra Cookies Policy</a>, and <a href="https://policies.google.com/technologies/partner-sites">How Google uses data on its partners’ sites</a>.
+            Recall Radar uses Google AdSense to verify site ownership and displays banner ads from Adsterra. Adsterra and its advertising partners may process IP address, browser and device details, page URLs, and ad interactions, and may use cookies or similar technologies to deliver, personalize, and measure advertising and prevent fraud. These providers manage their own advertising data under their policies: <a href="https://adsterra.com/privacy-policy/">Adsterra Privacy Policy</a>, <a href="https://adsterra.com/cookies/">Adsterra Cookies Policy</a>, and <a href="https://policies.google.com/technologies/partner-sites">How Google uses data on its partners’ sites</a>.
           </p>
         </article>
       </section>

@@ -1,4 +1,5 @@
 ---
+import PageAd from '../../components/PageAd.astro';
 import CanonicalUrl from '../../components/CanonicalUrl.astro';
 import RecallReportCard from '../../components/RecallReportCard.astro';
 import SiteFooter from '../../components/SiteFooter.astro';
@@ -26,6 +27,8 @@ const description = 'Compare official product recall notices and find out how to
       <div class="directory-hero">
         <h1>Recall Reports</h1>
       </div>
+      <PageAd placement="primary" />
+
       <section class="section recall-report-grid" aria-label="Reports">
         {reports.map((report) => <RecallReportCard report={report} heading="h2" />)}
       </section>

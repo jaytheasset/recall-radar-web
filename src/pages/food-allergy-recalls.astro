@@ -1,4 +1,5 @@
 ---
+import PageAd from '../components/PageAd.astro';
 import CanonicalUrl from '../components/CanonicalUrl.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
@@ -81,6 +82,8 @@ const noResultCopy = getNoResultIdentifierHint();
           <p>{noResultCopy}</p>
         </div>
       </section>
+
+      <PageAd placement="primary" />
 
       <section class="section" data-category-group>
           <div class="section-header">
