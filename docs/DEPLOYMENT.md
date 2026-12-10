@@ -46,7 +46,7 @@ After Cloudflare Pages provides the public URL, verify:
 - `/about`, `/privacy`, and `/contact` return successful pages.
 - One recall detail page and one country/source page load with their official source links.
 - Footer links to About, Privacy, and Contact are present.
-- `/ads.txt` returns the publisher record and the homepage contains its matching `google-adsense-account` meta tag. Before AdSense approval, the homepage has no ad loader or ad unit.
+- `/ads.txt` returns the Google publisher record and the homepage contains its matching `google-adsense-account` meta tag. AdSense remains disabled until approval. The homepage separately contains the configured Adsterra 300 × 250 banner.
 - `/sitemap.xml` and `robots.txt` target `https://www.recall-radar.app`. Confirm the prior MedPride notice URL redirects to the corrected URL on Pages.
 - No browser console errors, broken images, or horizontal overflow at a 390px viewport.
 

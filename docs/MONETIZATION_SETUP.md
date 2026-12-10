@@ -9,7 +9,9 @@ PUBLIC_ADSENSE_CLIENT=ca-pub-...
 PUBLIC_ADSENSE_HOME_SLOT=...
 ```
 
-Without both values, the site emits no ad loader, ad markup, or empty ad container. Ownership verification uses the homepage `google-adsense-account` meta tag and `/ads.txt`. Both use the publisher confirmed for `recall-radar.app` or the same valid `PUBLIC_ADSENSE_CLIENT` override if the account changes.
+Without both values, the site emits no AdSense loader or ad markup. Ownership verification uses the homepage `google-adsense-account` meta tag and `/ads.txt`. Both use the publisher confirmed for `recall-radar.app` or the same valid `PUBLIC_ADSENSE_CLIENT` override if the account changes.
+
+The homepage also has one Adsterra 300 × 250 banner after the latest recalls and reports. Its code is tied to the active Adsterra unit for `recall-radar.app`; it is independent of AdSense approval. The Adult ads website option was off (and disabled in the dashboard when checked), so the banner uses the inventory available under the current account settings. Adsterra's dashboard offered other formats and sizes, but only this existing 300 × 250 unit is connected.
 
 Cloudflare Pages uses `npm run build` and publishes `dist`. Do not configure either AdSense environment variable before the approval step.
 
@@ -29,10 +31,10 @@ Google distinguishes the publisher-wide AdSense code from the code for each ad u
 ## Approval prep checklist
 
 1. Review `/about`, `/privacy`, and `/contact` on the production domain.
-2. Confirm `/contact` shows the monitored `recall-radar@jtheasset.com` address and `/privacy` explains Google’s advertising data practices.
+2. Confirm `/contact` shows the monitored `recall-radar@jtheasset.com` address and `/privacy` explains Google’s and Adsterra’s advertising data practices.
 3. Keep the footer links to About, Privacy, and Contact visible on public pages.
 4. Confirm public pages do not present development-only wording such as local demo, sample, mock, or test content.
-5. Confirm Google can read `/ads.txt` or the homepage meta tag, then request review from the `recall-radar.app` entry. Leave ad serving off until approval.
+5. Confirm Google can read `/ads.txt` or the homepage meta tag, then request review from the `recall-radar.app` entry. AdSense serving remains off until approval; the Adsterra banner is a separate network.
 
 ## Amazon Associates
 
@@ -46,5 +48,5 @@ For a global product, configure Associate tags only for storefronts where Recall
 
 ## Deferred
 
-- Consent-management implementation until a certified CMP is selected.
+- Consent-management implementation until a CMP is selected and configured for the ad providers and regions served.
 - Amazon product cards and links until guides, product selection, and market-specific Associate tags are approved.

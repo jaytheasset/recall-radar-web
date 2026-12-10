@@ -2054,6 +2054,20 @@ button:disabled {
   max-width: 100%;
 }
 
+.adsterra-banner-slot {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  max-width: 300px;
+  min-height: 250px;
+  margin: 1.5rem auto;
+  overflow: hidden;
+}
+
+.adsterra-banner-slot iframe {
+  max-width: 100%;
+}
+
 .category-search-panel {
   display: grid;
   gap: 0.8rem;
