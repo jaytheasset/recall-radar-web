@@ -11,7 +11,7 @@ PUBLIC_ADSENSE_HOME_SLOT=...
 
 Without both values, the site emits no AdSense loader or ad markup. Ownership verification uses the homepage `google-adsense-account` meta tag and `/ads.txt`. Both use the publisher confirmed for `recall-radar.app` or the same valid `PUBLIC_ADSENSE_CLIENT` override if the account changes.
 
-The homepage also has one Adsterra 300 × 250 banner after the latest recalls and reports. Its code is tied to the active Adsterra unit for `recall-radar.app`; it is independent of AdSense approval. The Adult ads website option was off (and disabled in the dashboard when checked), so the banner uses the inventory available under the current account settings. Adsterra's dashboard offered other formats and sizes, but only this existing 300 × 250 unit is connected.
+The homepage has one Adsterra 300 × 250 banner immediately after the search hero and before product-type browsing. This puts it near the top without pushing the search field below the ad. Its code is tied to the active Adsterra unit for `recall-radar.app`; it is independent of AdSense approval. The Adult ads website option was off (and disabled in the dashboard when checked), so the banner uses the inventory available under the current account settings. Adsterra's dashboard offered other formats and sizes, but only this existing 300 × 250 unit is connected.
 
 Cloudflare Pages uses `npm run build` and publishes `dist`. Do not configure either AdSense environment variable before the approval step.
 
