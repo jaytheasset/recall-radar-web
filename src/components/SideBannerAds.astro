@@ -1,0 +1,79 @@
+---
+import PageAd from './PageAd.astro';
+---
+
+<div class="side-banner-ads side-banner-ads-short">
+  <PageAd placement="sidebar-short" />
+</div>
+
+<div class="side-banner-ads side-banner-ads-right">
+  <PageAd placement="sidebar-tall" />
+</div>
+
+<div class="side-banner-ads side-banner-ads-box">
+  <PageAd placement="sidebar-box" />
+</div>
+
+<style>
+  .side-banner-ads {
+    display: none;
+  }
+
+  /* Half the space outside the 960px shell must fit the ad and two 16px gaps. */
+  @media (min-width: 1344px) {
+    :global(.ad-sidebar-anchor:has([data-ad-placement="sidebar-tall"]:not([hidden]))) {
+      /* Reserve the creative height, label, and top inset on short pages. */
+      min-block-size: calc(600px + 2.375rem);
+    }
+
+    .side-banner-ads {
+      --ad-sticky-top: 5.5rem;
+      --ad-margin-position: calc(100% + 1rem);
+      position: absolute;
+      inset-block: 1rem 0;
+      width: 160px;
+    }
+
+    .side-banner-ads-short {
+      display: block;
+      right: var(--ad-margin-position);
+    }
+
+    .side-banner-ads-right {
+      display: block;
+      left: var(--ad-margin-position);
+    }
+
+    .side-banner-ads-right > :global(.page-ad) {
+      position: sticky;
+      /* In a short window, let the lower edge scroll into view before sticking. */
+      top: min(var(--ad-sticky-top), calc(100dvh - var(--ad-height) - 2.375rem));
+    }
+  }
+
+  @media (min-width: 1624px) {
+    .side-banner-ads-short {
+      display: none;
+    }
+
+    .side-banner-ads-box {
+      display: block;
+      width: 300px;
+      right: var(--ad-margin-position);
+    }
+  }
+
+  @media (min-height: 380px) {
+    .side-banner-ads-box > :global(.page-ad) {
+      position: sticky;
+      top: var(--ad-sticky-top);
+    }
+  }
+
+  @media (min-height: 430px) {
+    .side-banner-ads-short > :global(.page-ad) {
+      position: sticky;
+      top: var(--ad-sticky-top);
+    }
+  }
+</style>

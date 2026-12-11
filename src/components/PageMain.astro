@@ -1,0 +1,16 @@
+---
+import PageAd from './PageAd.astro';
+import SideBannerAds from './SideBannerAds.astro';
+
+interface Props {
+  class?: string;
+}
+
+const { class: className, ...attributes } = Astro.props;
+---
+
+<main class:list={['page-shell', 'ad-sidebar-anchor', className]} {...attributes}>
+  <PageAd placement="primary" />
+  <slot />
+  <SideBannerAds />
+</main>
