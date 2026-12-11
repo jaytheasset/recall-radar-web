@@ -19,8 +19,8 @@ import PageAd from './PageAd.astro';
     display: none;
   }
 
-  /* Keep desktop ads in the outer gutters around the centered 960px content. */
-  @media (min-width: 1344px) {
+  /* The site content shell is 1080px wide. Ads stay entirely in its gutters. */
+  @media (min-width: 1432px) {
     .side-banner-ads {
       --ad-sticky-top: 5.5rem;
       position: fixed;
@@ -31,12 +31,12 @@ import PageAd from './PageAd.astro';
 
     .side-banner-ads-short {
       display: block;
-      left: max(0px, calc((100vw - 960px) / 2 - 176px));
+      left: calc((100vw - 1080px) / 2 - 176px);
     }
 
     .side-banner-ads-right {
       display: block;
-      right: max(0px, calc((100vw - 960px) / 2 - 176px));
+      right: calc((100vw - 1080px) / 2 - 176px);
     }
 
     .side-banner-ads-right > :global(.page-ad) {
@@ -44,7 +44,7 @@ import PageAd from './PageAd.astro';
     }
   }
 
-  @media (min-width: 1624px) {
+  @media (min-width: 1712px) {
     .side-banner-ads-short {
       display: none;
     }
@@ -52,7 +52,7 @@ import PageAd from './PageAd.astro';
     .side-banner-ads-box {
       display: block;
       width: 300px;
-      left: max(0px, calc((100vw - 960px) / 2 - 316px));
+      left: calc((100vw - 1080px) / 2 - 316px);
     }
   }
 </style>
