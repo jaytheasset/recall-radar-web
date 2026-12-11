@@ -1,5 +1,6 @@
 ---
 import PageAd from './PageAd.astro';
+import SideBannerAds from './SideBannerAds.astro';
 
 interface Props {
   showAd?: boolean;
@@ -23,3 +24,5 @@ const { showAd = true } = Astro.props;
     </nav>
   </div>
 </footer>
+
+<SideBannerAds />
