@@ -1,5 +1,7 @@
 ---
 import PageAd from '../../components/PageAd.astro';
+import BrandMark from '../../components/BrandMark.astro';
+import { featuredBrandWatches, getVerifiedBrandLogo } from '../../lib/brand-watch';
 import CanonicalUrl from '../../components/CanonicalUrl.astro';
 import SiteHeader from '../../components/SiteHeader.astro';
 import SiteFooter from '../../components/SiteFooter.astro';
@@ -16,9 +18,12 @@ export function getStaticPaths() {
 }
 
 const { brand, rawNames, recalls, slug } = Astro.props;
+const identity = featuredBrandWatches.find((entry) => entry.slug === slug);
+const displayBrand = identity?.name ?? brand;
+const logo = identity?.logoSource ? `/brand-logos/${slug}.webp` : getVerifiedBrandLogo(slug, brand);
 const onlyRecall = recalls.length === 1 ? recalls[0] : undefined;
 const sourceNames = rawNames.filter(
-  (rawName: string) => rawName.toLowerCase() !== brand.toLowerCase()
+  (rawName: string) => rawName.toLowerCase() !== displayBrand.toLowerCase()
 );
 const sourceLabels = [...new Set(recalls.map((recall: { sourceLabel: string }) => recall.sourceLabel))];
 const sourceLabel = sourceLabels.join(' + ');
@@ -47,13 +52,16 @@ const description = `Recall notices linked to ${brand}, with related products, s
           <span class="badge-source">{sourceLabel}</span>
           <span
             class="badge-date"
-            data-i18n-template="common.recallNoticesCount"
-            data-i18n-values={JSON.stringify({ count: recalls.length })}
+            data-i18n-template={recalls.length === 1 ? undefined : 'common.recallNoticesCount'}
+            data-i18n-values={recalls.length === 1 ? undefined : JSON.stringify({ count: recalls.length })}
           >
             {recalls.length} recall notice{recalls.length === 1 ? '' : 's'}
           </span>
         </div>
-        <h1>Recalls linked to {brand}</h1>
+        <div class="brand-page-heading">
+          <BrandMark name={displayBrand} logo={logo} logoOnDark={identity?.logoOnDark} />
+          <h1>{displayBrand} recalls</h1>
+        </div>
         <p class="lead" data-i18n="brand.lead">Recall notices linked to this brand, company, importer, recalling firm, or related product name.</p>
         <div class="link-row data-source-row">
           <button class="btn btn-primary" id="save-brand-watchlist" type="button" data-brand={brand} data-brand-slug={slug} data-i18n="brand.saveBrand">

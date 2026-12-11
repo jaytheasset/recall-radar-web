@@ -1,0 +1,44 @@
+---
+interface Props {
+  name: string;
+  logo?: string;
+  logoOnDark?: boolean;
+}
+
+const { name, logo, logoOnDark = false } = Astro.props;
+const words = name.match(/[\p{L}\p{N}]+/gu) ?? [];
+const initials = (words.length > 1
+  ? words.slice(0, 2).map((word) => [...word][0])
+  : [...(words[0] ?? '?')].slice(0, 2)).join('').toUpperCase();
+---
+
+<span class:list={['brand-mark', { 'brand-mark-dark': logoOnDark }]} aria-hidden="true">
+  {logo ? <img src={logo} alt="" loading="lazy" decoding="async" width="64" height="64" /> : initials}
+</span>
+
+<style>
+  .brand-mark {
+    display: grid;
+    place-items: center;
+    inline-size: var(--brand-mark-size, 3.25rem);
+    block-size: var(--brand-mark-size, 3.25rem);
+    padding: 0.32rem;
+    border: 1px solid var(--line);
+    border-radius: 0.75rem;
+    background: #f5f7fa;
+    color: var(--source);
+    font-size: 1rem;
+    font-weight: 650;
+  }
+
+  .brand-mark-dark {
+    background: #254f83;
+  }
+
+  .brand-mark img {
+    display: block;
+    inline-size: 100%;
+    block-size: 100%;
+    object-fit: contain;
+  }
+</style>

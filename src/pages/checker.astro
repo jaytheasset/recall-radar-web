@@ -1,5 +1,7 @@
 ---
 import PageAd from '../components/PageAd.astro';
+import BrandMark from '../components/BrandMark.astro';
+import { featuredBrandWatches } from '../lib/brand-watch';
 import CanonicalUrl from '../components/CanonicalUrl.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
@@ -45,7 +47,11 @@ const activeSourceCount = [
   processedFsanzFoodRecallRecordCount
 ].filter((count) => count > 0).length;
 const checkerCountLine = `Search ${processedLocalRecordCount} recalls from ${activeSourceCount} official sources.`;
-const featuredBrands = brandGroups.slice(0, 18);
+const groupsBySlug = new Map(brandGroups.map((group) => [group.slug, group]));
+const featuredBrands = featuredBrandWatches.flatMap((identity) => {
+  const group = groupsBySlug.get(identity.slug);
+  return group ? [{ ...identity, recallCount: group.recalls.length }] : [];
+});
 const noResultIdentifierHintJson = JSON.stringify(getNoResultIdentifierHint());
 const sourceOptions = [
   { value: 'all', label: 'All countries and sources' },
@@ -408,20 +414,25 @@ const sourceCardDetails = {
         </div>
       </section>
 
-      <section class="section checker-browse-section">
+      <section class="section checker-browse-section" id="brand-watch" aria-labelledby="brand-watch-title" hidden={!featuredBrands.length}>
         <div class="section-header">
           <div>
-            <h2>Brand watch pages</h2>
+            <h2 id="brand-watch-title">Brand watch</h2>
           </div>
         </div>
         <div class="category-grid checker-brand-grid">
           {featuredBrands.map((brand) => (
-            <a class="category-card checker-brand-card" href={`/brands/${brand.slug}`}>
-              <span>
-                <h3>{brand.displayName}</h3>
-                <span class="source-card-kicker">{brand.recalls.length} recalls</span>
-              </span>
-              <span class="home-card-link">View brand <span aria-hidden="true">&rarr;</span></span>
+            <a class="category-card checker-brand-card" href={`/brands/${brand.slug}/`}>
+              <BrandMark
+                name={brand.name}
+                logo={brand.logoSource ? `/brand-logos/${brand.slug}.webp` : undefined}
+                logoOnDark={brand.logoOnDark}
+              />
+              <div class="checker-brand-copy">
+                <h3>{brand.name}</h3>
+                <span class="checker-brand-count">{brand.recallCount} {brand.recallCount === 1 ? 'recall' : 'recalls'}</span>
+              </div>
+              <span class="checker-brand-arrow" aria-hidden="true">&rsaquo;</span>
             </a>
           ))}
         </div>

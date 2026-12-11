@@ -14,6 +14,7 @@ import {
 import { buildSourceSpecificClassifierInput } from './build-source-specific-classifier-input.ts';
 import { buildRecallClassifierPromptFromInput, RECALL_CLASSIFIER_PROMPT_VERSION } from './llm-recall-classifier-prompt.ts';
 import { cacheRecallImages } from './cache-recall-images.ts';
+import { refreshBrandLogos } from './refresh-brand-logos.ts';
 import { readLocalJson, readLocalRecallInputs, refreshLocalRecallInputs, writeLocalJson, type RecallRefreshResult } from './refresh-local-recall-inputs.ts';
 import { validateClassificationOutput } from './validate-recall-classification-output.ts';
 
@@ -42,6 +43,8 @@ const { values: options } = parseArgs({ options: {
   backfill: { type: 'boolean' },
   source: { type: 'string' },
   plan: { type: 'boolean' },
+  'brand-logos': { type: 'boolean' },
+  'brand-logo-recall': { type: 'string' },
   jobs: { type: 'string', default: '1' },
   limit: { type: 'string', default: '120' }
 } });
@@ -80,7 +83,7 @@ function codexExecutable(): string {
   return existsSync(executable) ? executable : 'codex.exe';
 }
 
-function runCodex(prompt: string, schemaPath: string): Promise<string> {
+function runCodex(prompt: string, schemaPath: string, modelId = model, reasoningEffort = 'low', webSearch = false): Promise<string> {
   const env = { ...process.env };
   delete env.OPENAI_API_KEY;
   delete env.CODEX_API_KEY;
@@ -88,9 +91,9 @@ function runCodex(prompt: string, schemaPath: string): Promise<string> {
   return new Promise((resolve, reject) => {
     const child = spawn(codexExecutable(), [
       '-a', 'never', 'exec', '--ignore-user-config', '--ephemeral', '--skip-git-repo-check',
-      '--sandbox', 'read-only', '--color', 'never', '--json', '-m', model,
-      '--disable', 'shell_tool', '--disable', 'hooks', '-c', 'web_search="disabled"',
-      '-c', 'model_reasoning_effort="low"', '--output-schema', schemaPath, '-'
+      '--sandbox', 'read-only', '--color', 'never', '--json', '-m', modelId,
+      '--disable', 'shell_tool', '--disable', 'hooks', '-c', `web_search="${webSearch ? 'live' : 'disabled'}"`,
+      '-c', `model_reasoning_effort="${reasoningEffort}"`, '--output-schema', schemaPath, '-'
     ], { cwd: outputDir, env, stdio: ['pipe', 'pipe', 'pipe'], windowsHide: true, timeout: 150_000 });
     let stdout = '';
     let stderr = '';
@@ -114,6 +117,10 @@ function runCodex(prompt: string, schemaPath: string): Promise<string> {
     });
     child.stdin.end(prompt, 'utf8');
   });
+}
+
+function runBrandLogoLookup(prompt: string, schemaPath: string) {
+  return runCodex(prompt, schemaPath, model, 'low', true);
 }
 
 function createWorkItem(record: NormalizedRecall): WorkItem {
@@ -189,6 +196,10 @@ async function run(): Promise<void> {
   if (options.source && !options.refresh) throw new Error('--source requires --refresh.');
   if (options.backfill && !options.refresh) throw new Error('--backfill requires --refresh.');
   if (options.plan && options.refresh) throw new Error('--plan reads the existing queue.');
+  if (options['brand-logos'] && !options.refresh) throw new Error('--brand-logos requires --refresh.');
+  if (options['brand-logo-recall'] && (options.plan || options.refresh)) {
+    throw new Error('--brand-logo-recall looks up one existing recall without refreshing sources.');
+  }
   const dataDir = join(root, 'data', 'processed');
   const [baseline, baselineClassifications] = await Promise.all([
     readLocalJson<ProcessedRecallFile>(join(dataDir, 'recalls.json')),
@@ -221,11 +232,26 @@ async function run(): Promise<void> {
   }
   try {
     await lock.writeFile(String(process.pid));
+    if (options['brand-logo-recall']) {
+      const records = [...baseline.records, ...await readLocalRecallInputs(outputDir)];
+      const record = records.findLast(({ id }) => id === options['brand-logo-recall']);
+      if (!record) throw new Error('Recall not found for brand logo lookup.');
+      console.log(JSON.stringify({ brandLogos: await refreshBrandLogos(root, outputDir, [], [record], runBrandLogoLookup, true) }));
+      return;
+    }
     const reportPath = join(outputDir, 'refresh-report.json');
     const previousRefresh = (await readLocalJson<Record<string, RecallRefreshResult>>(reportPath)) ?? {};
     const refresh = options.refresh ? await refreshLocalRecallInputs(root, outputDir, baseline.records, options.source, options.backfill) : {};
     const sourceReports = { ...previousRefresh, ...refresh };
     if (options.refresh) await writeLocalJson(reportPath, sourceReports);
+    if (options['brand-logos']) {
+      try {
+        const recentRecords = await readLocalRecallInputs(outputDir);
+        console.log(JSON.stringify({ brandLogos: await refreshBrandLogos(root, outputDir, baseline.records, recentRecords, runBrandLogoLookup) }));
+      } catch (error) {
+        console.error('Brand logo lookup:', error instanceof Error ? error.message : String(error));
+      }
+    }
     const stored = new Map(((await readLocalJson<Checkpoint[]>(checkpointPath)) ?? []).map((checkpoint) => [checkpoint.row.recordId, checkpoint]));
     const { items, completed, pending } = await loadQueue(baseline.records, [...stored.values()], baselineClassifications.records);
     if (options.refresh) {

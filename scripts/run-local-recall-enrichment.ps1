@@ -19,7 +19,7 @@ if (Test-Path -LiteralPath $lockPath) {
         Start-Sleep -Seconds 15
     }
 }
-& $node $worker --refresh --limit=5000 --jobs=2 2>&1 | Out-File -LiteralPath $log -Encoding utf8 -Append
+& $node $worker --refresh --brand-logos --limit=5000 --jobs=2 2>&1 | Out-File -LiteralPath $log -Encoding utf8 -Append
 $workerExitCode = $LASTEXITCODE
 "Finished $([DateTimeOffset]::Now.ToString('o')) with exit code $workerExitCode" | Out-File -LiteralPath $log -Encoding utf8 -Append
 exit $workerExitCode
